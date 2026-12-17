@@ -31,7 +31,7 @@ image:
   caption: 'Portada: [**Goodreads**](https://www.goodreads.com/book/show/35504947-experimental-film)'
 sexo_autor: H
 paginas: 354
-nota: Mbien
+nota: Muy bien
 ---
 
 ## Sinopsis
@@ -55,4 +55,4 @@ Lois Cairns, una exprofesora de cine, desempleada y al borde de la depresión, d
 
 - **Inicio:** 2024/08/17
 - **Fin:** 2024/08/27
-- **Calificación:** Mbien
+- **Calificación:** Muy bien

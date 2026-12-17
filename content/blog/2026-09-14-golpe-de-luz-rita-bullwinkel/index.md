@@ -30,7 +30,7 @@ image:
   caption: 'Portada: [**Goodreads**](https://www.goodreads.com/book/show/239290768-golpe-de-luz)'
 sexo_autor: H
 paginas: 196
-nota: Muy
+nota: Muy recomendable
 ---
 
 ## Sinopsis
@@ -57,4 +57,4 @@ Intensa, divertida e inusualmente original, Golpe de luz esboza un retrato del d
 
 - **Inicio:** 2026/09/10
 - **Fin:** 2026/09/14
-- **Calificación:** Muy
+- **Calificación:** Muy recomendable
