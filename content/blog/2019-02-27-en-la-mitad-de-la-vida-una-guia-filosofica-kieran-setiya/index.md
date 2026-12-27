@@ -1,7 +1,7 @@
 ---
 title: '#376 · En la mitad de la vida: una guía filosófica'
-summary: "Philosophical wisdom and practical advice for overcoming the problems of middle age\r\n\r\nHow can you reconcile\
-  \ yourself with the lives you will never lead, with…"
+summary: Más tarde o más temprano surgen en nuestra vida una serie de interrogantes a los que no es fácil dar respuesta. ¿Cómo
+  reconciliarnos con las vidas que no hemos…
 date: '2019-02-27T23:59:59'
 authors:
 - roof77
@@ -34,13 +34,9 @@ nota: '3'
 
 ## Sinopsis
 
-Philosophical wisdom and practical advice for overcoming the problems of middle age
+Más tarde o más temprano surgen en nuestra vida una serie de interrogantes a los que no es fácil dar respuesta. ¿Cómo reconciliarnos con las vidas que no hemos podido vivir, con los caminos que no tomamos, con la nostalgia del pasado? ¿Cómo aceptar nuestros fracasos, la futilidad de las tareas que consumen nuestro presente o la propia mortalidad? La mayor parte de la gente empieza a plantearse estas cuestiones cuando más o menos ha llegado a la mitad de su vida, cuando la juventud está todavía cerca pero puede otear ya la muerte al final del trayecto.
 
-How can you reconcile yourself with the lives you will never lead, with possibilities foreclosed, and with nostalgia for lost youth? How can you accept the failings of the past, the sense of futility in the tasks that consume the present, and the prospect of death that blights the future? In this self-help book with a difference, Kieran Setiya confronts the inevitable challenges of adulthood and middle age, showing how philosophy can help you thrive.
-
-You will learn why missing out might be a good thing, how options are overrated, and when you should be glad you made a mistake. You will be introduced to philosophical consolations for mortality. And you will learn what it would mean to live in the present, how it could solve your midlife crisis, and why meditation helps.
-
-Ranging from Aristotle, Schopenhauer, and John Stuart Mill to Virginia Woolf and Simone de Beauvoir, as well as drawing on Setiya's own experience, Midlife combines imaginative ideas, surprising insights, and practical advice. Writing with wisdom and wit, Setiya makes a wry but passionate case for philosophy as a guide to life.
+En este brillante libro, a medio camino entre el ensayo filosófico y el libro de autoayuda, Kieran Setiya –profesor de filosofía en el MIT– afronta los retos de la vida adulta y la madurez y nos propone un paseo –de Aristóteles a Schopenhauer, de Virginia Woolf a Simone de Beauvoir– por distintas obras filosóficas y literarias que nos ayudan a entender qué es la crisis de la mediana edad y cómo podemos hacerle frente. Un libro que, en realidad, como dice su autor, «no es solo para quienes se encuentran en la mediana edad, sino para cualquiera que esté lidiando con la irreversibilidad del tiempo».
 
 ## Ficha del libro
 
@@ -48,7 +44,7 @@ Ranging from Aristotle, Schopenhauer, and John Stuart Mill to Virginia Woolf and
 - **Colaboradores:** [Ramón González Férriz](/autores/ramon-gonzalez-ferriz/) (Traductor)
 - **Editorial:** Libros del Asteroide
 - **Formato:** Paperback, 216 páginas
-- **Idioma:** Spanish
+- **Idioma:** Español
 - **ISBN:** 8417007733 / 9788417007737
 - **Publicación original:** 2017-10-20
 - **Géneros:** [Filosofía](/tags/filosofia/), [No Ficción](/tags/no-ficcion/), [Autoayuda](/tags/autoayuda/), [Psicología](/tags/psicologia/), [Desarrollo personal](/tags/desarrollo-personal/), [Salud](/tags/salud/), [Salud mentál](/tags/salud-mental/), [Ciencia](/tags/ciencia/)

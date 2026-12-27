@@ -1,7 +1,7 @@
 ---
 title: '#807 · Astro City #7: La Edad Oscura Libro 2: Hermanos de sangre'
-summary: Today Astro City is a shining metropolis on a hill where super-heroes patrol the skies. However, things were not
-  always as bright as they are today. In the…
+summary: Los hermanos Charles y Royal Williams emprenden una odisea de odio y venganza en busca del asesino de sus padres,
+  cuyo nombre es Aubrey Jason y pertenece a una…
 date: '2026-03-01T23:59:59'
 authors:
 - roof77
@@ -32,7 +32,11 @@ nota: Bien
 
 ## Sinopsis
 
-Today Astro City is a shining metropolis on a hill where super-heroes patrol the skies. However, things were not always as bright as they are today. In the early 1970's, in the wake of a global catastrophe, two brothers, one good and one evil must deal with family secrets and social upheaval, involving heroes from Jack-In-the-Box to the Blue Knight and the unsettling events leading to the final fate of the mysterious Silver Agent. Find out why this era was so troubled through the eyes of two men who survived the depths of it! Celebrating its 15th aniversary in August 2010, ASTRO CITY's darkest, most ambitious tale comes to an end with this anticipated new collection!
+Los hermanos Charles y Royal Williams emprenden una odisea de odio y venganza en busca del asesino de sus padres, cuyo nombre es Aubrey Jason y pertenece a una organización secreta conocida como Pirámide. pero ¿y si Aubrey dejase de jugar al ratón y al gato con los hermanos Williams, y decidiera asumir el papel de cazador en vez de presa?
+
+Hermanos de Sangre recopila los volúmenes tercero y cuarto de la serie limitada Astro City: La Edad Oscura (2009- 2010). En estos episodios, Kurt Busiek y Brent Anderson dan continuidad a las líneas argumentales de Hermanos y otros extraños para explorar el lado más sombrío de esta mítica ciudad a través de una historia de redención y venganza que no te dejará indiferente.
+
+Con Astro City, Kurt Busiek y Brent Anderson rinden un sentido homenaje a las historias de superhéroes, invitándonos a visitar una ciudad en la que todo es posible. Una colección para el recuerdo que estamos reivindicando a través de una cuidada edición que combina la recuperación de sus primeros volúmenes con la publicación de sus entregas más recientes.
 
 ## Ficha del libro
 

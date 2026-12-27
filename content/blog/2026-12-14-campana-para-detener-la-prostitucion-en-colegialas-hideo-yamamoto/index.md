@@ -42,6 +42,7 @@ La pregunta es quien lo acabara.
 - **Autor:** [Hideo Yamamoto](/autores/hideo-yamamoto/)
 - **Colaboradores:** [Tetsu Koshiba](/autores/tetsu-koshiba/) (Artist)
 - **Formato:** Unknown Binding
+- **Idioma:** Español
 - **Publicación original:** 1998
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Campaña para detener la prostitución en colegialas](https://www.goodreads.com/book/show/18692328-enjokousai-bokumetsu-undou)

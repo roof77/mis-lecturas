@@ -1,7 +1,10 @@
 ---
 title: '#411 · Enormes cambios de último minuto'
-summary: In this collection of short stories, originally published in 1974, Grace Paley "makes the novel as a form seem virtually
-  redundant" (Angela Carter, London…
+summary: 'Piezas sobre supervivientes, con las ilusiones perdidas, que encaran las vicisitudes de la vida con una mezcla de
+  animoso optimismo y desolada aceptación.
+
+
+  En…'
 date: '2019-11-14T23:59:59'
 authors:
 - roof77
@@ -37,7 +40,11 @@ nota: Bien
 
 ## Sinopsis
 
-In this collection of short stories, originally published in 1974, Grace Paley "makes the novel as a form seem virtually redundant" (Angela Carter, London Review of Books ). Her stories here capture "the itch of the city, love between parents and children" and "the cutting edge of combat" (Lis Harris, The New York Times Book Review ). In this collection of seventeen stories, she creates a "solid and vital fictional world, cross-referenced and dense with life" (Walter Clemons, Newsweek ).
+Piezas sobre supervivientes, con las ilusiones perdidas, que encaran las vicisitudes de la vida con una mezcla de animoso optimismo y desolada aceptación.
+
+En estos soberbios relatos, tiernos y sardónicos, y a menudo brutalmente divertidos, Grace Paley habla con su estilo inimitable de los conflictos del amor, de maridos y esposas, de padres e hijos, de la soledad. Están situados en Nueva York que, como sucede con la Rusia de Chejov ―autor al que se la ha comparado―, resulta ser un lugar que a todos nos resulta familiar.
+
+Los personajes de sus inolvidables tragicomedias habitan en un mundo de dinero escaso, demasiados hijos, maridos que desaparecen de improviso hacia quién sabe dónde. Una galería de supervivientes, con las ilusiones perdidas, que encaran las vicisitudes de la vida con una mezcla de animoso optimismo y desolada aceptación. Todo ello con un infalible sentido de la extensión (de un episodio, un diálogo, una reflexión, una historia) y del tempo narrativos.
 
 ## Ficha del libro
 

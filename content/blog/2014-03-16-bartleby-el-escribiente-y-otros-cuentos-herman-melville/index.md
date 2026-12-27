@@ -1,7 +1,7 @@
 ---
 title: '#20 · Bartleby, el escribiente y otros cuentos'
-summary: Academics hail it as the beginning of modernism, but to readers around the world even those daunted by Moby-Dick
-  Bartleby the Scrivener is simply one of the…
+summary: Pocos personajes tan insólitos en la historia de la literatura como "Bartleby el escribiente" y también pocos relatos
+  más sugerentes que aquel al que da…
 date: '2014-03-16T23:59:59'
 authors:
 - roof77
@@ -33,8 +33,7 @@ nota: Muy recomendable
 
 ## Sinopsis
 
-Academics hail it as the beginning of modernism, but to readers around the world even those daunted by Moby-Dick Bartleby the Scrivener is simply one of the most absorbing and moving novellas ever. Set in the mid-19th century on New York City's Wall Street, it was also, perhaps, Herman Melville's most prescient story: what if a young man caught up in the rat race of commerce finally just said, "I would prefer not to"?
-The tale is one of the final works of fiction published by Melville before, slipping into despair over the continuing critical dismissal of his work after Moby-Dick, he abandoned publishing fiction. The work is presented here exactly as it was originally published in Putnam's magazine to, sadly, critical disdain.
+Pocos personajes tan insólitos en la historia de la literatura como "Bartleby el escribiente" y también pocos relatos más sugerentes que aquel al que da nombre. Marcada por una lógica propia cuyas consecuencias lleva con obstinación hasta el final y que se encarna en una suerte de resistencia pasiva, la singularidad del protagonista es, por otra parte, irreductible. Escritos todos ellos -«Bartleby» incluido - tras el estrepitoso fiasco comercial que supuso la publicación en 1851 de "Moby Dick", el resto de relatos de Herman Melville (1819-1891) que completan el volumen tienen en común, aparte de su intrínseca belleza y singularidad, ese aire de serena y dichosa resignación de quien discierne entre las derivas externas y la firmeza interior.
 
 ## Ficha del libro
 

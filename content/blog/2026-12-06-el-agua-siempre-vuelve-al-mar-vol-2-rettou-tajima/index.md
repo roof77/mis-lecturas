@@ -45,7 +45,7 @@ En medio de esta tensión silenciosa, Naotatsu y Sakaki conviven condicionados p
 - **Colaboradores:** [田島列島](/autores/田島列島/) (Author)
 - **Editorial:** Kodansha
 - **Formato:** Paperback, 176 páginas
-- **Idioma:** Japanese
+- **Idioma:** Español
 - **ISBN:** 4065179084 / 9784065179086
 - **Publicación original:** 2019-12-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)

@@ -40,7 +40,7 @@ Aquí concluye esta obra de Rettou Tajima, que nos presenta un “chico conoce a
 - **Serie:** 水は海に向かって流れる [Mizu wa Umi ni Mukatte Nagareru] (#3)
 - **Editorial:** Kodansha
 - **Formato:** Paperback, 160 páginas
-- **Idioma:** Japanese
+- **Idioma:** Español
 - **ISBN:** 4065205875 / 9784065205877
 - **Publicación de esta edición:** 2020-09-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)

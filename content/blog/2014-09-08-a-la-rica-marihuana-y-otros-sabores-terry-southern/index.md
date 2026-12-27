@@ -44,7 +44,7 @@ Con esta obra Southern, conocido sobre todo por su guión de Dr. Strangelove, so
 - **Autor:** [Terry Southern](/autores/terry-southern/)
 - **Editorial:** Capitán Swing libros 
 - **Formato:** Mass Market Paperback, 288 páginas
-- **Idioma:** English
+- **Idioma:** Español
 - **ISBN:** 8433914480 / 9788433914484
 - **Publicación original:** 1966-11-30
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ensayo](/tags/ensayo/), [Drogas](/tags/drogas/), [Comedia](/tags/comedia/), [Ficción Literaria](/tags/ficcion-literaria/), [Periodismo](/tags/periodismo/), [Sátira](/tags/satira/), [Ficción americana](/tags/ficcion-americana/)

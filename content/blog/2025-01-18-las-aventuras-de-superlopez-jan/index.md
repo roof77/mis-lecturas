@@ -38,7 +38,7 @@ El origen de SuperlópezContra la Luz Luminosa¡Chiclón ataca!Contra el Gladiad
 - **Serie:** Superlópez (#1)
 - **Editorial:** Ediciones B
 - **Formato:** Kindle Edition, 65 páginas
-- **Idioma:** English
+- **Idioma:** Spanish
 - **Publicación original:** 2002
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Las aventuras de Superlópez](https://www.goodreads.com/book/show/19537438-las-aventuras-de-superl-pez)

@@ -42,7 +42,7 @@ En esta quinta entrega de 'Sex Criminals', la última antes del gran final que v
 - **Colaboradores:** [Chip Zdarsky](/autores/chip-zdarsky/) (Illustrator)
 - **Editorial:** Image Comics
 - **Formato:** Paperback, 32 páginas
-- **Idioma:** English
+- **Idioma:** Español
 - **Publicación original:** 2014-03-19
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Sexualidad](/tags/sexualidad/), [Comedia](/tags/comedia/), [Romance](/tags/romance/)
 - **Ficha en Goodreads:** [Sex Criminals #5: Going Down](https://www.goodreads.com/book/show/18875817-sex-criminals-5)

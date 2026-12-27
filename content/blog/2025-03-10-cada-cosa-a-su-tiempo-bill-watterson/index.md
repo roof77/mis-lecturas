@@ -1,7 +1,7 @@
 ---
 title: '#718 · Cada cosa a su tiempo'
-summary: Zounds! Spaceman Spiff, Stupendous Man, the ferocious tiger Hobbes, and the rest of Calvin's riotous imagination
-  are all included in The Days Are Just…
+summary: El cómic tiene numerosos ejemplos de niños, más o menos terribles, en su historia. Algunos han marcado toda una época
+  y, aún hoy, gozan de una gran popularidad…
 date: '2025-03-10T23:59:59'
 authors:
 - roof77
@@ -31,9 +31,7 @@ nota: Muy recomendable
 
 ## Sinopsis
 
-Zounds! Spaceman Spiff, Stupendous Man, the ferocious tiger Hobbes, and the rest of Calvin's riotous imagination are all included in The Days Are Just Packed.
-
-Calvin, the self-proclaimed "Boy of Destiny," continues to save the universe with his alter egos, Spaceman Spiff and Stupendous Man, at least until Miss Wormwood or his mother bring him back to reality. Susie, Calvin's nemesis and love interest, remains Calvin's favorite target. And when he's not recovering from a ferocious tiger attack, Calvin creates hideous snowmen, plays a moral cat-and-mouse game with Santa, conducts his infamous Dad polls, and combats the monsters under his bed.
+El cómic tiene numerosos ejemplos de niños, más o menos terribles, en su historia. Algunos han marcado toda una época y, aún hoy, gozan de una gran popularidad como Carlitos o Mafalda. Calvin es el moderno heredero de todos ellos y una de las criatura
 
 ## Ficha del libro
 

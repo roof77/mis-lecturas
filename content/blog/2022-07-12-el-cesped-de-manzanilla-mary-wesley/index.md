@@ -44,7 +44,7 @@ Agosto de 1939. En la casa familiar de Cornualles, en la cima de un acantilado, 
 - **Colaboradores:** [Catalina Martínez Muñoz](/autores/catalina-martinez-munoz/) (translator)
 - **Editorial:** Alba editorial
 - **Formato:** Paperback, 464 páginas
-- **Idioma:** English
+- **Idioma:** Español
 - **ISBN:** 8490658706 / 9788490658703
 - **Publicación original:** 1984
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Histórico](/tags/historico/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/), [Literatura británica](/tags/literatura-britanica/), [Guerra](/tags/guerra/), [Siglo XX](/tags/siglo-xx/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/)

@@ -1,7 +1,7 @@
 ---
 title: '#649 · Maison Ikkoku 1'
-summary: "Acclaimed author Rumiko Takahashi’s classic romantic comedy about finding your path in life.\r\n\r\nYusaku Godai\
-  \ didn’t get accepted into college on the first try…"
+summary: Una de las mejores obras de una de las mejores autoras de manga de todos los tiempos. La publicaremos en 10 tomos
+  en formato grande, la misma edición de lujo…
 date: '2024-06-06T23:59:59'
 authors:
 - roof77
@@ -34,9 +34,7 @@ nota: Muy bien
 
 ## Sinopsis
 
-Acclaimed author Rumiko Takahashi’s classic romantic comedy about finding your path in life.
-
-Yusaku Godai didn’t get accepted into college on the first try, so he’s studying to retake the entrance exams. But living in a dilapidated building full of eccentric and noisy tenants is making it hard for him to achieve his goals. Now that a beautiful woman has moved in to become the new resident manager, Godai is driven to distraction!
+Una de las mejores obras de una de las mejores autoras de manga de todos los tiempos. La publicaremos en 10 tomos en formato grande, la misma edición de lujo japonesa que recibe el nombre "wide edition", incluyendo todas las portadas a color de la serie original en formato tankobon. Maison Ikkoku cuenta la historia de amores, desamores, encuentros y desencuentros entre Kyôko, la nueva encargada de la pensión Ikkoku, y uno de los inquilinos, un estudiante llamado Godai. Una comedia de enredos con las que reirás a mandíbula batiente.
 
 ## Ficha del libro
 

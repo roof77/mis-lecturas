@@ -1,7 +1,7 @@
 ---
 title: '#972 · La cantina de medianoche 10'
-summary: Torna, con un volume sorprendente, il manga gourmet di Abe Yaro. Le generazioni che si susseguono, le tradizioni
-  che dalla tavola creano legami anche tra…
+summary: “El local abre desde las doce de la noche hasta las siete de la madrugada. Lo conocen como ‘la cantina de medianoche’.
+  En la carta solo hay caldo de cerdo…
 date: '2026-11-06T23:59:59'
 authors:
 - roof77
@@ -33,7 +33,9 @@ nota: Recomendable
 
 ## Sinopsis
 
-Torna, con un volume sorprendente, il manga gourmet di Abe Yaro. Le generazioni che si susseguono, le tradizioni che dalla tavola creano legami anche tra persone diversissime tra loro, il senso di familiarità che scaturisce dalla condivisione di un pasto nel cuore di una notte a Tokyo. Sono gli ingredienti di queste storie, in cui l’autore sbriciola pregiudizi e approfondisce personaggi con una maestria unica e degna della sua fama planetaria.
+“El local abre desde las doce de la noche hasta las siete de la madrugada. Lo conocen como ‘la cantina de medianoche’. En la carta solo hay caldo de cerdo, pero la gente pide lo que quiera y, si se puede hacer, lo preparo con mucho gusto”.
+
+ Esa minúscula taberna no tiene nombre, su dueño tampoco. Sin embargo, en el barrio de Shinjuku, todo el mundo los conoce. Abierta desde las doce de la noche hasta las siete de la madrugada, acoge a los noctámbulos de Tokio: boxeadores, prostitutas, actores porno, policías y yakuzas acaban allí para tomar caldo, ramen o sopa de miso, según lo que haya en la cocina. Cada plato da lugar a un encuentro, una historia.
 
 ## Ficha del libro
 

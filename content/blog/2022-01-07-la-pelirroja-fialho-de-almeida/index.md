@@ -1,7 +1,7 @@
 ---
 title: '#514 · La pelirroja'
-summary: Fialho de Almeida (1857-1911) pertence àquela família de médicos que se tornam escritores porque vêem na literatura
-  uma forma de medicina e na palavra um ácido…
+summary: La Pelirroja cuenta la fascinante historia de una joven, hija de un enterrador, víctima de sus deseos de amor, prosperidad
+  y pasiones. Es, sin duda, una de las…
 date: '2022-01-07T23:59:59'
 authors:
 - roof77
@@ -30,7 +30,7 @@ nota: Bien
 
 ## Sinopsis
 
-Fialho de Almeida (1857-1911) pertence àquela família de médicos que se tornam escritores porque vêem na literatura uma forma de medicina e na palavra um ácido corrosivo mas terapêutico. Fialho tomou a sociedade humana como um corpo cuja anatomia só podia ser conhecida depois de friamente dissecada a bisturi. O primeiro cadáver que ele cortou com os instrumentos cirúrgicos da literatura foi o da Ruiva, essa compleição de estátua num corpo de operária lisboeta, em 1878. Tinha vinte anos e o resultado é uma nova histologia social. Louis- -Ferdinand Céline, médico como ele, escreverá depois o breviário da profissão destes novos higienistas: saturar o negro do negro, saciar o veneno de veneno, porque as epidemias só desaparecem quando os micróbios se enjoam das suas toxinas.
+La Pelirroja cuenta la fascinante historia de una joven, hija de un enterrador, víctima de sus deseos de amor, prosperidad y pasiones. Es, sin duda, una de las novelas más singulares y atrevidas, por su contenido erótico y su crítica social, de la literatura portuguesa del XIX, y fue la primera obra maestra, inédita en español hasta hoy, de Fialho de Almeida, cuyos libros producían en Fernando Pessoa, según nos cuenta en el Libro del desasosiego, «un placer intangible». Algunos críticos consideran a Fialho el Dickens portugués, otros el reverso de Eça de Queiroz, y todos el mejor retratista de la Lisboa popular. Desde niño, antes de estudiar Medicina, trabajó en una mísera farmacia, en la que pasó día y noche, durmiendo sobre una tabla. Allí conoció a muchos de los personajes recreados en estas páginas. La Pelirroja ha sido definida, al ser rescatada en Portugal recientemente, como parte de una «histología social» similar a la que desarrollaría más tarde en sus novelas el también médico y escritor Louis-Ferdinand Céline.
 
 ## Ficha del libro
 

@@ -1,7 +1,7 @@
 ---
 title: '#835 · Buddy y los Bradley, vol. 2: La tribu De Los Bradley'
-summary: Meet the Bradleys, America's most dysfunctional family. Yes, even more dysfunctional than the Simpsons, though it's
-  no surprise that Groening has cited the…
+summary: 'Asistimos una vez más a las patéticas peripecias de nuestra familia favorita: Buddy sigue teniendo unos padres más
+  cretinos y unos hermanos más tontos que los…'
 date: '2026-05-11T23:59:59'
 authors:
 - roof77
@@ -25,7 +25,7 @@ nota: Bien
 
 ## Sinopsis
 
-Meet the Bradleys, America's most dysfunctional family. Yes, even more dysfunctional than the Simpsons, though it's no surprise that Groening has cited the Bradleys as an early influence on his hit TV show. The best-selling humor cartoonist of his generation--the Bradleys remain Peter Bagge's most enduring creation. Created during the 1980s, this family for the ages has its roots firmly planted in All In the Family's Bunker family and MAD magazine, with a healthy punk rock anger occasionally exploding. Trenchant, caustic, but always hilarious, Bagge never fails to temper his anger with some of the most acute characterization in comics.
+Asistimos una vez más a las patéticas peripecias de nuestra familia favorita: Buddy sigue teniendo unos padres más cretinos y unos hermanos más tontos que los tuyos, así que prepárate a disfrutar con una sesión inolvidable de carjadas. Por si fuera poco, te ofrecemos en exclusiva lo nunca visto: ¡Buddy Bradley se independiza! En resumen, un cómic que demuestra la subnormalidad profunda del ser humano: por suerte, la risa no te dejará pensar.
 
 ## Ficha del libro
 

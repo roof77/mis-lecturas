@@ -1,7 +1,7 @@
 ---
 title: '#55 · Los premios Hugo 1955-1961'
-summary: "Nine award-winning stories for the years 1955 to 1961, each with an introduction by Isaac Asimov. — \r\n\r\nContents:\
-  \ \r\n\r\n— 1955: 13th Convention, Cleveland — 1-…"
+summary: "Los autores más importantes con los relatos que les consagraron como maestros de la ciencia ficción.\r\n\r\nPrimer\
+  \ volumen de una biblioteca indispensable para los…"
 date: '2014-07-26T23:59:58'
 authors:
 - roof77
@@ -32,21 +32,31 @@ nota: '3'
 
 ## Sinopsis
 
-Nine award-winning stories for the years 1955 to 1961, each with an introduction by Isaac Asimov. — 
+Los autores más importantes con los relatos que les consagraron como maestros de la ciencia ficción.
 
-Contents: 
+Primer volumen de una biblioteca indispensable para los amantes del género o para todo aquel que quiera trabar conocimiento del mismo: la génesis del premio más importante que se concede anualmente por votación entre los aficionados.
 
-— 1955: 13th Convention, Cleveland — 1- The Darfsteller by Walter M. Miller, Jr. (novelette) — 2- Allamagoosa by Eric Frank Russel (short story)
+Los nueve relatos ganadores desde 1955 a 1961, con una introducción de Isaac Asimov para cada uno de ellos.
 
-— 1956: 14th Convention, New York — 3- Exploration Team by Murray Leinster (novelette) — 4- The Star by Arthur C. Clarke (short story)
+Contenido:
 
-— 1958: 16th Convention, Los Angeles — 5- Or All the Seas With Oysters by Avram Davidson (short story)
+The Darfsteller (El actor) Copyright © 1955 by Street & Smith Publications, Inc. Con permiso del autor.
 
-- 1959: 17th Convention, Detroit - 6- The Big Front Yard by Clifford D. Simak (novelette) - 7- The Hell-Bound Train by Robert Bloch (short story)
+Allamagoosa (Artefacto) Copyright © 1955 by Street & Smith Publications, Inc. Con permiso del autor.
 
-- 1960: 18th convention, Pittsburgh - 8- Flowers for Algernon by Daniel Keyes (novelette)
+Exploration Team (Equipo de exploración) Copyright © 1956 by Street & Smith Publications, Inc. Con permiso del autor.
 
-- 1961: 19th Convention, Seattle - 9- The Longest Voyage by Poul Anderson(novelette)
+The Star (La estrella) Copyright © 1955 by Royal Publications, Inc. Con permiso del autor y de su agente, Scott Meredith.
+
+All the seas with oysters (Todos los mares llenos de ostras). Copyright © 1958 by Galaxy Publishing Corp. Con permiso del autor y de Robert P. Mills.
+
+The big front yard (El gran patio delantero). Copyright © 1958 by Street & Smith Publications, Inc. Con permiso del autor y de Robert P. Mills.
+
+The hell—bound train (Tren al infierno). Copyright © 1958 by Mercury Press, Ine. Con permiso del autor y de Harry Altshuler.
+
+Flowers for Algernon (Flores para Algernon). Copyright © 1959 by Daniel Keyes. Con permiso del autor y de Robert P. Mills.
+
+The longest voyage (El viaje más largo). Copyright © 1960 by Street & Smith Publieations, Inc. Con permiso del autor y de Scott Meredith.
 
 ## Ficha del libro
 

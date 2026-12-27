@@ -1,7 +1,9 @@
 ---
 title: '#669 · Akira, No. 6'
-summary: The explosive finale to one of graphic fiction's greatest achievements is here! The mad psychic colossus Tetsuo,
-  the world's military, and the remaining…
+summary: 'ÚLTIMO VOLUMEN DE ESTE CLÁSICO MODERNO DEL MANGA
+
+
+  Tetsuo ha destrozado la superficie de la Luna por puro placer y su locura aumenta a la par que sus poderes…'
 date: '2024-07-21T23:59:58'
 authors:
 - roof77
@@ -34,7 +36,9 @@ nota: Muy bien
 
 ## Sinopsis
 
-The explosive finale to one of graphic fiction's greatest achievements is here! The mad psychic colossus Tetsuo, the world's military, and the remaining psychics of The Project face off -- with the child psychic god, Akira, the wild card -- in what may not only decide the fate of mankind, but may determine the next step in human evolution! This long-awaited volume -- a staggering 440 pages -- features the impossible-to-find final chapters of Akira, never before collected in the U.S., presented as they were intended to be seen in their original, stunning black and white! Featuring a revised translation and top-quality art reproduction, this is the final edition of one of comics' definitive works, a six-volume epic of over two thousand pages. Katsuhiro Otomo's entire masterpiece is finally available -- only from Dark Horse!
+ÚLTIMO VOLUMEN DE ESTE CLÁSICO MODERNO DEL MANGA
+
+Tetsuo ha destrozado la superficie de la Luna por puro placer y su locura aumenta a la par que sus poderes. Además, está perdiendo el control de la energía inconmensurable que habita en su interior y, poco a poco, se está convirtiendo en un monstruo sin precedentes. Ahora el destino de la Tierra yace en las manos de los humanos... y en la mente de un niño. ¡Llega el desenlace del clásico de Katsuhiro Otomo!
 
 ## Ficha del libro
 

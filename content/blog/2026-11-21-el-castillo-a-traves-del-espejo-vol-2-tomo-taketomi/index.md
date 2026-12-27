@@ -1,7 +1,7 @@
 ---
 title: '#983 · El castillo a través del espejo, Vol. 2'
-summary: 'Sette ragazzini delle medie si ritrovano in un bizzarro castello delle meraviglie: l''unico punto in comune è che
-  nessuno di loro va a scuola. Kokoro inizia a…'
+summary: Siete estudiantes de secundaria reunidos en un misterioso castillo. El único punto en común entre ellos es que no
+  van a clase durante el día. Kokoro comienza a…
 date: '2026-11-21T23:59:58'
 authors:
 - roof77
@@ -36,7 +36,7 @@ nota: Recomendable
 
 ## Sinopsis
 
-Sette ragazzini delle medie si ritrovano in un bizzarro castello delle meraviglie: l'unico punto in comune è che nessuno di loro va a scuola. Kokoro inizia a trovarsi a suo agio al castello, quando Ureshino li abbandona dicendo che sarebbe tornato a scuola... il ragazzo però torna dopo la pausa estiva e sul suo viso c'è una vistosa ferita... Adattamento a fumetti del romanzo campione d'incassi in Giappone, direttamente dalle pagine di Ultra Jump.
+Siete estudiantes de secundaria reunidos en un misterioso castillo. El único punto en común entre ellos es que no van a clase durante el día. Kokoro comienza a sentir que el castillo es el único lugar en el que se siente a salvo, pero, un día, Ureshino dice que empezará a ir al instituto. Sin embargo, pasadas las vacaciones de verano, regresa al castillo con heridas y magulladuras en la cara. Poco a poco los secretos van saliendo a la luz a medida que las reglas son dictadas por el señor Lobo...
 
 ## Ficha del libro
 

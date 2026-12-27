@@ -1,7 +1,7 @@
 ---
 title: '#657 · Maison Ikkoku tomo 8'
-summary: Maison Ikkoku unterscheidet sich etwas von Rumiko Takahashis verrücktchaotischen Standartwerken wie Ranma 1/2 oder
-  Inu Yasha. Der uns vertraute Takahashi-Witz…
+summary: Maison Ikkoku (en su primera edición en España se la conoció como Juliette je t´aime) cuenta la historia de amores,
+  desamores, encuentros y desencuentros entre…
 date: '2024-06-28T23:59:59'
 authors:
 - roof77
@@ -33,7 +33,7 @@ nota: Recomendable
 
 ## Sinopsis
 
-Maison Ikkoku unterscheidet sich etwas von Rumiko Takahashis verrücktchaotischen Standartwerken wie Ranma 1/2 oder Inu Yasha. Der uns vertraute Takahashi-Witz geht jedoch nicht verloren, sondern entwickelt sich auf eine ganz eigene, charmante Art und Weise. Maison Ikkoku ist eine fröhliche Liebeskomödie mit einem Tick Realität.
+Maison Ikkoku (en su primera edición en España se la conoció como Juliette je t´aime) cuenta la historia de amores, desamores, encuentros y desencuentros entre Kyôko, la nueva encargada de la pensión Ikkoku, y uno de los inquilinos, un estudiante llamado Godai. Una comedia de enredos con la que reirás a mandíbula batiente.
 
 ## Ficha del libro
 

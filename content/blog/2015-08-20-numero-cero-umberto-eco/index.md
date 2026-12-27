@@ -49,7 +49,7 @@ Todo parece ir sobre ruedas hasta que un cadáver tendido en una callejuela de M
 - **Colaboradores:** [Helena Lozano Miralles](/autores/helena-lozano-miralles/) (Translator)
 - **Editorial:** Lumen
 - **Formato:** Kindle Edition, 192 páginas
-- **Idioma:** Italian
+- **Idioma:** Español
 - **ISBN:** 8426402372 / 9788426402370
 - **Publicación original:** 2015
 - **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Literatura italiana](/tags/literatura-italiana/), [Literatura](/tags/literatura/), [Italia](/tags/italia/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/)

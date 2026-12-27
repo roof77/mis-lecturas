@@ -1,7 +1,7 @@
 ---
 title: '#625 · Providence'
-summary: Il capolavoro lovecraftiano di Alan Moore e Jacen Burrows raccolto in un prestigioso volume in grande formato e con
-  finiture di pregio! È il 1919 e l’ambizioso…
+summary: Providence es una serie limitada de cómics de doce números escrita por Alan Moore e ilustrada por Jacen Burrows.
+  Fue publicada por la compañía estadounidense…
 date: '2024-03-05T23:59:59'
 authors:
 - roof77
@@ -27,7 +27,9 @@ nota: No es para mi
 
 ## Sinopsis
 
-Il capolavoro lovecraftiano di Alan Moore e Jacen Burrows raccolto in un prestigioso volume in grande formato e con finiture di pregio! È il 1919 e l’ambizioso giornalista Robert Black si è imbarcato nell’impresa di scrivere un libro sul lato oscuro degli Stati Uniti. Quello che il giovane non sa è che si sta per aprire intorno a lui una voragine di orrore cosmico che cambierà la sua vita per sempre.
+Providence es una serie limitada de cómics de doce números escrita por Alan Moore e ilustrada por Jacen Burrows. Fue publicada por la compañía estadounidense Avatar Press de 2015 a 2017. La historia es una precuela y una secuela de las historias anteriores de Moore Neonomicon y The Courtyard y forma parte de los Mitos de Cthulhu de H. P. Lovecraft.
+
+Localiza su historia en 1919 y sigue los pasos de un periodista judío llamado Robert Black que abandona su trabajo como redactor en el periódico The New York Herald para viajar a Nueva Inglaterra con la misión de recabar información para escribir una novela sobre la cara oculta de la sociedad americana.
 
 ## Ficha del libro
 

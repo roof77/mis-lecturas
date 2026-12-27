@@ -41,7 +41,7 @@ Al principio nadie nota su ausencia pero pasado un tiempo la gente empieza a pre
 - **Colaboradores:** [Martin Lexell](/autores/martin-lexell/) (Translator), [Mónica Corral Frías](/autores/monica-corral-frias/) (Translator)
 - **Editorial:** Alfaguara
 - **Formato:** Kindle Edition, 251 páginas
-- **Idioma:** English
+- **Idioma:** Español
 - **ISBN:** 8420419745 / 9788420419749
 - **Publicación original:** 2013-04-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Suecia](/tags/suecia/), [Literatura sueca](/tags/literatura-sueca/)

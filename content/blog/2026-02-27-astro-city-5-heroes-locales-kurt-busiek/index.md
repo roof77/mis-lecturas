@@ -1,7 +1,7 @@
 ---
 title: '#805 · Astro City #5: Héroes locales'
-summary: LOCAL HEROES kicks off with three stand- alone stories that reintroduce the heroes and villains of Astro City, followed
-  by the 2-part tale "Dark Ages." The…
+summary: PARA SER UN HÉROE EN ASTRO CITY NO ES OBLIGATORIO TENER SUPERPODERESNo solo aquellos que vuelan y lanzan rayos son
+  héroes en Astro City… Porteros, actores de…
 date: '2026-02-27T23:59:59'
 authors:
 - roof77
@@ -32,7 +32,7 @@ nota: Muy bien
 
 ## Sinopsis
 
-LOCAL HEROES kicks off with three stand- alone stories that reintroduce the heroes and villains of Astro City, followed by the 2-part tale "Dark Ages." The series begins with the tale "Newcomers," introducing Pete Donacek, the genial doorman at one of Astro City's finest hotels. New to the city? Want to see the heroes? Pete knows the best places, where you're most likely to spot 'em, and the neighborhoods to avoid. But Pete was a newcomer to the city himself once - and has a story of his own to tell.
+PARA SER UN HÉROE EN ASTRO CITY NO ES OBLIGATORIO TENER SUPERPODERESNo solo aquellos que vuelan y lanzan rayos son héroes en Astro City… Porteros, actores de segunda y abogados fracasados protagonizan historias tan fascinantes como ellos. Son nuestros ¡Héroes Locales! Kurt Busiek continúa su multipremiada serie con nuevas historias repetas de horror, aventura, y sobre todo de humanidad.
 
 ## Ficha del libro
 

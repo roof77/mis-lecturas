@@ -43,7 +43,7 @@ Josie Schuller es el prototipo de ama de casa, esposa y madre perfecta, ¡pero t
 - **Colaboradores:** [Jamie S. Rich](/autores/jamie-s-rich/) (Author)
 - **Editorial:** Dark Horse
 - **Formato:** Unknown Binding, 32 páginas
-- **Idioma:** English
+- **Idioma:** Español
 - **Publicación original:** 2015-04-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción histórica](/tags/ficcion-historica/)
 - **Ficha en Goodreads:** [Lady Killer #4](https://www.goodreads.com/book/show/25272003-lady-killer-4)
