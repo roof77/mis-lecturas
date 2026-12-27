@@ -50,7 +50,7 @@ Al fin Zack se va convertir en un héroe. Pero a pesar del terror y la emoción 
 - **Formato:** Paperback, 428 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8466658939 / 9788466658935
-- **Publicación original:** 2016-03-30
+- **Publicación original:** 2015-07-14
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Aventuras](/tags/aventuras/), [Extraterrestres](/tags/extraterrestres/), [Adultos](/tags/adultos/), [Espacio](/tags/espacio/)
 - **Personajes:** Zackary Lightman, Alexis Larkin, Xavier Ulysses Lightman, Pamela Lightman
 - **Premios ganados:** Golden Duck Award (2016)

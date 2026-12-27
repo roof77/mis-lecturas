@@ -46,7 +46,7 @@ Partiendo de la historia familiar de Shakespeare, Maggie O’Farrell transita en
 - **Formato:** Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417977589 / 9788417977580
-- **Publicación original:** 2021-02-22
+- **Publicación original:** 2020-03-31
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/), [Shakespeare](/tags/shakespeare/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/)
 - **Personajes:** Anne Hathaway, Hamnet Shakespeare, William Shakespeare
 - **Lugares:** Warwickshire, England (United Kingdom), England, Stratford-upon-Avon, Warwickshire, England

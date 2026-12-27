@@ -45,7 +45,7 @@ Cinco estudiantes universitarios, fascinados por un profesor carismático y esno
 - **Formato:** Paperback, 574 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8401327946 / 9788401327940
-- **Publicación original:** 2000-01-01
+- **Publicación original:** 1992-09-16
 - **Géneros:** [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Misterio](/tags/misterio/), [Clásico](/tags/clasico/), [Thriller](/tags/thriller/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
 - **Personajes:** Richard Papen, Camilla Macaulay, Julian Morrow, Charles Macaulay, Henry Winter, Edmund Corcoran, Francis Abernathy
 - **Lugares:** Hampden College, Vermont (United States), Vermont (United States), The United States of America, New England (United States)

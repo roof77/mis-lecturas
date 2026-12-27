@@ -48,7 +48,7 @@ El recuerdo de haber subido a una noria con una mujer mayor desconocida. ¿Pero 
 - **Formato:** Paperback, 188 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387506971
-- **Publicación original:** 2025-05-28
+- **Publicación original:** 2015-12-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Drama](/tags/drama/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [LGTBIQ+](/tags/lgtbiq/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 7](https://www.goodreads.com/book/show/233048825-dentro-de-mari-7)
 

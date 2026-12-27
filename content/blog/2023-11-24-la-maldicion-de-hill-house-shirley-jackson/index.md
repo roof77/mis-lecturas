@@ -44,11 +44,11 @@ La maldición de Hill House (The Haunting of Hill House, 1959), considerada una 
 - **Editorial:** Valdemar
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2008-01-01
+- **Publicación original:** 1959-10-16
 - **Géneros:** [Terror](/tags/terror/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Misterio](/tags/misterio/), [Paranormal](/tags/paranormal/), [Club de lectura](/tags/club-de-lectura/), [Thriller](/tags/thriller/), [Fantasmas](/tags/fantasmas/)
 - **Personajes:** Dr. John Montague, Eleanor Vance, Theodora (The Haunting of Hill House), Luke Sanderson, Mrs. Montague, Arthur Parker (The Haunting of Hill House), Mrs. Dudley
 - **Lugares:** The United States of America
-- **Premios ganados:** National Book Award Finalist (-315590400000)
+- **Premios ganados:** National Book Award Finalist (1960)
 - **Ficha en Goodreads:** [La maldición de Hill House](https://www.goodreads.com/book/show/12604607-la-maldici-n-de-hill-house)
 
 ## Mi lectura

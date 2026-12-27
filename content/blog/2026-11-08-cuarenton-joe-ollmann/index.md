@@ -43,7 +43,7 @@ El encaprichamiento de John se convierte en obsesión y un email azaroso y fatí
 - **Formato:** Paperback, 172 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8478339736 / 9788478339730
-- **Publicación original:** 2012-03-01
+- **Publicación original:** 2011-03-01
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Adultos](/tags/adultos/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [Cuarentón](https://www.goodreads.com/book/show/17971089-cuarent-n)
 

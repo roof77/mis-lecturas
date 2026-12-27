@@ -46,7 +46,7 @@ Hija de una estrella de cine narcisista y de un billonario, una Navidad Madison 
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439726694 / 9788439726692
-- **Publicación original:** 2013-06-06
+- **Publicación original:** 2011-10-18
 - **Géneros:** [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Comedia](/tags/comedia/), [Adultos](/tags/adultos/), [Sobrenatural](/tags/sobrenatural/), [Sátira](/tags/satira/)
 - **Personajes:** Madison "Maddy" Spencer
 - **Lugares:** Hell

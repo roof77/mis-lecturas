@@ -44,10 +44,10 @@ El río donde viven Topo, Ratón, Tejón, Sapo, las nutrias y los demás habitan
 - **Formato:** Paperback, 313 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477025983 / 9788477025986
-- **Publicación original:** 2008-01-01
+- **Publicación original:** 1908-10-08
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Niños](/tags/ninos/), [Fantasía](/tags/fantasia/), [Animales](/tags/animales/), [Jovenes adultos](/tags/jovenes-adultos/), [Aventuras](/tags/aventuras/), [Literatura](/tags/literatura/)
 - **Personajes:** Badger, Otter, Mole, Rat, Toad
-- **Premios ganados:** Lewis Carroll Shelf Award (-378662400000)
+- **Premios ganados:** Lewis Carroll Shelf Award (1958)
 - **Nominaciones:** Australian Book Industry Award (ABIA) (2008)
 - **Ficha en Goodreads:** [El viento en los sauces](https://www.goodreads.com/book/show/11503050-el-viento-en-los-sauces)
 

@@ -39,7 +39,7 @@ It’s all been building to this: Alix gets hit by a bus. (She’s okay.)
 - **Editorial:** Image
 - **Formato:** Kindle Edition, 28 páginas
 - **Idioma:** English
-- **Publicación original:** 2018-04-04
+- **Publicación original:** 2018-03-21
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Sex Criminals #23: My Epiphany](https://www.goodreads.com/book/show/38218852-sex-criminals-23)
 

@@ -46,7 +46,7 @@ En la misma época, otra artista, la fotógrafa Dorothea Lange, fue contratada p
 - **Formato:** Paperback, 120 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493544817 / 9788493544812
-- **Publicación original:** 2007-05-01
+- **Publicación original:** 1936-10-05
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Clásico](/tags/clasico/), [Periodismo](/tags/periodismo/), [Ensayo](/tags/ensayo/), [EEUU](/tags/eeuu/), [Colegio](/tags/colegio/)
 - **Ficha en Goodreads:** [Los vagabundos de la cosecha](https://www.goodreads.com/book/show/4467763-los-vagabundos-de-la-cosecha)
 

@@ -43,7 +43,7 @@ Un reverendo y su hija de viaje por el Chaco, en un clima de conflictos y tormen
 - **Formato:** Paperback, 168 páginas
 - **Idioma:** Spanish
 - **ISBN:** 987269656X / 9789872696566
-- **Publicación original:** 2012-01-01
+- **Publicación original:** 2012
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Latino américa](/tags/latino-america/), [Literatura hispana](/tags/literatura-hispana/), [Novella](/tags/novella/), [Literatura](/tags/literatura/), [Religión](/tags/religion/), [Novela](/tags/novela/)
 - **Lugares:** Argentina
 - **Premios ganados:** Saltire Society Literary Award (2019), First Book Award - Edinburgh International Book Festival (2019)

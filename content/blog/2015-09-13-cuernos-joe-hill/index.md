@@ -45,7 +45,7 @@ Joe Hill, príncipe del terror y autor prodigio de la exitosa novela El traje de
 - **Formato:** Paperback, 476 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6071107164 / 9786071107169
-- **Publicación original:** 2010-10-01
+- **Publicación original:** 2010-02-07
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Sobrenatural](/tags/sobrenatural/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Ignatius Perrish, Lee Tourneau
 - **Lugares:** Gideon, New Hampshire (United States), New Hampshire (United States)

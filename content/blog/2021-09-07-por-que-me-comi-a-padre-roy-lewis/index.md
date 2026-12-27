@@ -49,7 +49,7 @@ Diferentes títulos con los que se ha editado este libro en castellano:
 - **Formato:** Kindle Edition, 169 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417507574 / 9788417507572
-- **Publicación original:** 2020-04-15
+- **Publicación original:** 1960
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ficción histórica](/tags/ficcion-historica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Clásico](/tags/clasico/), [Colegio](/tags/colegio/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Histórico](/tags/historico/)
 - **Ficha en Goodreads:** [Por qué me comí a padre](https://www.goodreads.com/book/show/55526282-por-qu-me-com-a-padre)
 

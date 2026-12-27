@@ -54,7 +54,7 @@ Laura Fernández, autora de Connerland
 - **Formato:** Paperback, 194 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494756559 / 9788494756559
-- **Publicación original:** 2018-07-09
+- **Publicación original:** 2015-10-13
 - **Géneros:** [Bizarro](/tags/bizarro/), [Terror](/tags/terror/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Vampiros](/tags/vampiros/), [Novela](/tags/novela/)
 - **Premios ganados:** Premio Guillermo de Baskerville (2019)
 - **Ficha en Goodreads:** [Porno religioso improvisado](https://www.goodreads.com/book/show/40648029-porno-religioso-improvisado)

@@ -47,7 +47,7 @@ Una scoperta sorprendente e miracolosa – eccetto che per una persona – distr
 - **Formato:** Kindle Edition, 186 páginas
 - **Idioma:** Italian
 - **ISBN:** 9791255020691
-- **Publicación original:** 2023-03-14
+- **Publicación original:** 1983-05-01
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Gótico sureño](/tags/gotico-sureno/), [Thriller](/tags/thriller/), [Histórico](/tags/historico/)
 - **Ficha en Goodreads:** [La fortuna](https://www.goodreads.com/book/show/71448863-la-fortuna)
 

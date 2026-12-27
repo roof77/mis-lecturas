@@ -41,7 +41,7 @@ Josele Santiago (Madrid, 1965) es una de las voces más inconfundibles del rock 
 - **Editorial:** CONTRA
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2026-02-25
+- **Publicación de esta edición:** 2026-02-25
 - **Ficha en Goodreads:** [Desde el jergón](https://www.goodreads.com/book/show/247055606-desde-el-jerg-n)
 
 ## Mi lectura

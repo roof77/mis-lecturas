@@ -46,7 +46,7 @@ Borracho de vodka y viviendo en una «granja» donde la única cosecha son coche
 - **Formato:** Kindle Edition, 163 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445020641 / 9788445020647
-- **Publicación original:** 2025-04-30
+- **Publicación original:** 2012-04-24
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Terror](/tags/terror/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Badasstronauts: Paletos espaciales](https://www.goodreads.com/book/show/231481248-badasstronauts)
 

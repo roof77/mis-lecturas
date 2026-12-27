@@ -46,7 +46,7 @@ A partir de este hecho histórico, Saunders despliega una historia inolvidable s
 - **Formato:** Paperback, 440 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8432233595 / 9788432233593
-- **Publicación original:** 2018-04-01
+- **Publicación original:** 2017-02-14
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Realismo mágico](/tags/realismo-magico/), [Novela](/tags/novela/), [Literatura](/tags/literatura/)
 - **Personajes:** Abraham Lincoln
 - **Lugares:** Washington, D.C. (United States)

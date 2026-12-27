@@ -40,7 +40,7 @@ Todas están descalzas.
 - **Formato:** Hardcover, 184 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412417437 / 9788412417432
-- **Publicación original:** 2021-10-28
+- **Publicación de esta edición:** 2021-10-28
 - **Ficha en Goodreads:** [Todas las chicas descalzas](https://www.goodreads.com/book/show/59519410-todas-las-chicas-descalzas)
 
 ## Mi lectura

@@ -39,7 +39,7 @@ Fialho de Almeida (1857-1911) pertence àquela família de médicos que se torna
 - **Editorial:** Editorial Periférica
 - **Formato:** Paperback, 153 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2006-04-01
+- **Publicación original:** 1878
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura portuguesa](/tags/literatura-portuguesa/), [Portugal](/tags/portugal/), [Romance](/tags/romance/)
 - **Ficha en Goodreads:** [La pelirroja](https://www.goodreads.com/book/show/30162057-la-pelirroja)
 

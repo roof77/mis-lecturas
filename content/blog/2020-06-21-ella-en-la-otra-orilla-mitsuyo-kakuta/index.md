@@ -49,7 +49,7 @@ Una novela rica en sensibilidad y en análisis psicológicos sobre la dificultad
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8481097365 / 9788481097368
-- **Publicación original:** 2016-10-19
+- **Publicación original:** 2004-11-09
 - **Géneros:** [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción](/tags/ficcion/), [Ásia](/tags/asia/), [Novela](/tags/novela/), [Literatura asiática](/tags/literatura-asiatica/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Siglo XXI](/tags/siglo-xxi/)
 - **Lugares:** Japan
 - **Premios ganados:** Naoki Prize 直木三十五賞 (2004)

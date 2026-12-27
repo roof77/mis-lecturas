@@ -46,7 +46,7 @@ Pasado y presente vuelven a verse las caras. Shôya sufre el rechazo de sus comp
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849449001X / 9788494490019
-- **Publicación original:** 2015-12-31
+- **Publicación original:** 2014-10-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Shonen](/tags/shonen/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 6](https://www.goodreads.com/book/show/28480253-a-silent-voice-vol-6)
 

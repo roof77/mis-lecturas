@@ -50,7 +50,7 @@ P. Djèlí Clark, una de las revelaciones de la ficción especulativa de nuestro
 - **Formato:** Paperback, 214 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412928423 / 9788412928426
-- **Publicación original:** 2025-05-21
+- **Publicación original:** 2024-08-06
 - **Géneros:** [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Misterio](/tags/misterio/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Alta fantasía](/tags/alta-fantasia/)
 - **Premios ganados:** ALA Alex Award (2025)
 - **Nominaciones:** Locus Award (2025), She Reads Best of Award (2024), Readers' Favorite Fantasy (2024)

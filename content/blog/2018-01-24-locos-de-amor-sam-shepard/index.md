@@ -43,7 +43,7 @@ En un zarrapastroso motel en el confín del desierto de Mojave dos destructivos 
 - **Formato:** Hardcover, 106 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433912720 / 9788433912725
-- **Publicación original:** 2006-04-18
+- **Publicación original:** 1983
 - **Géneros:** [Teatro](/tags/teatro/), [Drama](/tags/drama/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Universidad](/tags/universidad/), [EEUU](/tags/eeuu/), [Romance](/tags/romance/)
 - **Premios ganados:** Obie (1984)
 - **Ficha en Goodreads:** [Locos de amor](https://www.goodreads.com/book/show/687389.Locos_de_amor)

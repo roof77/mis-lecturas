@@ -53,7 +53,7 @@ Humor y amor, como en toda rima fácil, al mismo tiempo que —otra rima— dolo
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841521765X / 9788415217657
-- **Publicación original:** 2014-01-01
+- **Publicación original:** 1962
 - **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Romance](/tags/romance/), [Mujeres](/tags/mujeres/), [Coming of age](/tags/coming-of-age/), [Clásicos modernos](/tags/clasicos-modernos/)
 - **Personajes:** Baba Brennan, Kate Brady, Eugene Gaillard
 - **Nominaciones:** Premio Grinzane Cavour (1991)

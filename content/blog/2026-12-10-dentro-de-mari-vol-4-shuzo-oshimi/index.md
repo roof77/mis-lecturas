@@ -44,7 +44,7 @@ Las amigas me han echado del grupo, uno de los chicos me presiona para que nos e
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387506049
-- **Publicación original:** 2024-11-27
+- **Publicación original:** 2014-11-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Drama](/tags/drama/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Japón](/tags/japon/), [Romance](/tags/romance/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 4](https://www.goodreads.com/book/show/221536614-dentro-de-mari-vol-4)
 

@@ -56,7 +56,7 @@ Hilarious, fearless and utterly outrageous, Lolito is a truly twenty-first centu
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** English
 - **ISBN:** 1782111581 / 9781782111580
-- **Publicación original:** 2013-08-01
+- **Publicación original:** 2013
 - **Géneros:** [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Coming of age](/tags/coming-of-age/), [Romance](/tags/romance/), [Ficción adulta](/tags/ficcion-adulta/), [Literatura](/tags/literatura/), [Comedia](/tags/comedia/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/)
 - **Premios ganados:** Somerset Maugham Award (2015), Jerwood Fiction Uncovered Prize (2014)
 - **Ficha en Goodreads:** [Lolito](https://www.goodreads.com/book/show/18169682-lolito)

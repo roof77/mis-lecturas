@@ -45,7 +45,7 @@ nota: Muy recomendable
 - **Formato:** Paperback, 72 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8495359472 / 9788495359476
-- **Publicación original:** 2002-01-18
+- **Publicación original:** 1922-08-10
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Relatos](/tags/relatos/), [Literatura alemana](/tags/literatura-alemana/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Drama](/tags/drama/), [Novella](/tags/novella/)
 - **Ficha en Goodreads:** [Carta de una desconocida](https://www.goodreads.com/book/show/45732.Carta_de_una_desconocida)
 

@@ -48,7 +48,7 @@ Además de la novela breve que da título al volumen, galardonada con el premio 
 - **Formato:** Paperback, 143 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491814566 / 9788491814566
-- **Publicación original:** 2019-05-09
+- **Publicación original:** 2016-01-20
 - **Géneros:** [Japón](/tags/japon/), [Ásia](/tags/asia/), [Literatura japanesa](/tags/literatura-japanesa/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Fantasía](/tags/fantasia/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Premios ganados:** Akutagawa Prize 芥川龍之介賞 (2015)
 - **Ficha en Goodreads:** [Mi marido es de otra especie](https://www.goodreads.com/book/show/45717173-mi-marido-es-de-otra-especie)

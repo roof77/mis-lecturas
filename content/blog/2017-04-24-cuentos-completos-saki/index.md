@@ -44,7 +44,7 @@ Empiezas un cuento de Saki y lo acabas. Acabas uno y tienes que empezar otro, y 
 - **Formato:** Paperback, 840 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849342787X / 9788493427870
-- **Publicación original:** 2005-11-01
+- **Publicación original:** 1930
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Humor](/tags/humor/), [Literatura](/tags/literatura/), [Terror](/tags/terror/), [Sátira](/tags/satira/), [Literatura británica](/tags/literatura-britanica/), [Antología](/tags/antologia/), [Moderno](/tags/moderno/)
 - **Ficha en Goodreads:** [Cuentos completos](https://www.goodreads.com/book/show/8763588-cuentos-completos-alfanhu)
 

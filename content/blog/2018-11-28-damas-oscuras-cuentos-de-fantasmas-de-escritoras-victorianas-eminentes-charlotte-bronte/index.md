@@ -85,7 +85,7 @@ Porque si hay algo que caracteriza a los victorianos es su maestría a la hora d
 - **Formato:** Paperback, 496 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788416542970
-- **Publicación original:** 2017-11-13
+- **Publicación original:** 2017-11-01
 - **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Clásico](/tags/clasico/), [Paranormal](/tags/paranormal/), [Victoriano](/tags/victoriano/), [Gótico](/tags/gotico/), [Halloween](/tags/halloween/), [Oscuro](/tags/oscuro/)
 - **Ficha en Goodreads:** [Damas oscuras: Cuentos de fantasmas de escritoras victorianas eminentes](https://www.goodreads.com/book/show/36240327-damas-oscuras)
 

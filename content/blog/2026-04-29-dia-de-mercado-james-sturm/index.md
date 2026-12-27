@@ -40,7 +40,7 @@ La vida de Mendleman, futuro padre, se ve trastornada cuando descubre que no pue
 - **Formato:** Hardcover, 96 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492769491 / 9788492769490
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 2010
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Judaismo](/tags/judaismo/), [Ficción adulta](/tags/ficcion-adulta/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Día de mercado](https://www.goodreads.com/book/show/11106982-d-a-de-mercado)
 

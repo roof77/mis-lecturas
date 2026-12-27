@@ -43,7 +43,7 @@ After Ian Curtis’s suicide in 1980, the members of Joy Division reformed as Ne
 - **Formato:** Paperback, 448 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494968440 / 9788494968440
-- **Publicación original:** 2019-12-01
+- **Publicación original:** 2008-06-02
 - **Géneros:** [Música](/tags/musica/), [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Historia](/tags/historia/), [Cultura Pop](/tags/cultura-pop/), [Autobiografía](/tags/autobiografia/), [Literatura británica](/tags/literatura-britanica/), [Negocios](/tags/negocios/)
 - **Ficha en Goodreads:** [The Haçienda: Cómo no dirigir un club](https://www.goodreads.com/book/show/44025626-the-ha-ienda)
 

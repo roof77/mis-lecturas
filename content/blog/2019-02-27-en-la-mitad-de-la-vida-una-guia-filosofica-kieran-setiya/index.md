@@ -50,7 +50,7 @@ Ranging from Aristotle, Schopenhauer, and John Stuart Mill to Virginia Woolf and
 - **Formato:** Paperback, 216 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417007733 / 9788417007737
-- **Publicación original:** 2019-01-21
+- **Publicación original:** 2017-10-20
 - **Géneros:** [Filosofía](/tags/filosofia/), [No Ficción](/tags/no-ficcion/), [Autoayuda](/tags/autoayuda/), [Psicología](/tags/psicologia/), [Desarrollo personal](/tags/desarrollo-personal/), [Salud](/tags/salud/), [Salud mentál](/tags/salud-mental/), [Ciencia](/tags/ciencia/)
 - **Ficha en Goodreads:** [En la mitad de la vida: una guía filosófica](https://www.goodreads.com/book/show/43982486-en-la-mitad-de-la-vida)
 

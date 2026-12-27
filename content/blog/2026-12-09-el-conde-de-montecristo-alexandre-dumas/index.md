@@ -52,7 +52,7 @@ ENGLISH DESCRIPTIONThrown in prison for a crime he has not committed, Edmond Dan
 - **Formato:** Mass Market Paperback, 1176 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8491052429 / 9788491052425
-- **Publicación original:** 2017-01-31
+- **Publicación original:** 1846
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Aventuras](/tags/aventuras/), [Literatura](/tags/literatura/), [Francia](/tags/francia/), [Histórico](/tags/historico/), [Novela](/tags/novela/), [Literatura clásica](/tags/literatura-clasica/)
 - **Personajes:** Edmond Dantès, Abbé Faria, Giovanni Bertuccio, Luigi Vampa, Haydée, Mercédès Mondego, Fernand Mondego, Albert de Morcerf, Baron Danglars, Gérard de Villefort
 - **Lugares:** Marseille (France), Paris (France), France

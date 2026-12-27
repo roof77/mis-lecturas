@@ -45,7 +45,7 @@ Y aunque todos los indicios apuntan a un fulminante ataque al corazón, Jackson 
 - **Formato:** Paperback, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418107235 / 9788418107238
-- **Publicación original:** 2020-09-03
+- **Publicación original:** 2013-05-07
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Espionaje](/tags/espionaje/), [Crimen](/tags/crimen/), [Espías](/tags/espias/), [Literatura británica](/tags/literatura-britanica/), [Suspense](/tags/suspense/)
 - **Personajes:** Jackson Lamb, David Cartwright, James Webb., Min Harper, Richard Bough, Alexander Popov, Arkady Pashkin, Piotr & Kiril, Rebecca Mitchell., Marcus Longridge
 - **Lugares:** London, England, Upshott, Gloucestershire, England

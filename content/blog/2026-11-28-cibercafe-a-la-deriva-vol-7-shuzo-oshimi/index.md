@@ -39,7 +39,7 @@ Terasawa, principal muro que separa a Kôichi Toki y Kaho Tôno, ha desaparecido
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494406434 / 9788494406430
-- **Publicación original:** 2015-05-29
+- **Publicación original:** 2011-06-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Cibercafé a la deriva, vol. 7](https://www.goodreads.com/book/show/29858500-cibercaf-a-la-deriva-vol-7)
 

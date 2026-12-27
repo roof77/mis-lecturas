@@ -45,7 +45,7 @@ Ben Tanaka, un joven americano de origen japonés, tiene problemas. Además de a
 - **Formato:** Hardcover, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8439721412 / 9788439721413
-- **Publicación original:** 2008-10-30
+- **Publicación original:** 2007-10-02
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Adultos](/tags/adultos/), [Asiaticoamericano](/tags/asiaticoamericano/), [LGTBIQ+](/tags/lgtbiq/)
 - **Lugares:** San Francisco, California (United States)
 - **Ficha en Goodreads:** [Shortcomings](https://www.goodreads.com/book/show/6487339-shortcomings)

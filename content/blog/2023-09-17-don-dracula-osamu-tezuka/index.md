@@ -35,7 +35,7 @@ Una versión totalmente alocada de este personaje universal, en la cual Don Drá
 - **Formato:** Kindle Edition, 888 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8411403602 / 9788411407052
-- **Publicación original:** 2023-01-25
+- **Publicación de esta edición:** 2023-01-25
 - **Ficha en Goodreads:** [Don Drácula](https://www.goodreads.com/book/show/63038735-don-dr-cula)
 
 ## Mi lectura

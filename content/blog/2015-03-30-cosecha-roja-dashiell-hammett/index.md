@@ -44,7 +44,7 @@ Cosecha Roja desarrolla la violenta historia de un detective privado que se prop
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420637602 / 9788420637600
-- **Publicación original:** 2000-10-01
+- **Publicación original:** 1929
 - **Géneros:** [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Noir](/tags/noir/), [Clásico](/tags/clasico/), [Detectives](/tags/detectives/), [Thriller](/tags/thriller/), [Hard boiled](/tags/hard-boiled/), [Novela](/tags/novela/)
 - **Personajes:** The Continental Op, Elihu Willsson, Dinah Brand, Dick Foley, The Old Man (The Continental Op), Mickey Linehan, Donald Willsson, Mrs. Donald Willsson, Bill Quint, Pete the Finn
 - **Lugares:** Personville (United States), San Francisco, California (United States)

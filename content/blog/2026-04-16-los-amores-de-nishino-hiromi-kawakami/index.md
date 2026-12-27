@@ -82,7 +82,7 @@ Revista Paula (Chile)
 - **Formato:** Kindle Edition, 202 páginas
 - **Idioma:** Spanish
 - **ISBN:** 842042630X / 9788420426303
-- **Publicación original:** 2017-05-04
+- **Publicación original:** 2003
 - **Géneros:** [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Relatos](/tags/relatos/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/), [Literatura](/tags/literatura/), [Adultos](/tags/adultos/)
 - **Premios ganados:** PEN Translation Prize (2020)
 - **Ficha en Goodreads:** [Los amores de Nishino](https://www.goodreads.com/book/show/35086757-los-amores-de-nishino)

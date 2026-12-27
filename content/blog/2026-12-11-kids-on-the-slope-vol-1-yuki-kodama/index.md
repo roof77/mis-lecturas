@@ -48,7 +48,7 @@ Obra galardonada con el premio Shogakukan al mejor manga del año.
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494429655 / 9788494429651
-- **Publicación original:** 2015-09-30
+- **Publicación original:** 2008-04-25
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Josei](/tags/josei/), [Slice of life](/tags/slice-of-life/), [Música](/tags/musica/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/), [Coming of age](/tags/coming-of-age/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Premios ganados:** Shogakukan Manga Award (2011)
 - **Ficha en Goodreads:** [Kids on the Slope, vol. 1](https://www.goodreads.com/book/show/27251205-kids-on-the-slope-vol-1)

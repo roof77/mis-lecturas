@@ -37,7 +37,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 50 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1594971935 / 9781594971938
-- **Publicación original:** 2006-05-25
+- **Publicación original:** 2005-10-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio, vol. 7: Dias de priva y rosas](https://www.goodreads.com/book/show/2751003-odio-vol-7)
 

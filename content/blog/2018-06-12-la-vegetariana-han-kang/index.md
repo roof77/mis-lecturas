@@ -46,7 +46,7 @@ nota: '3'
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416738130 / 9788416738137
-- **Publicación original:** 2017-03-22
+- **Publicación original:** 2007-10-30
 - **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Ásia](/tags/asia/), [Salud mentál](/tags/salud-mental/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Kim Yeong-hye, Kim In-hye, Mr. Cheong
 - **Lugares:** Seoul, South Korea (Korea, Republic of), South Korea (Korea, Republic of)

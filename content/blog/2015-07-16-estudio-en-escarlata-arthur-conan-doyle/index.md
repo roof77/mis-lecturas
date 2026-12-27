@@ -39,7 +39,7 @@ La publicación en 1887 de ESTUDIO EN ESCARLATA significó para la historia del 
 - **Serie:** Sherlock Holmes (#1)
 - **Formato:** Kindle Edition, 152 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2011-03-04
+- **Publicación original:** 1887-12-27
 - **Géneros:** [Clásico](/tags/clasico/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Detectives](/tags/detectives/), [Thriller](/tags/thriller/), [Ficción histórica](/tags/ficcion-historica/), [Siglo XIX](/tags/siglo-xix/)
 - **Personajes:** Jefferson Hope, Inspector Lestrade, Enoch Drebber, Lucy Ferrier, John Ferrier, Joseph Stangerson, Inspector Tobias Gregson, John Watson, Sherlock Holmes
 - **Lugares:** London, England, Utah (United States), Salt Lake City, Utah (United States)

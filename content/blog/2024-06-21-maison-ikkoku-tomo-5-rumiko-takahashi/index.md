@@ -44,7 +44,7 @@ Una de las mejores obras de una de las principales autoras de manga de todos los
 - **Formato:** Paperback, 344 páginas
 - **Idioma:** Spanish
 - **ISBN:** 848449523X / 9788484495239
-- **Publicación original:** 2005-01-01
+- **Publicación original:** 1993
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Slice of life](/tags/slice-of-life/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Maison Ikkoku tomo 5](https://www.goodreads.com/book/show/15769086-maison-ikkoku-tomo-5)
 

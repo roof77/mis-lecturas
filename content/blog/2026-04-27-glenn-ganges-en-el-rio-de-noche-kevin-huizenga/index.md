@@ -59,7 +59,7 @@ La crítica ha «Absolutamente conmovedor y en ocasiones mágico... Aunque el es
 - **Formato:** Kindle Edition, 216 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418621494 / 9788418621499
-- **Publicación original:** 2022-10-20
+- **Publicación original:** 2019-09-24
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Filosofía](/tags/filosofia/), [Manga](/tags/manga/), [Estados Unidos](/tags/estados-unidos/)
 - **Ficha en Goodreads:** [Glenn Ganges en el río de noche](https://www.goodreads.com/book/show/212992395-glenn-ganges-en-el-r-o-de-noche)
 

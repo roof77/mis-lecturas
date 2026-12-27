@@ -39,7 +39,7 @@ Artífice de un imaginario evocador de las grandes obras de Lewis Carroll, Jonat
 - **Formato:** Hardcover, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416746222 / 9788416746224
-- **Publicación original:** 2016-06-01
+- **Publicación original:** 2011
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Philémon Integral 01](https://www.goodreads.com/book/show/30345572-phil-mon-integral-01-de-3)
 

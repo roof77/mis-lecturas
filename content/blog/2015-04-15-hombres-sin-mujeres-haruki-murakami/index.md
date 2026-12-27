@@ -45,7 +45,7 @@ Haruki Murakami ofrece a los lectores siete relatos en torno al aislamiento y la
 - **Formato:** Paperback, 267 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6074216681 / 9786074216684
-- **Publicación original:** 2015-03-03
+- **Publicación original:** 2014-04-18
 - **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Ficha en Goodreads:** [Hombres sin mujeres](https://www.goodreads.com/book/show/25084093-hombres-sin-mujeres)
 

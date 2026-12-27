@@ -51,7 +51,7 @@ Todo parece ir sobre ruedas hasta que un cadáver tendido en una callejuela de M
 - **Formato:** Kindle Edition, 192 páginas
 - **Idioma:** Italian
 - **ISBN:** 8426402372 / 9788426402370
-- **Publicación original:** 2015-04-09
+- **Publicación original:** 2015
 - **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Literatura italiana](/tags/literatura-italiana/), [Literatura](/tags/literatura/), [Italia](/tags/italia/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Personajes:** Colonna, Maia Fresia, Romano Braggadocio
 - **Lugares:** Rome (Italy)

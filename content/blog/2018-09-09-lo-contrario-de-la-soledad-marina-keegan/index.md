@@ -54,7 +54,7 @@ A pesar de que sólo contaba veintidós años cuando murió, Marina dejó un val
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492837861 / 9788492837861
-- **Publicación original:** 2015-03-31
+- **Publicación original:** 2014-04-08
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Relatos](/tags/relatos/), [Ensayo](/tags/ensayo/), [Memorias](/tags/memorias/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [Biografía](/tags/biografia/), [Adultos](/tags/adultos/)
 - **Premios ganados:** Goodreads Choice Award (2014)
 - **Nominaciones:** Waterstones Book of the Year (2014), Readers' Favorite Nonfiction (2014)

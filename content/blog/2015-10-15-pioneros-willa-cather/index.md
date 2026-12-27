@@ -44,7 +44,7 @@ Situada en una pequeña localidad de Nebraska a finales del siglo XIX, Pioneros 
 - **Formato:** Kindle Edition, 203 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490650934 / 9788490650936
-- **Publicación original:** 2015-01-14
+- **Publicación original:** 1913
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/), [Histórico](/tags/historico/), [Oeste](/tags/oeste/), [Novela](/tags/novela/)
 - **Personajes:** Evesham Giyt, Alexandra Bergson
 - **Lugares:** Nebraska (United States)

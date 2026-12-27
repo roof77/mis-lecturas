@@ -51,7 +51,7 @@ Después de celebrar la Navidad, Masamune se arma de valor para pedir un favor y
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419536008 / 9788419536006
-- **Publicación original:** 2022-10-27
+- **Publicación original:** 2021-02-19
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Misterio](/tags/misterio/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [El castillo a través del espejo, Vol. 3](https://www.goodreads.com/book/show/62071701-el-castillo-a-trav-s-del-espejo-vol-3)
 

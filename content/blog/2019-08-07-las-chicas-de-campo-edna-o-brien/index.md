@@ -53,7 +53,7 @@ Estamos, sin duda, ante una extraordinaria novela, iluminada tanto por el humor 
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415217587 / 9788415217589
-- **Publicación original:** 2013-10-01
+- **Publicación original:** 1960
 - **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción histórica](/tags/ficcion-historica/), [Mujeres](/tags/mujeres/), [Literatura](/tags/literatura/)
 - **Personajes:** Mr Gentleman, Bridget "Baba" Brennan, Caithleen "Kate" Brady
 - **Ficha en Goodreads:** [Las chicas de campo](https://www.goodreads.com/book/show/18872663-las-chicas-de-campo)

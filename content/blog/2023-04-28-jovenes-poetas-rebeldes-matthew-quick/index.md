@@ -44,7 +44,7 @@ Nanette O´Hare es una sencilla adolescente que lleva mucho tiempo interpretando
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 842048444X / 9788420484440
-- **Publicación original:** 2016-10-02
+- **Publicación original:** 2016-05-31
 - **Géneros:** [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Ficción realista](/tags/ficcion-realista/), [Coming of age](/tags/coming-of-age/), [Salud mentál](/tags/salud-mental/), [Adolescencia](/tags/adolescencia/)
 - **Ficha en Goodreads:** [Jóvenes poetas rebeldes](https://www.goodreads.com/book/show/30833310-j-venes-poetas-rebeldes)
 

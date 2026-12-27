@@ -49,7 +49,7 @@ Sin embargo, Mark no se da por vencido; armado con su ingenio, sus habilidades y
 - **Editorial:** Ediciones B
 - **Formato:** Paperback, 408 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2014-11-05
+- **Publicación original:** 2011-09-27
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Aventuras](/tags/aventuras/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Supervivencia](/tags/supervivencia/)
 - **Personajes:** Mark Watney, Venkat Kapoor, Melissa Lewis, Rick Martinez, Beth Johanssen, Alex Vogel, Teddy Sanders, Mindy Park, Annie Montrose, Bruce Ng
 - **Lugares:** Mars, Houston, Texas (United States)

@@ -44,7 +44,7 @@ Cuando Willard Russell, veterano de la segunda guerra mundial, descubre que el c
 - **Formato:** Paperback, 376 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494015656 / 9788494015656
-- **Publicación original:** 2012-11-01
+- **Publicación original:** 2011-07-12
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Ficción histórica](/tags/ficcion-historica/), [Crimen](/tags/crimen/), [Gótico sureño](/tags/gotico-sureno/), [Misterio](/tags/misterio/), [Gótico](/tags/gotico/)
 - **Personajes:** Arvin Eugene Russell, Willard Russell, Snooks Snyder, Charlotte Russell
 - **Lugares:** Ohio (United States), West Virginia (United States)

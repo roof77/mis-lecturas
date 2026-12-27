@@ -46,7 +46,7 @@ Deslizándose entre las sombras bajo la cama, o a través de un armario, o por m
 - **Formato:** Hardcover, 183 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788491812005
-- **Publicación original:** 2018-06-28
+- **Publicación original:** 2016-04-05
 - **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [LGTBIQ+](/tags/lgtbiq/), [Novella](/tags/novella/), [Queer](/tags/queer/), [Fantasía urbana](/tags/fantasia-urbana/), [Realismo mágico](/tags/realismo-magico/)
 - **Personajes:** Nancy, Jack, Jill, Loreli, Kade, Lundy, Eleanor West
 - **Premios ganados:** Hugo Award (2017), Nebula Award (2016), Locus Award (2017), ALA Alex Award (2017)

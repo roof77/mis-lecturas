@@ -48,7 +48,7 @@ Ambientada en una gris y opresiva ciudad siderúrgica del norte de Inglaterra a 
 - **Formato:** Paperback, 269 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494680900 / 9788494680908
-- **Publicación original:** 2017-05-01
+- **Publicación original:** 1970
 - **Géneros:** [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Noir](/tags/noir/), [Misterio](/tags/misterio/), [Novela](/tags/novela/), [Clásico](/tags/clasico/), [Acción](/tags/accion/), [Películas](/tags/peliculas/)
 - **Lugares:** Scunthrope, North Lincolnshire, England (United Kingdom)
 - **Ficha en Goodreads:** [Carter](https://www.goodreads.com/book/show/35102269-carter)

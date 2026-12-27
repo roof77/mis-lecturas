@@ -41,7 +41,7 @@ Con la maestría y la sensibilidad que se le conoce, Beto Hernandez no se limita
 - **Formato:** Hardcover, 148 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415724578 / 9788415724575
-- **Publicación original:** 2014-02-01
+- **Publicación original:** 2013-04-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Familia](/tags/familia/), [Niños](/tags/ninos/)
 - **Ficha en Goodreads:** [Tiempo de canicas](https://www.goodreads.com/book/show/22079435-tiempo-de-canicas)
 

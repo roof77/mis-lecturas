@@ -46,7 +46,7 @@ La oficina es, a la vez, el infierno y su contrario: un espacio inmejorable para
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417308768 / 9788417308766
-- **Publicación original:** 2018-04-01
+- **Publicación original:** 2015-08-11
 - **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Novela](/tags/novela/)
 - **Nominaciones:** New York Public Library Young Lions Fiction Award (2016), Los Angeles Times Book Prize (2015), The Center for Fiction First Novel Prize (2015)
 - **Ficha en Goodreads:** [La hermosa burócrata](https://www.goodreads.com/book/show/39345290-la-hermosa-bur-crata)

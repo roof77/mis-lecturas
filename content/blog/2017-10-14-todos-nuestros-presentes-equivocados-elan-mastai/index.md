@@ -46,7 +46,7 @@ Tom, sin embargo, no encuentra su lugar y, afligido por la muerte de su madre y 
 - **Editorial:** Alfaguara
 - **Formato:** Kindle Edition, 399 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2017-09-07
+- **Publicación original:** 2017-02-07
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Tom Barren, Lionel Goettreider, Victor Barren, Penelope Weschler, Greta Barren, Rebecca Crittendale-Barren
 - **Lugares:** Toronto, Ontario (Canada), San Francisco, California (United States)

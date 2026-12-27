@@ -35,7 +35,7 @@ Bollo es la historia de Nat, de María o de Ratja en diálogo con Elena Fortún,
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412261763 / 9788412261769
-- **Publicación original:** 2021-01-01
+- **Publicación de esta edición:** 2021-01-01
 - **Géneros:** [LGTBIQ+](/tags/lgtbiq/)
 - **Ficha en Goodreads:** [Bollo](https://www.goodreads.com/book/show/57964550-bollo)
 

@@ -41,7 +41,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 52 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1594971382 / 9781594971389
-- **Publicación original:** 2005-10-30
+- **Publicación original:** 2005-06-30
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio 6: Miedo Y Asco En New Jersey / Hate 6: Fead and Loathing in New Jersey: Miedo Y Asco En New Jersey!/fear And Loathing in New Jersey!](https://www.goodreads.com/book/show/297885.Odio_6)
 

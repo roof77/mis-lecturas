@@ -43,7 +43,7 @@ El reino del irreverente y sarcástico Jackson Lamb está en Londres y se llama 
 - **Formato:** Kindle Edition, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841738426X / 9788417384265
-- **Publicación original:** 2018-09-06
+- **Publicación original:** 2010-06-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Espionaje](/tags/espionaje/), [Crimen](/tags/crimen/), [Espías](/tags/espias/), [Club de lectura](/tags/club-de-lectura/), [Literatura británica](/tags/literatura-britanica/)
 - **Personajes:** Jackson Lamb, David Cartwright, James Webb., Min Harper, Nick Duffy, Jed Moody, Sidonie Baker, Hassan Gul, Ingrid Tearney, Robert Hobden
 - **Lugares:** London, England, England

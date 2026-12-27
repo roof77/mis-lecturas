@@ -48,7 +48,7 @@ El autor nos trae la crónica de la vida de Patrick Melrose, retratada a lo larg
 - **Formato:** Paperback, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439727240 / 9788439727248
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 1994
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/), [Humor](/tags/humor/), [Clásicos modernos](/tags/clasicos-modernos/), [Drogas](/tags/drogas/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [El padre](https://www.goodreads.com/book/show/18801636-el-padre)
 

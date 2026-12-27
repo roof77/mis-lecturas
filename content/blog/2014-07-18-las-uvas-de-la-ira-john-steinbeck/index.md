@@ -48,11 +48,11 @@ John Steinbeck (1902-1968) realizó diversos oficios (peón agrícola, empleado 
 - **Formato:** Paperback, 688 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420667250 / 9788420667256
-- **Publicación original:** 2008-02-27
+- **Publicación original:** 1939-04-14
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Colegio](/tags/colegio/), [Histórico](/tags/historico/), [EEUU](/tags/eeuu/), [Literatura clásica](/tags/literatura-clasica/), [Libros prohibidos](/tags/libros-prohibidos/)
 - **Personajes:** Tom Joad, Rose of Sharon Joad Rivers, Ma Joad, Pa Joad, Uncle John Joad, Jim Casy, Al Joad, Ruthie Joad, Winfield Joad, Noah Joad
 - **Lugares:** Oklahoma (United States), California (United States), The United States of America, Route 66 (United States)
-- **Premios ganados:** Pulitzer Prize (-946742400000), National Book Award (-978278400000), California Book Award (-978278400000), Audie Award (1999)
+- **Premios ganados:** Pulitzer Prize (1940), National Book Award (1939), California Book Award (1939), Audie Award (1999)
 - **Ficha en Goodreads:** [Las uvas de la ira](https://www.goodreads.com/book/show/6598945-las-uvas-de-la-ira)
 
 ## Mi lectura

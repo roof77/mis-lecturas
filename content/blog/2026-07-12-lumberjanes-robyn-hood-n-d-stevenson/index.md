@@ -48,7 +48,7 @@ After a lot of convincing, the girls are able to agree to get Jen to take them o
 - **Formato:** Kindle Edition, 27 páginas
 - **Idioma:** English
 - **ISBN:** 1613986890 / 9781613986899
-- **Publicación original:** 2014-07-09
+- **Publicación original:** 2014
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Aventuras](/tags/aventuras/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/)
 - **Ficha en Goodreads:** [Lumberjanes: Robyn Hood](https://www.goodreads.com/book/show/25233408-lumberjanes)
 

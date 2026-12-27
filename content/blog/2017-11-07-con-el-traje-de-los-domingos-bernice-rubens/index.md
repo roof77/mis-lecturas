@@ -39,7 +39,7 @@ la policía lo buscará como sospechoso de un asesinato.
 - **Formato:** Paperback, 312 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490653453 / 9788490653456
-- **Publicación original:** 2017-10-01
+- **Publicación original:** 1974-06-27
 - **Géneros:** [Literatura británica](/tags/literatura-britanica/)
 - **Ficha en Goodreads:** [Con el traje de los domingos](https://www.goodreads.com/book/show/36059810-con-el-traje-de-los-domingos)
 

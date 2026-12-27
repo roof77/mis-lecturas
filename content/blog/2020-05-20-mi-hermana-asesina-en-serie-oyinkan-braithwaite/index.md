@@ -46,7 +46,7 @@ A partir de estas dos hermanas peculiares, con personalidades opuestas y maneras
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788412073812
-- **Publicación original:** 2019-11-18
+- **Publicación original:** 2018-07-17
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Crimen](/tags/crimen/), [África](/tags/africa/), [Adultos](/tags/adultos/)
 - **Personajes:** Korede, Ayoola, Tade Otumu, Muhtar Yautai, Aunty Taiwo, Gboyega Tejudumi
 - **Lugares:** Lagos (Nigeria), Nigeria

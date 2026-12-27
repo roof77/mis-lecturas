@@ -52,7 +52,7 @@ La nueva novela de Adam Silvera, un superventas del New York Times que ha cosech
 - **Formato:** Kindle Edition, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417180559 / 9788417180553
-- **Publicación original:** 2018-05-07
+- **Publicación original:** 2017-09-05
 - **Géneros:** [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Queer](/tags/queer/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Gay](/tags/gay/)
 - **Lugares:** New York City, New York (United States)
 - **Premios ganados:** Flicker Tale Children's Book Award (2021), Lincoln Award (2020), Hea Noorteraamat (2022)

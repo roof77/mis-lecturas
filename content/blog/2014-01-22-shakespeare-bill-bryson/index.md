@@ -44,7 +44,7 @@ nota: 3,75
 - **Editorial:** RBA Libros
 - **Formato:** Kindle Edition, 187 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2013-04-30
+- **Publicación original:** 2007
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Historia](/tags/historia/), [Shakespeare](/tags/shakespeare/), [Histórico](/tags/historico/), [Memorias](/tags/memorias/), [Humor](/tags/humor/), [Literatura](/tags/literatura/), [Literatura británica](/tags/literatura-britanica/)
 - **Personajes:** William Shakespeare
 - **Ficha en Goodreads:** [Shakespeare](https://www.goodreads.com/book/show/20659953-shakespeare-divulgaci-n-n-347)

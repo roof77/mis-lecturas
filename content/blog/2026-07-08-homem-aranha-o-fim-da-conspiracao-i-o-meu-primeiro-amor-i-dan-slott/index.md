@@ -55,7 +55,7 @@ SPIDER-GWEN (2015) #16 – Por JASON LATOUR, ROBBI RODRIGUEZ e RICO RENZI
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Portuguese
 - **ISBN:** 9898882670 / 9789898882677
-- **Publicación original:** 2018-02-16
+- **Publicación de esta edición:** 2018-02-16
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Superheroes](/tags/superheroes/), [Colecciones](/tags/colecciones/), [Acción](/tags/accion/)
 - **Ficha en Goodreads:** [Homem-Aranha - O Fim da Conspiração I / O Meu Primeiro Amor I](https://www.goodreads.com/book/show/38928263-homem-aranha---o-fim-da-conspira-o-i-o-meu-primeiro-amor-i)
 

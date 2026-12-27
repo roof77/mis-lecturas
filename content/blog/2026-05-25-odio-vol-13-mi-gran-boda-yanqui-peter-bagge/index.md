@@ -37,7 +37,7 @@ nota: Bien
 - **Formato:** Paperback, 52 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478336117 / 9788478336111
-- **Publicación original:** 2005-07-01
+- **Publicación de esta edición:** 2005-07-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio, vol. 13: Mi gran boda yanqui](https://www.goodreads.com/book/show/2751002-odio-vol-13)
 

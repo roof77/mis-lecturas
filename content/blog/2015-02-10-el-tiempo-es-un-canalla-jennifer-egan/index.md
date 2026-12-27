@@ -44,7 +44,7 @@ En plena crisis de madurez, Bennie Salazar, que en los setenta formó parte de u
 - **Formato:** Paperback, 408 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8495587831 / 9788495587831
-- **Publicación original:** 2011-11-01
+- **Publicación original:** 2010-06-08
 - **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Música](/tags/musica/), [Relatos](/tags/relatos/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Bennie Salazar, Lou Kline, Scotty Hausmann, Bill Duff, Jules Jones, Dolly Peale, Kitty Jackson, Ted Hollander, Sasha Blake, Andy Grady
 - **Lugares:** San Francisco, California (United States), New York City, New York (United States), Crandale, New York (United States), Naples (Italy), Pompeii (Italy), Los Angeles, California (United States), Times Square, New York City, New York (United States)

@@ -48,7 +48,7 @@ Enfrentándose a sus propias percepciones, Imp debe descubrir la verdad sobre su
 - **Formato:** Hardcover, 392 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477027668 / 9788477027669
-- **Publicación original:** 2014-04-02
+- **Publicación original:** 2012-03-06
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Paranormal](/tags/paranormal/), [Fantasía urbana](/tags/fantasia-urbana/), [Salud mentál](/tags/salud-mental/), [Realismo mágico](/tags/realismo-magico/), [Enfermedad mentál](/tags/enfermedad-mental/)
 - **Lugares:** Providence, Rhode Island (United States)
 - **Premios ganados:** Bram Stoker Award (2012), James Tiptree Jr. Award (2012)

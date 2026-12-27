@@ -44,7 +44,7 @@ El hombre que fue Jueves, una de las novelas más populares del escritor y polem
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8489163987 / 9788489163980
-- **Publicación original:** 2000-07-01
+- **Publicación original:** 1908
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Misterio](/tags/misterio/), [Fantasía](/tags/fantasia/), [Filosofía](/tags/filosofia/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Thriller](/tags/thriller/), [Literatura británica](/tags/literatura-britanica/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Gabriel Syme, Lucian Gregory, Rosamond Gregory, Professor de Worms, Dr. Bull, Marquis de St. Eustache, Colonel Ducroix, Inspector Ratcliffe, Dr. Renard
 - **Lugares:** United Kingdom, London, England, England

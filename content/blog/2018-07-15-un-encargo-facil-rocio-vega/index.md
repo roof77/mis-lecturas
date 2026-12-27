@@ -45,7 +45,7 @@ Horizonte Rojo es la nueva saga de Rocío Vega, una space opera que mezcla acci�
 - **Editorial:** Editorial Café con leche
 - **Formato:** Kindle Edition, 95 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2016-02-29
+- **Publicación de esta edición:** 2016-02-29
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Literatura hispana](/tags/literatura-hispana/)
 - **Ficha en Goodreads:** [Un encargo fácil](https://www.goodreads.com/book/show/29367864-un-encargo-f-cil)
 

@@ -45,7 +45,7 @@ Mighty Thor Annual 6, Avengers 167, 168, 170-177 y The Korvac Saga TPB Epilogue 
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490247625 / 9788490247624
-- **Publicación original:** 2014-06-01
+- **Publicación original:** 1978
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Marvel](/tags/marvel/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Clásico](/tags/clasico/), [Fantasía](/tags/fantasia/)
 - **Personajes:** Clint Barton, Zeus (Greek mythology), Hera (Greek mythology), Simon Williams, Hercules (Marvel Comics), Janet van Dyne, Doctor Strange, Norrin Radd, Mephisto, Mary Jane Watson
 - **Ficha en Goodreads:** [Los Vengadores: La Saga de Korvac ¡Con los Guardianes de la Galaxia!](https://www.goodreads.com/book/show/22005997-los-vengadores)

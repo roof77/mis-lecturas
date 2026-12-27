@@ -44,7 +44,7 @@ Judy Abbott es una muchacha alegre, cordial y trabajadora que no conoce el mundo
 - **Formato:** Paperback, 222 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493790141 / 9788493790141
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 1912-10-01
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Niños](/tags/ninos/), [Histórico](/tags/historico/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Jerusha "Judy" Abbott, Jervis Pendleton, Jimmy McBride, Julia Pendleton, Sallie McBride
 - **Ficha en Goodreads:** [Papaíto piernas largas](https://www.goodreads.com/book/show/9418200-papa-to-piernas-largas)

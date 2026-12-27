@@ -45,7 +45,7 @@ En 1985, Winterson publicó Fruta prohibida, su primera novela, un relato apenas
 - **Formato:** Kindle Edition, 220 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8426420761 / 9788426420763
-- **Publicación original:** 2012-02-09
+- **Publicación original:** 2011-10-25
 - **Géneros:** [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Queer](/tags/queer/), [Biografía](/tags/biografia/), [LGTBIQ+](/tags/lgtbiq/), [Autobiografía](/tags/autobiografia/), [Feminismo](/tags/feminismo/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** England, Lancashire, England
 - **Premios ganados:** Stonewall Book Award (2013), Lambda Literary Award (2013)

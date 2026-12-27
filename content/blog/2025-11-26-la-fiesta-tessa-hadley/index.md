@@ -54,7 +54,7 @@ The Evening Standard
 - **Formato:** Paperback, 108 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410249642 / 9788410249646
-- **Publicación original:** 2025-09-29
+- **Publicación de esta edición:** 2025-09-29
 - **Ficha en Goodreads:** [La fiesta](https://www.goodreads.com/book/show/240706980-la-fiesta)
 
 ## Mi lectura

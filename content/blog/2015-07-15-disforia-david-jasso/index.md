@@ -37,7 +37,7 @@ La sociedad arrastra una crisis económica y de valores que parece irreversible.
 - **Formato:** Hardcover, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477028001 / 9788477028000
-- **Publicación original:** 2015-05-06
+- **Publicación de esta edición:** 2015-05-06
 - **Géneros:** [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [Disforia](https://www.goodreads.com/book/show/25250009-disforia)
 

@@ -56,7 +56,7 @@ Desde Ryūnosuke Akutagawa, maestro indiscutible del relato breve, al premio nob
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417419411 / 9788417419417
-- **Publicación original:** 2020-06-08
+- **Publicación de esta edición:** 2020-06-08
 - **Géneros:** [Relatos](/tags/relatos/)
 - **Ficha en Goodreads:** [El Japón de los perros](https://www.goodreads.com/book/show/53402504-el-jap-n-de-los-perros)
 

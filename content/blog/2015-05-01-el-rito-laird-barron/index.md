@@ -47,7 +47,7 @@ Donald Miller, geólogo y académico, ha vivido casi toda su afortunada existenc
 - **Formato:** Hardcover, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477027773 / 9788477027775
-- **Publicación original:** 2014-09-17
+- **Publicación original:** 2012-05-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Lovecraftiano](/tags/lovecraftiano/), [Ficción extraña](/tags/ficcion-extrana/), [Paranormal](/tags/paranormal/), [Sobrenatural](/tags/sobrenatural/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/)
 - **Nominaciones:** Goodreads Choice Award (2012), Readers' Favorite Horror (2012)
 - **Ficha en Goodreads:** [El rito](https://www.goodreads.com/book/show/22878772-el-rito)

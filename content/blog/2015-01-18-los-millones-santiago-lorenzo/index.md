@@ -36,7 +36,7 @@ Marzo de 1986. A uno del GRAPO le tocan doscientos millones de pesetas en la Lot
 - **Formato:** Paperback, 205 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8461388992 / 9788461388998
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 2010
 - **Géneros:** [Humor](/tags/humor/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Los millones](https://www.goodreads.com/book/show/8859580-los-millones)
 

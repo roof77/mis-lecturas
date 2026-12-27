@@ -46,7 +46,7 @@ Ellis Lacey, original de un pequeño pueblo de Irlanda, no duda en aceptar un tr
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8426417701 / 9788426417701
-- **Publicación original:** 2010-09-03
+- **Publicación original:** 2009-04-29
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Romance](/tags/romance/), [Histórico](/tags/historico/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Nueva York](/tags/nueva-york/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Personajes:** Eilis Lacey, Father Flood, Mrs Kehoe, Rose Lacey, Antonio "Tony" Giuseppe Fiorello, Jim Farrell
 - **Lugares:** Enniscorthy (Ireland), Brooklyn, New York City, New York (United States), New York City, New York (United States)

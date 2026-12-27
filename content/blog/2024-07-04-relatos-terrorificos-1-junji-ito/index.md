@@ -39,7 +39,7 @@ Sobradamente conocido gracias a obras como Uzumaki, Black Paradox o Gyo, Junji I
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841674629X / 9788416746293
-- **Publicación original:** 2016-08-01
+- **Publicación de esta edición:** 2016-08-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [Relatos terroríficos 1](https://www.goodreads.com/book/show/31199254-relatos-terror-ficos-1)
 

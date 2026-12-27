@@ -33,7 +33,7 @@ California Rocket Fuel es la historia de una consulta al psicólogo/psiquiatra. 
 - **Editorial:** Mortal y Rosa
 - **Formato:** Paperback, 134 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2019-01-01
+- **Publicación original:** 2019
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [California Rocket Fuel](https://www.goodreads.com/book/show/52592471-california-rocket-fuel)
 

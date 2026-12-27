@@ -39,7 +39,7 @@ Un luminoso canto a la vida contra el aburrimiento. Leer esta novela es el mejor
 - **Formato:** Hardcover, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419172200 / 9788419172204
-- **Publicación original:** 2022-10-05
+- **Publicación original:** 2022-10-19
 - **Géneros:** [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [Drama](/tags/drama/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Tostonazo](https://www.goodreads.com/book/show/61930624-tostonazo)
 

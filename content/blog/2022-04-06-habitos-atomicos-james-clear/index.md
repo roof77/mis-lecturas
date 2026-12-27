@@ -42,7 +42,7 @@ HÁBITOS ATÓMICOS parte de una simple pero poderosa pregunta: ¿Cómo podemos v
 - **Formato:** Kindle Edition, 339 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6077476722 / 9786077476726
-- **Publicación original:** 2019-04-12
+- **Publicación original:** 2018-10-18
 - **Géneros:** [Autoayuda](/tags/autoayuda/), [No Ficción](/tags/no-ficcion/), [Psicología](/tags/psicologia/), [Desarrollo personal](/tags/desarrollo-personal/), [Productividad](/tags/productividad/), [Negocios](/tags/negocios/), [Liderazgo](/tags/liderazgo/), [Salud](/tags/salud/)
 - **Nominaciones:** Goodreads Choice Award (2018), Readers' Favorite Nonfiction (2018)
 - **Ficha en Goodreads:** [Hábitos atómicos](https://www.goodreads.com/book/show/45028173-h-bitos-at-micos)

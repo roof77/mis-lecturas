@@ -45,7 +45,7 @@ Boy with letters
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8412128257 / 9788412128253
-- **Publicación original:** 2021-05-15
+- **Publicación de esta edición:** 2021-05-15
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Hoops](https://www.goodreads.com/book/show/57345218-hoops)
 

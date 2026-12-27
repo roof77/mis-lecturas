@@ -45,7 +45,7 @@ Todo empieza cuando Park accede a que Eleanor se siente a su lado en el autobús
 - **Editorial:** Alfaguara Juvenil
 - **Formato:** Kindle Edition, 347 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2013-10-22
+- **Publicación original:** 2012-04-12
 - **Géneros:** [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción realista](/tags/ficcion-realista/), [Club de lectura](/tags/club-de-lectura/), [Coming of age](/tags/coming-of-age/), [Adolescencia](/tags/adolescencia/)
 - **Personajes:** Park Sheridan, Eleanor Douglas
 - **Lugares:** Omaha, Nebraska (United States)

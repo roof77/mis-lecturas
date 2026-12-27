@@ -62,7 +62,7 @@ Con relatos de Alfredo Álamo, Sergi Álvarez, Nick Antosca, Hugo Camacho, Takes
 - **Formato:** Paperback, 204 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494756583 / 9788494756580
-- **Publicación original:** 2019-01-23
+- **Publicación original:** 2019-01-20
 - **Géneros:** [Bizarro](/tags/bizarro/)
 - **Ficha en Goodreads:** [Valores familiares](https://www.goodreads.com/book/show/43625291-valores-familiares)
 

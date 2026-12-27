@@ -48,7 +48,7 @@ Emocionante desenlace de la historia de Light Yagami, el mortal decidido a conve
 - **Formato:** Paperback, 416 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8467912146 / 9788467912142
-- **Publicación original:** 2013-09-27
+- **Publicación original:** 2003
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/)
 - **Ficha en Goodreads:** [Death Note: Black Edition, Volumen VI (Death Note: Black Edition, #6)](https://www.goodreads.com/book/show/18633711-death-note)
 

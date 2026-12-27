@@ -45,7 +45,7 @@ Australia es el sexto país más grande del mundo y la islamás extensa. Isla, p
 - **Formato:** Paperback, 414 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478717374 / 9788478717378
-- **Publicación original:** 2006-01-01
+- **Publicación original:** 2000
 - **Géneros:** [Viajes](/tags/viajes/), [No Ficción](/tags/no-ficcion/), [Humor](/tags/humor/), [Australia](/tags/australia/), [Memorias](/tags/memorias/), [Historia](/tags/historia/), [Aventuras](/tags/aventuras/), [Club de lectura](/tags/club-de-lectura/), [Biografía](/tags/biografia/)
 - **Lugares:** Australia, Sydney, New South Wales (Australia), Alice Springs (Australia), Northern Territory (Australia), Australian Outback (Australia), New South Wales (Australia)
 - **Premios ganados:** Puddly Award (2001)

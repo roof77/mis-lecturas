@@ -47,7 +47,7 @@ Para descubrir eso y más, aquí está Tan poca vida, una historia que recorre m
 - **Formato:** Paperback, 1008 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6073148127 / 9786073148122
-- **Publicación original:** 2016-09-01
+- **Publicación original:** 2015-03-10
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Club de lectura](/tags/club-de-lectura/), [Salud mentál](/tags/salud-mental/), [Adultos](/tags/adultos/), [Novela](/tags/novela/)
 - **Personajes:** Jude St. Francis, Willem Ragnarsson, Malcom Irvine, Jean-Baptiste (JB) Marion, Harold Stein, Julia Altman, Andy Contractor, Richard Goldfarb
 - **Lugares:** New York City, New York (United States), New York (State) (United States), The United States of America

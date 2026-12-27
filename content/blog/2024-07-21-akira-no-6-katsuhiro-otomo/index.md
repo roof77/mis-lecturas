@@ -45,7 +45,7 @@ The explosive finale to one of graphic fiction's greatest achievements is here! 
 - **Formato:** Paperback, 440 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498144205 / 9788498144208
-- **Publicación original:** 2007-01-01
+- **Publicación original:** 1993-03-19
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Cyberpunk](/tags/cyberpunk/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Distopía](/tags/distopia/)
 - **Ficha en Goodreads:** [Akira, No. 6](https://www.goodreads.com/book/show/15780696-akira-no-6)
 

@@ -50,7 +50,7 @@ Y como telón de fondo hay una pregunta fundamental: ¿Es posible la libertad en
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788445006290
-- **Publicación original:** 2019-07-02
+- **Publicación original:** 2017-09-19
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Cyberpunk](/tags/cyberpunk/), [Distopía](/tags/distopia/), [Queer](/tags/queer/), [Ficción especulativa](/tags/ficcion-especulativa/), [LGTBIQ+](/tags/lgtbiq/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Robots](/tags/robots/)
 - **Premios ganados:** Lambda Literary Award (2017)
 - **Nominaciones:** Nebula Award (2017), Locus Award (2018)

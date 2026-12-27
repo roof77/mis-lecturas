@@ -40,7 +40,7 @@ Sven, un artista escandinavo semibohemio que ha ido a parar a la ciudad francesa
 - **Formato:** Paperback, 48 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415163185 / 9788415163183
-- **Publicación original:** 2011-01-01
+- **Publicación original:** 2009-10-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Humor](/tags/humor/), [Francia](/tags/francia/), [Hombres lobo](/tags/hombres-lobo/)
 - **Lugares:** Montpellier (France), France
 - **Ficha en Goodreads:** [Los hombres lobo de Montpellier](https://www.goodreads.com/book/show/18177653-los-hombres-lobo-de-montpellier)

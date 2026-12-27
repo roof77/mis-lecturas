@@ -43,7 +43,7 @@ Esta es una dulce y cálida historia de reinserción y reinicio protagonizada po
 - **Formato:** Paperback, 172 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419914614 / 9788419914613
-- **Publicación original:** 2023-11-20
+- **Publicación original:** 2020-08-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [El profundo azul del cielo](https://www.goodreads.com/book/show/205008597-el-profundo-azul-del-cielo)
 

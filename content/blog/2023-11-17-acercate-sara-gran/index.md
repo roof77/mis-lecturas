@@ -44,7 +44,7 @@ No sabe si está poseída por un demonio o perdiendo la cabeza. En un rincón de
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412564022 / 9788412564020
-- **Publicación original:** 2023-05-03
+- **Publicación original:** 2003-07-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [Novella](/tags/novella/), [Adultos](/tags/adultos/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Acércate](https://www.goodreads.com/book/show/152047655-ac-rcate)
 

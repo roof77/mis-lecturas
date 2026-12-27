@@ -42,7 +42,7 @@ Algunos modernos, además de llevar pantalones de pitillo y no saltarse  ni un f
 - **Formato:** Paperback, 127 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8426400248 / 9788426400246
-- **Publicación original:** 2014-05-15
+- **Publicación original:** 2014
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Humor](/tags/humor/), [Literatura hispana](/tags/literatura-hispana/), [Manga](/tags/manga/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Cooltureta](https://www.goodreads.com/book/show/22089227-cooltureta)
 

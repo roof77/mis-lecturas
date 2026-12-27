@@ -43,7 +43,7 @@ Con una voz íntima y feroz, convincente e hilarante, Dorothy Gallagher relata s
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412393732 / 9788412393736
-- **Publicación original:** 2022-05-01
+- **Publicación original:** 2001
 - **Géneros:** [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Ensayo](/tags/ensayo/), [EEUU](/tags/eeuu/), [Judaismo](/tags/judaismo/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** Koret Jewish Book Award (2002)
 - **Ficha en Goodreads:** [De cómo recibí mi herencia](https://www.goodreads.com/book/show/60901058-de-c-mo-recib-mi-herencia)

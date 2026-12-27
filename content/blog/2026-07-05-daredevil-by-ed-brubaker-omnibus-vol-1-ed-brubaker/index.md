@@ -56,7 +56,7 @@ Collecting: Daredevil 82-105
 - **Formato:** Hardcover, 608 páginas
 - **Idioma:** English
 - **ISBN:** 0785137858 / 9780785137856
-- **Publicación original:** 2009-01-01
+- **Publicación original:** 2009-05-20
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Superheroes](/tags/superheroes/), [Colecciones](/tags/colecciones/), [Acción](/tags/accion/)
 - **Lugares:** New York City, New York (United States)
 - **Ficha en Goodreads:** [Daredevil by Ed Brubaker Omnibus, Vol. 1](https://www.goodreads.com/book/show/6203215-daredevil-by-ed-brubaker-omnibus-vol-1)

@@ -47,7 +47,7 @@ Arnold Spirit Junior, de 14 años, nació y creció en la Reserva India Spokane.
 - **Formato:** Hardcover, 264 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498412730 / 9788498412734
-- **Publicación original:** 2009-05-28
+- **Publicación original:** 2007-09-12
 - **Géneros:** [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción realista](/tags/ficcion-realista/), [Humor](/tags/humor/), [Club de lectura](/tags/club-de-lectura/), [Libros prohibidos](/tags/libros-prohibidos/), [Nativo americano](/tags/nativo-americano/), [Coming of age](/tags/coming-of-age/), [Colegio](/tags/colegio/)
 - **Personajes:** Arnold "Junior" Spirit, Coach, Rowdy, Mary "Runs Away" Spirit, Mr. P, Agnes Adams / Spirit, Melinda, Mr. Grant, Penelope (divers), Micah
 - **Lugares:** The United States of America, Washington (state) (United States), Pacific Northwest (United States), Wellpinit, Washington (United States)

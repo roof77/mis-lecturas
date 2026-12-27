@@ -45,7 +45,7 @@ Sin perder nunca la amenidad ni el sentido del humor, Alain de Botton construye 
 - **Formato:** Mass Market Paperback, 373 páginas
 - **Idioma:** Spanish
 - **ISBN:** 844068035X / 9788440680358
-- **Publicación original:** 1998-01-01
+- **Publicación original:** 1993-11-01
 - **Géneros:** [Filosofía](/tags/filosofia/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Psicología](/tags/psicologia/), [Amor](/tags/amor/), [Ensayo](/tags/ensayo/), [Relacciones](/tags/relacciones/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Autoayuda](/tags/autoayuda/)
 - **Ficha en Goodreads:** [Del Amor](https://www.goodreads.com/book/show/15813492-del-amor)
 

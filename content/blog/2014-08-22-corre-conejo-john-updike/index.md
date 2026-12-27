@@ -47,11 +47,11 @@ Parece ya muy antigua la leyenda del hombre que sale un día de casa a buscar ta
 - **Formato:** Mass Market Paperback, 368 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483105039 / 9788483105030
-- **Publicación original:** 1996-10-01
+- **Publicación original:** 1960
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [EEUU](/tags/eeuu/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Libros prohibidos](/tags/libros-prohibidos/), [Siglo XX](/tags/siglo-xx/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Ruth Leonard, Jack Eccles, Janice Angstrom, Nelson  Angstrom, Harry “Rabbit” Angstrom, Marty Tothero
 - **Lugares:** Brewer, Pennsylvania (United States), Pennsylvania (United States)
-- **Premios ganados:** National Book Award Finalist (-283968000000)
+- **Premios ganados:** National Book Award Finalist (1961)
 - **Ficha en Goodreads:** [Corre, Conejo](https://www.goodreads.com/book/show/2059336.Corre_Conejo)
 
 ## Mi lectura

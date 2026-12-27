@@ -43,7 +43,7 @@ Dick Martin se apresta a marcharse de Scotland Yard para disfrutar de una peque�
 - **Formato:** Kindle Edition, 154 páginas
 - **Idioma:** English
 - **ISBN:** 1497651093 / 9781497651098
-- **Publicación original:** 2014-05-13
+- **Publicación original:** 1926
 - **Géneros:** [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Detectives](/tags/detectives/), [Thriller](/tags/thriller/), [Edad de oro](/tags/edad-de-oro/), [Siglo XX](/tags/siglo-xx/), [Literatura británica](/tags/literatura-britanica/)
 - **Ficha en Goodreads:** [La puerta de las siete llaves](https://www.goodreads.com/book/show/22005685-la-puerta-de-las-siete-llaves)
 

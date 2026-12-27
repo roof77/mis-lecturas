@@ -41,7 +41,7 @@ Josie Schuller es el prototipo de ama de casa, esposa y madre perfecta, ¡pero t
 - **Colaboradores:** [Jamie S. Rich](/autores/jamie-s-rich/) (Writer), [Laura Allred](/autores/laura-allred/) (Colorist)
 - **Formato:** Unknown Binding, 26 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2015-03-01
+- **Publicación original:** 2015-03-04
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción histórica](/tags/ficcion-historica/)
 - **Ficha en Goodreads:** [Lady Killer #3](https://www.goodreads.com/book/show/25069392-lady-killer-3)
 

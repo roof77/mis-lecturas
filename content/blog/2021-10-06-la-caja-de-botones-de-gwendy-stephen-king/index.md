@@ -48,7 +48,7 @@ Pero un día, al llegar a lo alto, mientras recupera el aliento con la cara roja
 - **Editorial:** SUMA
 - **Formato:** Kindle Edition, 130 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2018-11-08
+- **Publicación original:** 2017-05-16
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Misterio](/tags/misterio/), [Novella](/tags/novella/), [Thriller](/tags/thriller/), [Relatos](/tags/relatos/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/)
 - **Personajes:** Gwendy Peterson
 - **Lugares:** Castle Rock, Maine (United States), Maine (United States)

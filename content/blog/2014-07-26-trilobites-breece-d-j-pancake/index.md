@@ -48,7 +48,7 @@ Breece D’J Pancake se suicidó en Charlottesville en 1979 a la edad de veintis
 - **Formato:** Hardcover, 232 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492837373 / 9788492837373
-- **Publicación original:** 2012-03-05
+- **Publicación original:** 1983-02-01
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Sureño](/tags/sureno/), [Gótico sureño](/tags/gotico-sureno/), [Clásico](/tags/clasico/)
 - **Lugares:** West Virginia (United States)
 - **Ficha en Goodreads:** [Trilobites](https://www.goodreads.com/book/show/16153172-trilobites)

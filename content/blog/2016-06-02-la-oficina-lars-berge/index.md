@@ -43,7 +43,7 @@ Al principio nadie nota su ausencia pero pasado un tiempo la gente empieza a pre
 - **Formato:** Kindle Edition, 251 páginas
 - **Idioma:** English
 - **ISBN:** 8420419745 / 9788420419749
-- **Publicación original:** 2015-09-10
+- **Publicación original:** 2013-04-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Suecia](/tags/suecia/), [Literatura sueca](/tags/literatura-sueca/)
 - **Ficha en Goodreads:** [La oficina](https://www.goodreads.com/book/show/27237130-la-oficina)
 

@@ -46,7 +46,7 @@ Los relatos de este libro están poblados de madres e hijas que se aman, se honr
 - **Formato:** Paperback, 296 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412112849 / 9788412112849
-- **Publicación original:** 2021-05-17
+- **Publicación original:** 2015-10-05
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Ficción adulta](/tags/ficcion-adulta/), [Feminismo](/tags/feminismo/), [Adultos](/tags/adultos/), [Ficción realista](/tags/ficcion-realista/), [Familia](/tags/familia/)
 - **Nominaciones:** Andrew Carnegie Medal (2016), Society of Midland Authors Award (2016)
 - **Ficha en Goodreads:** [Madres, avisad a vuestras hijas](https://www.goodreads.com/book/show/57770651-madres-avisad-a-vuestras-hijas)

@@ -41,7 +41,7 @@ Carlo Padial (Barcelona, 1977) es autor de obras tan rompedoras como Dinero Grat
 - **Formato:** Hardcover, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416290725 / 9788416290727
-- **Publicación original:** 2017-02-14
+- **Publicación de esta edición:** 2017-02-14
 - **Géneros:** [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [Doctor Portuondo: Mis días de psicoanálisis con un sabio desquiciado](https://www.goodreads.com/book/show/34326468-doctor-portuondo)
 

@@ -47,7 +47,7 @@ Si quieres una vida más feliz, un mundo más justo y pacífico, o simplemente l
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8499929176 / 9788499929170
-- **Publicación original:** 2018-12-24
+- **Publicación original:** 2018-05-29
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Tecnología](/tags/tecnologia/), [Psicología](/tags/psicologia/), [Autoayuda](/tags/autoayuda/), [Redes sociales](/tags/redes-sociales/), [Ciencia](/tags/ciencia/), [Filosofía](/tags/filosofia/), [Sociología](/tags/sociologia/), [Política](/tags/politica/)
 - **Ficha en Goodreads:** [Diez Razones Para Borrar Tus Redes Sociales de Inmediato](https://www.goodreads.com/book/show/41166667-diez-razones-para-borrar-tus-redes-sociales-de-inmediato)
 

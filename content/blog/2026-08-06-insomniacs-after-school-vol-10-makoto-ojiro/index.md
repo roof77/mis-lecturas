@@ -50,7 +50,7 @@ A orillas del lago Mitarashi, Ganta e Isaki pasan juntos una bonita noche donde 
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419536687 / 9788419536686
-- **Publicación original:** 2023-03-30
+- **Publicación original:** 2022-09-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Slice of life](/tags/slice-of-life/), [Jovenes adultos](/tags/jovenes-adultos/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 10](https://www.goodreads.com/book/show/122783172-insomniacs-after-school-vol-10)
 

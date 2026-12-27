@@ -46,7 +46,7 @@ Los fantasmas de Dickens, la reina Victoria o Ibsen son algunos de los espíritu
 - **Formato:** Paperback, 312 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415625626 / 9788415625629
-- **Publicación original:** 2013-09-23
+- **Publicación original:** 1982
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Canada](/tags/canada/), [Humor](/tags/humor/), [Fantasmas](/tags/fantasmas/), [Fantasía](/tags/fantasia/), [Literatura canadiense](/tags/literatura-canadiense/), [Siglo XX](/tags/siglo-xx/), [Halloween](/tags/halloween/)
 - **Premios ganados:** World Fantasy Award (1984)
 - **Ficha en Goodreads:** [Espíritu festivo: Cuentos de fantasmas](https://www.goodreads.com/book/show/18946154-esp-ritu-festivo)

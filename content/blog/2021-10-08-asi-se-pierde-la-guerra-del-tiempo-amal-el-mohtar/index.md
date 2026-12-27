@@ -51,7 +51,7 @@ Roja y Azul, dos agentes de facciones rivales en una guerra que se extiende más
 - **Formato:** Paperback, 181 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412104358 / 9788412104356
-- **Publicación original:** 2021-10-01
+- **Publicación original:** 2019-07-16
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Lesbianismo](/tags/lesbianismo/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** Hugo Award (2020), Nebula Award (2019), Locus Award (2020), British Science Fiction Association Award (2019), Tähtivaeltaja Award (2024), Prix Aurora Award (2020), Reddit r/fantasy Stabby Award (2019), Ignyte Award (2020)
 - **Nominaciones:** Shirley Jackson Award (2020), Theodore Sturgeon Memorial Award (2020), Los Angeles Times Book Prize (2020), The Kitschies (2019), Goodreads Choice Award (2019), Brooklyn Public Library Literary Prize (2020), Readers' Favorite Science Fiction (2019)

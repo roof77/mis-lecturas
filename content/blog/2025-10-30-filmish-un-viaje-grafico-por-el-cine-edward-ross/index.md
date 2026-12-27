@@ -42,7 +42,7 @@ Este libro es un viaje apasionante por la historia del cine en siete  capítulos
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416709459 / 9788416709458
-- **Publicación original:** 2017-02-02
+- **Publicación original:** 2015-11-10
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [No Ficción](/tags/no-ficcion/), [Películas](/tags/peliculas/), [Historia](/tags/historia/), [Arte](/tags/arte/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Filmish: Un viaje gráfico por el cine](https://www.goodreads.com/book/show/40171304-filmish)
 

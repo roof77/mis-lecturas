@@ -43,7 +43,7 @@ Traducción de Esther Cruz (Las cuatro de Syldavia)
 - **Formato:** Hardcover, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416131139 / 9788416131136
-- **Publicación original:** 2015-04-01
+- **Publicación original:** 2013-01-22
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Comedia](/tags/comedia/), [Arte](/tags/arte/), [Libros sobre libros](/tags/libros-sobre-libros/), [Tiras](/tags/tiras/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2014)
 - **Ficha en Goodreads:** [Todo el mundo tiene envidia de mi mochila voladora](https://www.goodreads.com/book/show/25320981-todo-el-mundo-tiene-envidia-de-mi-mochila-voladora)

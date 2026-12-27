@@ -46,7 +46,7 @@ En esta audaz expedición por los límites, Sayaka Murata, una de las mentes má
 - **Editorial:** Duomo
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2025-03-03
+- **Publicación original:** 2019-10-30
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/)
 - **Lugares:** Japan
 - **Ficha en Goodreads:** [La ceremonia](https://www.goodreads.com/book/show/223531991-la-ceremonia)

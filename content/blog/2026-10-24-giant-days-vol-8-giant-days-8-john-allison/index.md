@@ -45,7 +45,7 @@ John Allison y las artistas Max Sarin, Liz Fleming y Whitney Cogar nos conducen 
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8418419067 / 9788418419065
-- **Publicación original:** 2020-09-01
+- **Publicación original:** 2018-08-28
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/), [Ficción realista](/tags/ficcion-realista/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Emilia Martinez, Dean Thompson, Ingrid Oesterle
 - **Lugares:** Sheffield, Yorkshire, England

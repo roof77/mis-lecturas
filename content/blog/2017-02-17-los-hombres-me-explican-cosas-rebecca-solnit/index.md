@@ -47,7 +47,7 @@ El término mansplaining conjuga man («hombre») y explaining («explica»), en
 - **Formato:** Paperback, 143 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849454814X / 9788494548147
-- **Publicación original:** 2016-09-01
+- **Publicación original:** 2014-04-14
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Ensayo](/tags/ensayo/), [Política](/tags/politica/), [Mujeres](/tags/mujeres/), [Género](/tags/genero/), [Memorias](/tags/memorias/), [Club de lectura](/tags/club-de-lectura/), [Justicia social](/tags/justicia-social/)
 - **Premios ganados:** Premio de los Libreros de Madrid (2017), Premios Fervenzas Literarias (2019)
 - **Nominaciones:** Goodreads Choice Award (2014), Readers' Favorite Nonfiction (2014)

@@ -48,7 +48,7 @@ Al tratar de expiar el homicidio y multitud de otros supuestos pecados, Maureen 
 - **Formato:** Paperback, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491044760 / 9788491044765
-- **Publicación original:** 2016-11-24
+- **Publicación original:** 2015-04-09
 - **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Lugares:** Ireland
 - **Premios ganados:** Desmond Elliott Prize (2016), Women's Prize for Fiction (2016)

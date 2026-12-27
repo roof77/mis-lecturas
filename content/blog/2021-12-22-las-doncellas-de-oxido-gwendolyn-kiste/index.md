@@ -60,7 +60,7 @@ Elegido uno de los mejores libros del año por The Horror Fiction Review, Glenn 
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412102355 / 9788412102352
-- **Publicación original:** 2020-04-01
+- **Publicación original:** 2018-11-16
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Gótico](/tags/gotico/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Histórico](/tags/historico/), [Paranormal](/tags/paranormal/)
 - **Premios ganados:** Bram Stoker Award (2018)
 - **Ficha en Goodreads:** [Las doncellas de óxido](https://www.goodreads.com/book/show/51874034-las-doncellas-de-xido)

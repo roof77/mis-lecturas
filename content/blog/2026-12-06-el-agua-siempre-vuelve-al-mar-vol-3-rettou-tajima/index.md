@@ -42,7 +42,7 @@ Aquí concluye esta obra de Rettou Tajima, que nos presenta un “chico conoce a
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Japanese
 - **ISBN:** 4065205875 / 9784065205877
-- **Publicación original:** 2020-09-09
+- **Publicación de esta edición:** 2020-09-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [El agua siempre vuelve al mar, vol. 3](https://www.goodreads.com/book/show/57517587-3-mizu-wa-umi-ni-mukatte-nagareru-3)
 

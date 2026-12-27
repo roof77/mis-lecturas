@@ -43,7 +43,7 @@ Pero no todo en la vibrante capital austriaca se reduce a las tribulaciones de M
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417624988 / 9788417624989
-- **Publicación original:** 2019-01-01
+- **Publicación original:** 2018-02-19
 - **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Literatura alemana](/tags/literatura-alemana/), [Histórico](/tags/historico/)
 - **Ficha en Goodreads:** [Primavera en Viena](https://www.goodreads.com/book/show/52762972-primavera-en-viena)
 

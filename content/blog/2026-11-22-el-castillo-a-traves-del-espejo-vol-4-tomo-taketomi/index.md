@@ -47,7 +47,7 @@ Los chicos acuerdan encontrarse en el instituto n.º 5 de Yukishina; sin embargo
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419536342 / 9788419536341
-- **Publicación original:** 2022-12-05
+- **Publicación original:** 2021-09-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [El castillo a través del espejo, Vol. 4](https://www.goodreads.com/book/show/63828596-el-castillo-a-trav-s-del-espejo-vol-4)
 

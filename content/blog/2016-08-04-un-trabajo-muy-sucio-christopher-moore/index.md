@@ -46,7 +46,7 @@ Charlie Asher es dueño de un edificio en San Francisco, tiene una tienda de obj
 - **Formato:** Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498003512 / 9788498003512
-- **Publicación original:** 2007-01-01
+- **Publicación original:** 2006-03-21
 - **Géneros:** [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Comedia](/tags/comedia/), [Paranormal](/tags/paranormal/), [Fantasía urbana](/tags/fantasia-urbana/), [Terror](/tags/terror/), [Sobrenatural](/tags/sobrenatural/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Charlie Asher, Minty Fresh, Ray Macy, Jane Asher
 - **Lugares:** San Francisco, California (United States)

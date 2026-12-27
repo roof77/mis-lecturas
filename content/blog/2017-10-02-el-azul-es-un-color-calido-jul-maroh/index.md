@@ -45,7 +45,7 @@ Estamos delante de una obra que describe con mucha delicadeza lo cotidiano de un
 - **Formato:** Hardcover, 161 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492902442 / 9788492902446
-- **Publicación original:** 2011-06-01
+- **Publicación original:** 2010-04-01
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Romance](/tags/romance/), [Queer](/tags/queer/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Francia](/tags/francia/)
 - **Personajes:** Clementine, Emma, Valentine
 - **Premios ganados:** Prix du Festival d'Angoulême (2011), BDGest'Art (2010)

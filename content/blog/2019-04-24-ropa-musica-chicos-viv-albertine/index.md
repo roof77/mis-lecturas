@@ -43,7 +43,7 @@ Como los viejos elepés, este libro tiene una cara A y una cara B. La primera po
 - **Formato:** Kindle Edition, 535 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843393791X / 9788433937919
-- **Publicación original:** 2017-04-12
+- **Publicación original:** 2014-05-12
 - **Géneros:** [Música](/tags/musica/), [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Punk](/tags/punk/), [Autobiografía](/tags/autobiografia/), [Feminismo](/tags/feminismo/), [Literatura británica](/tags/literatura-britanica/), [Arte](/tags/arte/)
 - **Nominaciones:** Specsavers National Book Award (2014), Penderyn Music Book Prize (2015)
 - **Ficha en Goodreads:** [Ropa música chicos](https://www.goodreads.com/book/show/34993083-ropa-m-sica-chicos)

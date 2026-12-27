@@ -41,7 +41,7 @@ Miguel Serra, nuestro héroe, es un adolescente problemático que tras permanece
 - **Formato:** Perfect Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467438495 / 9788467438499
-- **Publicación original:** 2007-01-01
+- **Publicación original:** 2006-07-06
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Pereza](https://www.goodreads.com/book/show/12536799-pereza)
 

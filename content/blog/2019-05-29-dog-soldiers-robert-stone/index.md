@@ -52,7 +52,7 @@ Todo ello con un ritmo brutal y una mirada despiadada que sitúan Dog Soldiers e
 - **Formato:** Paperback, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493785652 / 9788493785659
-- **Publicación original:** 2010-10-01
+- **Publicación original:** 1974
 - **Géneros:** [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Ficción histórica](/tags/ficcion-historica/), [Crimen](/tags/crimen/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Lugares:** Saigon (Viet Nam), San Francisco, California (United States)
 - **Premios ganados:** National Book Award (1975)

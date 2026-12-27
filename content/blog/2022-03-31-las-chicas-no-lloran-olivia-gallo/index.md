@@ -36,7 +36,7 @@ Como una joven sabia, insobornable y piadosa, aguda y delicada, Olivia Gallo cue
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412478711 / 9788412478716
-- **Publicación original:** 2022-03-07
+- **Publicación de esta edición:** 2022-03-07
 - **Ficha en Goodreads:** [Las chicas no lloran](https://www.goodreads.com/book/show/60581589-las-chicas-no-lloran)
 
 ## Mi lectura

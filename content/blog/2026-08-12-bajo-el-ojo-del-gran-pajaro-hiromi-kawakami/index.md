@@ -47,7 +47,7 @@ Desarrollándose a lo largo de catorce episodios interconectados que abarcan eon
 - **Editorial:** Alfaguara
 - **Formato:** Paperback, 280 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2026-04-30
+- **Publicación original:** 2016-04-22
 - **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Japón](/tags/japon/), [Relatos](/tags/relatos/), [Distopía](/tags/distopia/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ficción Literaria](/tags/ficcion-literaria/), [Ásia](/tags/asia/)
 - **Nominaciones:** International Booker Prize (2025)
 - **Ficha en Goodreads:** [Bajo el ojo del gran pájaro](https://www.goodreads.com/book/show/246992737-bajo-el-ojo-del-gran-p-jaro)

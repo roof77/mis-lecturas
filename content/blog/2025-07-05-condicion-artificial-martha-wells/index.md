@@ -50,7 +50,7 @@ Sus descubrimientos harán que su forma de pensar cambie para siempre.
 - **Formato:** Hardcover, 158 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491646752 / 9788491646754
-- **Publicación original:** 2019-11-06
+- **Publicación original:** 2018-05-08
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Adultos](/tags/adultos/), [Espacio](/tags/espacio/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Robots](/tags/robots/), [Space Opera](/tags/space-opera/)
 - **Personajes:** Murderbot, Tlacey, Tapan, ART | Perihelion, ComfortUnit, Rami, Maro
 - **Premios ganados:** Hugo Award (2019), Locus Award (2019)

@@ -45,9 +45,9 @@ Más que humano es la historia de un grupo de personajes que no encuentran su pa
 - **Formato:** Hardcover, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445077066 / 9788445077061
-- **Publicación original:** 2008-10-14
+- **Publicación original:** 1953
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Clásico](/tags/clasico/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Novela](/tags/novela/), [Ficción especulativa](/tags/ficcion-especulativa/), [Siglo XX](/tags/siglo-xx/), [Club de lectura](/tags/club-de-lectura/)
-- **Premios ganados:** International Fantasy Award (-504892800000), Retro Hugo Award (2004)
+- **Premios ganados:** International Fantasy Award (1954), Retro Hugo Award (2004)
 - **Ficha en Goodreads:** [Más que humano](https://www.goodreads.com/book/show/8138083-m-s-que-humano)
 
 ## Mi lectura

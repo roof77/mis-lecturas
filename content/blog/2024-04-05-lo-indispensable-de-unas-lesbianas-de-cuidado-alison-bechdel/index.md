@@ -43,7 +43,7 @@ nota: Imprescindible
 - **Formato:** Kindle Edition, 404 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416195110 / 9788416195114
-- **Publicación original:** 2014-12-04
+- **Publicación original:** 2008-11-12
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Lesbianismo](/tags/lesbianismo/), [Humor](/tags/humor/), [Gay](/tags/gay/)
 - **Premios ganados:** Ferro-Grumley Award (2009), Lambda Literary Award (1992), The Publishing Triangle Award (2009)
 - **Ficha en Goodreads:** [Lo indispensable de Unas lesbianas de cuidado](https://www.goodreads.com/book/show/25652453-lo-indispensable-de-unas-lesbianas-de-cuidado)

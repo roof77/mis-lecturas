@@ -42,7 +42,7 @@ Las efímeras es una novela sobre la dominación, la dependencia y el deseo de a
 - **Formato:** Hardcover, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788416495283
-- **Publicación original:** 2015-11-04
+- **Publicación original:** 2015
 - **Géneros:** [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/)
 - **Ficha en Goodreads:** [Las efímeras](https://www.goodreads.com/book/show/27465360-las-ef-meras)
 

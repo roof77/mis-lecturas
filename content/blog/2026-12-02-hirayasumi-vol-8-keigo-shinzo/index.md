@@ -43,7 +43,7 @@ nota: Muy recomendable
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387831158
-- **Publicación original:** 2025-05-28
+- **Publicación original:** 2024-11-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 8](https://www.goodreads.com/book/show/237715309-hirayasumi-vol-8)
 

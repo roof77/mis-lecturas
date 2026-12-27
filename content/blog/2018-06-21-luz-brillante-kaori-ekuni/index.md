@@ -50,7 +50,7 @@ Kaori Ekuni, en esta mítica novela en Japón, tierna, apasionada y positiva, ga
 - **Formato:** Paperback, 232 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494712985 / 9788494712982
-- **Publicación original:** 2017-11-01
+- **Publicación original:** 1991
 - **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [LGTBIQ+](/tags/lgtbiq/), [Romance](/tags/romance/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Luz brillante](https://www.goodreads.com/book/show/36634846-luz-brillante)
 

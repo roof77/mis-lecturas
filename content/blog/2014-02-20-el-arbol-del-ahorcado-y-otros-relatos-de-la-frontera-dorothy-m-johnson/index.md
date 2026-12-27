@@ -41,7 +41,7 @@ Los relatos que componen el presente volumen fueron publicados por vez primera e
 - **Formato:** Hardcover, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477027544 / 9788477027546
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 1957
 - **Géneros:** [Oeste](/tags/oeste/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [El árbol del ahorcado y otros relatos de la Frontera](https://www.goodreads.com/book/show/18716473-el-rbol-del-ahorcado-y-otros-relatos-de-la-frontera)
 

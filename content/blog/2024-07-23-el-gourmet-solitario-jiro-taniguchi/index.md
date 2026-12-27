@@ -49,7 +49,7 @@ A través de la mirada curiosa de este viajero gastronómico, los autores, Jiro 
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492769688 / 9788492769681
-- **Publicación original:** 2010-12-01
+- **Publicación original:** 1997-10-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/), [Comida](/tags/comida/), [Ficción](/tags/ficcion/), [Ásia](/tags/asia/), [Literatura japanesa](/tags/literatura-japanesa/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [El gourmet solitario](https://www.goodreads.com/book/show/10824374-el-gourmet-solitario)
 

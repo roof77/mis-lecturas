@@ -42,7 +42,7 @@ Una mujer enamorada de su íntima amiga, a quien teme confesar sus sentimientos;
 - **Formato:** Paperback, 144 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416748225 / 9788416748228
-- **Publicación original:** 2016-11-01
+- **Publicación original:** 2006-07-20
 - **Géneros:** [Relatos](/tags/relatos/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción](/tags/ficcion/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/)
 - **Ficha en Goodreads:** [Amores imperfectos](https://www.goodreads.com/book/show/32994995-amores-imperfectos)
 

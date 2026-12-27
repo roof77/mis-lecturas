@@ -52,7 +52,7 @@ La Maraña de Hierro: un sistema de metro absurdamente complejo, hecho un nudo d
 - **Formato:** Paperback, 544 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410466163 / 9788410466166
-- **Publicación original:** 2026-01-15
+- **Publicación original:** 2021-03-19
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Litrpg](/tags/litrpg/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Distopía](/tags/distopia/), [Aventuras](/tags/aventuras/), [Comedia](/tags/comedia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [El libro de cocina del anarquista de la mazmorra](https://www.goodreads.com/book/show/242017045-el-libro-de-cocina-del-anarquista-de-la-mazmorra)
 

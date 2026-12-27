@@ -46,7 +46,7 @@ Collects CHEW issues #1-5.
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** English
 - **ISBN:** 1607061597 / 9781607061595
-- **Publicación original:** 2009-12-08
+- **Publicación original:** 2009-11-25
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Fantasía](/tags/fantasia/), [Crimen](/tags/crimen/), [Terror](/tags/terror/), [Humor](/tags/humor/)
 - **Personajes:** Tony Chu, John Colby, D-Bear, Chow Chu, Mason Savoy, Mike Applebee, Amelia Mintz, Governor Nomi Haupai
 - **Lugares:** Philadelphia, Pennsylvania (United States), New York City, New York (United States)

@@ -50,7 +50,7 @@ Giant Days es el slice-of-life de humor de la mano de John Allison (Bad Machiner
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058060 / 9788417058067
-- **Publicación original:** 2017-12-01
+- **Publicación original:** 2016-04-12
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/), [Ficción realista](/tags/ficcion-realista/)
 - **Personajes:** Susan Ptolemy, Karen Shaw, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw
 - **Lugares:** Sheffield, Yorkshire, England, Northampton, England

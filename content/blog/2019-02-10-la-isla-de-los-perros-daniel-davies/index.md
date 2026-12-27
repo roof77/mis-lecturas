@@ -39,7 +39,7 @@ Jeremy Shepherd has relinquished his London life and moved back home. By day, he
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433975188 / 9788433975188
-- **Publicación original:** 2009-10-28
+- **Publicación de esta edición:** 2009-10-28
 - **Géneros:** [Ficción](/tags/ficcion/)
 - **Lugares:** England
 - **Ficha en Goodreads:** [La Isla De Los Perros](https://www.goodreads.com/book/show/12245826-la-isla-de-los-perros)

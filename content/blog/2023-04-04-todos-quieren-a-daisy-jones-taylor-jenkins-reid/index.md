@@ -52,7 +52,7 @@ Daisy y Billy se cruzan cuando un productor se da cuenta de que la clave del éx
 - **Formato:** Hardcover, 421 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417552588 / 9788417552589
-- **Publicación original:** 2020-01-22
+- **Publicación original:** 2019-03-05
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Romance](/tags/romance/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Música](/tags/musica/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Billy Dunne, Daisy Jones, Simone Jackson, Graham Dunne, Camila Dunne, Eddie Loving, Karen Karen, Teddy Price, Warren Rhodes, Pete Loving
 - **Lugares:** Los Angeles, California (United States), California (United States)

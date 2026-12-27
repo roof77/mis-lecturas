@@ -45,7 +45,7 @@ China Miéville es uno de los autores más importantes de los últimos años en 
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498007682 / 9788498007688
-- **Publicación original:** 2012-05-01
+- **Publicación original:** 2009-05-26
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Fantasía urbana](/tags/fantasia-urbana/), [Ficción especulativa](/tags/ficcion-especulativa/), [Club de lectura](/tags/club-de-lectura/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Tyador Borlú
 - **Lugares:** Besźel, Ul Qoma

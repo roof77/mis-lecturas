@@ -47,7 +47,7 @@ Hasta que un día, Karl envía por error a su amigo al año 980 en lugar de a 19
 - **Formato:** Hardcover, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417552332 / 9788417552336
-- **Publicación original:** 2019-06-12
+- **Publicación original:** 2016-02-09
 - **Géneros:** [Ficción](/tags/ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Ciencia ficción](/tags/ciencia-ficcion/), [Música](/tags/musica/), [Romance](/tags/romance/), [Fantasía](/tags/fantasia/), [Humor](/tags/humor/), [Ficción adulta](/tags/ficcion-adulta/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Lena y Karl](https://www.goodreads.com/book/show/46268541-lena-y-karl)
 

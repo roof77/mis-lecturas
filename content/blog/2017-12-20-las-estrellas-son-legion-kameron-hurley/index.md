@@ -51,7 +51,7 @@ Una "space opera" sobre un amor trágico, la venganza y la guerra.
 - **Formato:** Paperback, 350 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491048413 / 9788491048411
-- **Publicación original:** 2017-11-23
+- **Publicación original:** 2017-02-07
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Space Opera](/tags/space-opera/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
 - **Personajes:** Zan, Jayd, Anat, Sabita, Rasida, Das Muni, Nashatra, Gavatra, Casamir, Arankadash
 - **Premios ganados:** Premio Ignotus (2018)

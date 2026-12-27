@@ -46,7 +46,7 @@ Un emocionante cuento para niños y adultos.
 - **Formato:** Hardcover, 44 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415208421 / 9788415208426
-- **Publicación original:** 2013-10-01
+- **Publicación original:** 2010
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Niños](/tags/ninos/), [Ficción](/tags/ficcion/), [Aventuras](/tags/aventuras/), [Libro de fotos](/tags/libro-de-fotos/), [Juvenil](/tags/juvenil/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2014)
 - **Ficha en Goodreads:** [Hilda y el trol](https://www.goodreads.com/book/show/25971303-hilda-y-el-trol)

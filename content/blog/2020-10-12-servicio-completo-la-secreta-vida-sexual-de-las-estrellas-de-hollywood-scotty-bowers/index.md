@@ -46,7 +46,7 @@ La saludable imagen de América difundida por Hollywood en los años 40, 50 y 60
 - **Formato:** Paperback, 328 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433926012 / 9788433926012
-- **Publicación original:** 2013-10-23
+- **Publicación original:** 2012
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Memorias](/tags/memorias/), [Historia](/tags/historia/), [LGTBIQ+](/tags/lgtbiq/), [Películas](/tags/peliculas/), [Gay](/tags/gay/), [Autobiografía](/tags/autobiografia/), [Queer](/tags/queer/)
 - **Ficha en Goodreads:** [Servicio completo: La secreta vida sexual de las estrellas de Hollywood](https://www.goodreads.com/book/show/18768528-servicio-completo)
 

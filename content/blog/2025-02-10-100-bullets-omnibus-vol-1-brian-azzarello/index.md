@@ -42,7 +42,7 @@ Collects Vertigo: Winter's Edge #3, 100 Bullets #1-58.
 - **Formato:** Hardcover, 1376 páginas
 - **Idioma:** English
 - **ISBN:** 1779507429 / 9781779507426
-- **Publicación original:** 2021-01-12
+- **Publicación de esta edición:** 2021-01-12
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [DC](/tags/dc/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/)
 - **Ficha en Goodreads:** [100 Bullets Omnibus Vol. 1](https://www.goodreads.com/book/show/53263929-100-bullets-omnibus-vol-1)
 

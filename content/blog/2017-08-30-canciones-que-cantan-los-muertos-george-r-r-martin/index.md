@@ -41,7 +41,7 @@ George R. Martin, ganador de un premio Nébula y tres Hugo por sus obras de cien
 - **Formato:** Paperback, 196 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8427010087 / 9788427010086
-- **Publicación original:** 1986-01-01
+- **Publicación original:** 1983-10-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ciencia ficción](/tags/ciencia-ficcion/), [Relatos](/tags/relatos/), [Colecciones](/tags/colecciones/), [Ficción](/tags/ficcion/), [Colección de relatos](/tags/coleccion-de-relatos/)
 - **Ficha en Goodreads:** [Canciones que cantan los muertos](https://www.goodreads.com/book/show/13647260-canciones-que-cantan-los-muertos)
 

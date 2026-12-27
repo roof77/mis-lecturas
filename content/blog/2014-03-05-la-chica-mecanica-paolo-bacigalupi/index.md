@@ -51,7 +51,7 @@ Paolo Bacigalupi nos lleva al siglo XXII, un mundo donde el cambio climático ya
 - **Formato:** Hardcover, 538 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8401339405 / 9788401339400
-- **Publicación original:** 2011-06-03
+- **Publicación original:** 2009-09-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Steampunk](/tags/steampunk/), [Fantasía](/tags/fantasia/), [Cyberpunk](/tags/cyberpunk/), [Postapocalíptico](/tags/postapocaliptico/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Ficción especulativa](/tags/ficcion-especulativa/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Anderson Lake, Emiko, Tan Hock Seng, Jaidee Rojjanasukchai, Kanya
 - **Lugares:** Bangkok (Thailand)

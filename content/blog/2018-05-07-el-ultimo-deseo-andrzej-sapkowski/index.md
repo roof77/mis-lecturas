@@ -46,7 +46,7 @@ Geralt de Rivia, brujo y mutante sobrehumano, se gana la vida como cazador de mo
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849328369X / 9788493283698
-- **Publicación original:** 2007-11-01
+- **Publicación original:** 1993-01-31
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Alta fantasía](/tags/alta-fantasia/), [Mágia](/tags/magia/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/), [Fantasía épica](/tags/fantasia-epica/), [Literatura polaca](/tags/literatura-polaca/)
 - **Personajes:** Dandelion, Yennefer, Geralt of Rivia, Nenneke
 - **Premios ganados:** Premio Ignotus (2003), Tähtifantasia Award (2011)

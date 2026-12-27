@@ -45,7 +45,7 @@ El conocimiento otorga protección. Ese es el lema oficial de la Escolomancia. S
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416517673 / 9788416517671
-- **Publicación original:** 2022-02-01
+- **Publicación original:** 2021-09-28
 - **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Mágia](/tags/magia/), [Romance](/tags/romance/), [Fantasía urbana](/tags/fantasia-urbana/), [Terror](/tags/terror/)
 - **Personajes:** El, Orion Lake
 - **Premios ganados:** Lodestar Award (2022)

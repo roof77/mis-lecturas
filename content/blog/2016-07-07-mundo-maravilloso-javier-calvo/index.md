@@ -43,7 +43,7 @@ La historia de Camber Sands. Una historia de tres hermanos -el Club No Nos Gusta
 - **Formato:** Paperback, 550 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439713525 / 9788439713524
-- **Publicación original:** 2007-02-16
+- **Publicación original:** 2007
 - **Géneros:** [Ficción](/tags/ficcion/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Misterio](/tags/misterio/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Mundo maravilloso](https://www.goodreads.com/book/show/5227421-mundo-maravilloso)
 

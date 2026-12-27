@@ -34,7 +34,7 @@ nota: Bien
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841821595X / 9788418215957
-- **Publicación original:** 2022-03-10
+- **Publicación de esta edición:** 2022-03-10
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Sexo de mierda](https://www.goodreads.com/book/show/60718865-sexo-de-mierda)
 

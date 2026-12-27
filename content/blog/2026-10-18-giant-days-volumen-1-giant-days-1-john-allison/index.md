@@ -45,7 +45,7 @@ Susan, Esther, y Daisy empezaron la universidad hace tres semanas y enseguida se
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058044 / 9788417058043
-- **Publicación original:** 2017-07-20
+- **Publicación original:** 2015-12-01
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Humor](/tags/humor/), [Coming of age](/tags/coming-of-age/), [Amistad](/tags/amistad/)
 - **Personajes:** Susan Ptolemy, Nadia, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw
 - **Lugares:** England

@@ -47,7 +47,7 @@ Publicado originalmente en Australia en 1986, "El koala asesino" es el primer vo
 - **Formato:** Paperback, 212 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493805157 / 9788493805159
-- **Publicación original:** 2011-03-01
+- **Publicación original:** 1986
 - **Géneros:** [Humor](/tags/humor/), [Australia](/tags/australia/), [Relatos](/tags/relatos/), [Francia](/tags/francia/), [Viajes](/tags/viajes/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [El koala asesino : relatos humorísticos de la Australia profunda](https://www.goodreads.com/book/show/13340609-el-koala-asesino)
 

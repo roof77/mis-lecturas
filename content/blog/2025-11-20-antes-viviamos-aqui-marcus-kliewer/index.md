@@ -48,7 +48,7 @@ Poco a poco, Eve empieza a sentir que las cosas a su alrededor están cambiando.
 - **Formato:** Paperback, 303 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791387690120
-- **Publicación original:** 2025-09-15
+- **Publicación original:** 2024-06-18
 - **Géneros:** [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Paranormal](/tags/paranormal/), [LGTBIQ+](/tags/lgtbiq/), [Adultos](/tags/adultos/)
 - **Lugares:** Oregon (United States), Pacific Northwest (United States)
 - **Premios ganados:** She Reads Best of Award (2024)

@@ -46,7 +46,7 @@ Hipnótica y tremendamente actual, la nueva novela de Rebecca Makkai reflexiona 
 - **Formato:** Paperback, 500 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419261580 / 9788419261588
-- **Publicación original:** 2024-03-04
+- **Publicación original:** 2023-02-21
 - **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Dark Academia](/tags/dark-academia/)
 - **Personajes:** Bodie Kane, Thalia Keith, Fran Hoffbart, Omar Evans, Robbie Serenho, Jerome Wager, Denny Bloch, Dane Rubra, Britt Gwynne, Beth Docherty
 - **Lugares:** New Hampshire (United States)

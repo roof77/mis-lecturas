@@ -43,7 +43,7 @@ La metamorfosis (Die Verwandlung, en su título original en alemán) es un relat
 - **Formato:** Paperback, 125 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9871165072 / 9789871165070
-- **Publicación original:** 2004-09-01
+- **Publicación original:** 1915
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Filosofía](/tags/filosofia/), [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [Terror](/tags/terror/), [Colegio](/tags/colegio/), [Literatura alemana](/tags/literatura-alemana/)
 - **Personajes:** Gregor Samsa, Grete Samsa, Mr. Samsa, Mrs. Samsa
 - **Ficha en Goodreads:** [La metamorfosis](https://www.goodreads.com/book/show/59186.La_metamorfosis)

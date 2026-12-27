@@ -35,7 +35,7 @@ Un libro de relatos para adultos sin adultos. Niñas que deciden ser malas un ve
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445014552 / 9788445014554
-- **Publicación original:** 2023-11-02
+- **Publicación de esta edición:** 2023-11-02
 - **Géneros:** [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [El infierno es una chica adolescente](https://www.goodreads.com/book/show/198244493-el-infierno-es-una-chica-adolescente)
 

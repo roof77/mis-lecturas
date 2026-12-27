@@ -46,7 +46,7 @@ Con sus impresionantes mapas a todo color y su aire de misteriosa aventura, Atla
 - **Formato:** Hardcover, 150 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494169076 / 9788494169076
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 2009-09-15
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Viajes](/tags/viajes/), [Historia](/tags/historia/), [Geografía](/tags/geografia/), [Mapas](/tags/mapas/), [Arte](/tags/arte/), [Poesía](/tags/poesia/), [Cartografía](/tags/cartografia/), [Naturaleza](/tags/naturaleza/), [Literatura alemana](/tags/literatura-alemana/)
 - **Nominaciones:** LovelyBooks Leserpreis (2009)
 - **Ficha en Goodreads:** [Atlas de islas remotas](https://www.goodreads.com/book/show/18909379-atlas-de-islas-remotas)

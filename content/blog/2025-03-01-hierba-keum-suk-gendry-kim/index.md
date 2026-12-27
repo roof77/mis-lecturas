@@ -47,7 +47,7 @@ Partiendo de las entrevistas que mantuvo con Lee Ok-Sun en una residencia de anc
 - **Formato:** Kindle Edition, 483 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418897449 / 9788418897443
-- **Publicación original:** 2022-02-24
+- **Publicación original:** 2017-08-14
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Memorias](/tags/memorias/), [Guerra](/tags/guerra/), [Biografía](/tags/biografia/), [Histórico](/tags/historico/), [Ásia](/tags/asia/), [Manga](/tags/manga/)
 - **Ficha en Goodreads:** [Hierba](https://www.goodreads.com/book/show/60575724-hierba)
 

@@ -46,7 +46,7 @@ Al marido de Asa le han ofrecido un nuevo trabajo en una zona remota de Japón, 
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418668059 / 9788418668050
-- **Publicación original:** 2021-05-03
+- **Publicación original:** 2014-05-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Realismo mágico](/tags/realismo-magico/), [Literatura japanesa](/tags/literatura-japanesa/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Premios ganados:** Akutagawa Prize 芥川龍之介賞 (2013)
 - **Nominaciones:** Locus Award (2021)

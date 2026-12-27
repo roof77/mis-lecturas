@@ -45,7 +45,7 @@ Retorno a Brideshead, una de las novelas más importantes de la aclamada obra de
 - **Formato:** Mass Market Paperback, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483835274 / 9788483835272
-- **Publicación original:** 2008-10-01
+- **Publicación original:** 1945
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Dark Academia](/tags/dark-academia/), [Literatura británica](/tags/literatura-britanica/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Charles Ryder, Lord Sebastian Flyte, Lady Julia Flyte, Rex Mottram, Anthony Blanche
 - **Lugares:** England, Oxford, Oxfordshire, England, Venice (Italy), Oxford University, Oxford, England, London, England

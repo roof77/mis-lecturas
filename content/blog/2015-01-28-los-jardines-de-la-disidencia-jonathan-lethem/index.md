@@ -50,7 +50,7 @@ A través de sus vidas vemos cómo un movimiento revolucionario sucede al anteri
 - **Formato:** Paperback, 413 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439728700 / 9788439728702
-- **Publicación original:** 2014-05-01
+- **Publicación original:** 2013
 - **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción histórica](/tags/ficcion-historica/), [Nueva York](/tags/nueva-york/), [Literatura](/tags/literatura/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/), [Judaismo](/tags/judaismo/)
 - **Lugares:** Sunnyside, Queens, New York (United States), Queens, New York (United States)
 - **Ficha en Goodreads:** [Los jardines de la disidencia](https://www.goodreads.com/book/show/22053235-los-jardines-de-la-disidencia)

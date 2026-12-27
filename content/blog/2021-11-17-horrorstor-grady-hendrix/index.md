@@ -49,7 +49,7 @@ Para desentrañar el misterio, tres empleados se presentan voluntarios para hace
 - **Formato:** Paperback, 248 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415709757 / 9788415709756
-- **Publicación original:** 2014-10-01
+- **Publicación original:** 2014-09-23
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Paranormal](/tags/paranormal/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Fantasía](/tags/fantasia/), [Fantasmas](/tags/fantasmas/)
 - **Personajes:** Amy Porter, Basil Washington, Ruth Anne DeSoto, Trinity Park, Matthew C. McGrath
 - **Lugares:** Cleveland, Ohio (United States), Ohio (United States)

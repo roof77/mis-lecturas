@@ -44,7 +44,7 @@ El técnico en flow Hirota, su empleada a tiempo parcial Chima (que aparenta ten
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419195367 / 9788419195364
-- **Publicación original:** 2022-05-31
+- **Publicación original:** 2019-02-22
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Gatos](/tags/gatos/), [Slice of life](/tags/slice-of-life/)
 - **Ficha en Goodreads:** [Cuando los gatos miran al oeste, vol. 1 (猫が西向きゃ / Neko ga Nishi Mukya, #1)](https://www.goodreads.com/book/show/61135645-cuando-los-gatos-miran-al-oeste-vol-1)
 

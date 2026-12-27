@@ -36,7 +36,7 @@ Bienvenidos a los diarios de Beatriz, una madrileña que ha cumplido 14 años en
 - **Formato:** Paperback, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415451903 / 9788415451907
-- **Publicación original:** 2018-02-01
+- **Publicación de esta edición:** 2018-02-01
 - **Ficha en Goodreads:** [Y ahora, lo importante](https://www.goodreads.com/book/show/38348401-y-ahora-lo-importante)
 
 ## Mi lectura

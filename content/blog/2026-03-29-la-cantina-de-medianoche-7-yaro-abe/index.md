@@ -48,7 +48,7 @@ Yaro Abe también es el autor de 'Torpe de nacimiento' (Astiberri, 2024), donde 
 - **Formato:** Paperback, 296 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419670618 / 9788419670618
-- **Publicación original:** 2024-05-20
+- **Publicación de esta edición:** 2024-05-20
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Comida](/tags/comida/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [La cantina de medianoche 7](https://www.goodreads.com/book/show/212116978-la-cantina-de-medianoche-7)
 

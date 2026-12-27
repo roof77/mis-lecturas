@@ -54,7 +54,7 @@ Ambientada en el universo de la trilogía Luna, la novela funciona como obra ind
 - **Editorial:** Ed. Apache Libros
 - **Formato:** Paperback, 186 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2020-09-01
+- **Publicación original:** 2019-11-12
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Relatos](/tags/relatos/), [Espacio](/tags/espacio/), [Distopía](/tags/distopia/), [Space Opera](/tags/space-opera/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Dama Luna. La amenaza de Farside](https://www.goodreads.com/book/show/54361178-dama-luna-la-amenaza-de-farside)
 

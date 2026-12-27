@@ -55,7 +55,7 @@ Collects the complete story, Grommets #1-7.
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** English
 - **ISBN:** 1534366482 / 9781534366480
-- **Publicación original:** 2025-07-08
+- **Publicación original:** 2025-06-25
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Coming of age](/tags/coming-of-age/), [Jovenes adultos](/tags/jovenes-adultos/), [Deportes](/tags/deportes/), [Adolescencia](/tags/adolescencia/)
 - **Ficha en Goodreads:** [Grommets](https://www.goodreads.com/book/show/214152385-grommets)
 

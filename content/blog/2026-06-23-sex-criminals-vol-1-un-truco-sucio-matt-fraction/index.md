@@ -46,7 +46,7 @@ Fraction y Zdarsky se valen de ese original planteamiento argumental para crear 
 - **Formato:** Hardcover, 136 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416880204 / 9788416880201
-- **Publicación original:** 2017-01-01
+- **Publicación original:** 2014-04-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Adultos](/tags/adultos/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Premios ganados:** Harvey Awards (2014), Will Eisner Comic Industry Awards (2014)
 - **Nominaciones:** Hugo Award (2015), Goodreads Choice Award (2014), Readers' Favorite Graphic Novels & Comics (2014)

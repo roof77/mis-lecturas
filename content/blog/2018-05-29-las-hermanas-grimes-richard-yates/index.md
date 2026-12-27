@@ -42,7 +42,7 @@ nota: '4'
 - **Formato:** Paperback, 232 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420421537 / 9788420421537
-- **Publicación original:** 2008-12-23
+- **Publicación original:** 1976
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Emily Grimes, Sarah Grimes, Esther "Pookie" Grimes, Tony Wilson, Peter Wilson
 - **Lugares:** Long Island, New York (United States), New York City, New York (United States), New York (State) (United States), The United States of America

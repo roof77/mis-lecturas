@@ -48,7 +48,7 @@ Comienza entonces una persecución desenfrenada, desde las polvorientas calles d
 - **Formato:** Hardcover, 408 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410323818 / 9788410323810
-- **Publicación original:** 2025-10-08
+- **Publicación original:** 1982-09-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Ficción histórica](/tags/ficcion-historica/), [Histórico](/tags/historico/), [Gótico](/tags/gotico/), [Novela](/tags/novela/)
 - **Personajes:** Katie Slapes, Philo Drax
 - **Ficha en Goodreads:** [Hija de la venganza](https://www.goodreads.com/book/show/238543483-hija-de-la-venganza)

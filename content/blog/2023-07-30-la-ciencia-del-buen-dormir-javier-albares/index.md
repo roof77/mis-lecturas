@@ -36,7 +36,7 @@ Dormir bien es vivir mejor, con más energía, felicidad, creatividad y empatía
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8411001555 / 9788411001557
-- **Publicación original:** 2023-04-26
+- **Publicación de esta edición:** 2023-04-26
 - **Géneros:** [Salud](/tags/salud/), [No Ficción](/tags/no-ficcion/)
 - **Ficha en Goodreads:** [La ciencia del buen dormir](https://www.goodreads.com/book/show/124199888-la-ciencia-del-buen-dormir)
 

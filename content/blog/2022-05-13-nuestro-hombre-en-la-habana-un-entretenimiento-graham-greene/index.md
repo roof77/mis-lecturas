@@ -46,7 +46,7 @@ En la vasta obra narrativa de GRAHAM GREENE (1904-1991) figuran varios relatos q
 - **Formato:** Paperback, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420677698 / 9788420677699
-- **Publicación original:** 2002-10-31
+- **Publicación original:** 1958-10-24
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Espionaje](/tags/espionaje/), [Humor](/tags/humor/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Literatura británica](/tags/literatura-britanica/)
 - **Personajes:** James Wormold, Hawthorne, Beatrice Severn, Captain Segura, Dr. Hasselbacher, Milly Wormold
 - **Lugares:** Havana (Cuba), London, England

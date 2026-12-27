@@ -50,7 +50,7 @@ Los papeles póstumos del Club Pickwick de Charles Dickens, que ofrecemos aquí 
 - **Formato:** Hardcover, 1007 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484506959 / 9788484506959
-- **Publicación original:** 2009-03-01
+- **Publicación original:** 1837
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura](/tags/literatura/), [Humor](/tags/humor/), [Siglo XIX](/tags/siglo-xix/), [Victoriano](/tags/victoriano/), [Literatura británica](/tags/literatura-britanica/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/)
 - **Personajes:** Samuel Pickwick, Nathaniel Winkle, Augustus Snodgrass, Tracy Tupman, Sam Weller, Tony Weller, Alfred Jingle, Job Trotter, Mr. Wardle, Emily Wardle
 - **Ficha en Goodreads:** [Los papeles póstumos del club Pickwick](https://www.goodreads.com/book/show/6893343-los-papeles-p-stumos-del-club-pickwick)

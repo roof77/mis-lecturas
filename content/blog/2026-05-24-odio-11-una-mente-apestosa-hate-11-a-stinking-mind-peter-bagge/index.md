@@ -37,7 +37,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 52 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478335617 / 9788478335619
-- **Publicación original:** 2004-01-01
+- **Publicación original:** 2004
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio 11 Una mente apestosa/ Hate 11 A stinking mind](https://www.goodreads.com/book/show/2751010-odio-11-una-mente-apestosa-hate-11-a-stinking-mind)
 

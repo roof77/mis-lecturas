@@ -42,7 +42,7 @@ Con el reconocible estilo de su autor, sobrio pero de gran expresividad, Un poli
 - **Formato:** Hardcover, 96 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416131287 / 9788416131280
-- **Publicación original:** 2017-02-01
+- **Publicación original:** 2016-09-20
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Humor](/tags/humor/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2017)
 - **Ficha en Goodreads:** [Un policía en la luna](https://www.goodreads.com/book/show/34029996-un-polic-a-en-la-luna)

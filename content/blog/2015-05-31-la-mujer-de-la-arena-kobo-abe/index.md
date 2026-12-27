@@ -46,11 +46,11 @@ La mujer de la arena se centra en la historia de un entomólogo, Jumpei, que, bu
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478441964 / 9788478441969
-- **Publicación original:** 1994-03-01
+- **Publicación original:** 1962-06-08
 - **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Clásico](/tags/clasico/), [Realismo mágico](/tags/realismo-magico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ásia](/tags/asia/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Niki Jumpei
 - **Lugares:** Japan
-- **Premios ganados:** Prix du Meilleur Livre Étranger (-94665600000), Yomiuri Prize 読売文学賞 (-252432000000)
+- **Premios ganados:** Prix du Meilleur Livre Étranger (1967), Yomiuri Prize 読売文学賞 (1962)
 - **Ficha en Goodreads:** [La mujer de la arena](https://www.goodreads.com/book/show/59949.La_mujer_de_la_arena)
 
 ## Mi lectura

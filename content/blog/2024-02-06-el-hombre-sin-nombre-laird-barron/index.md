@@ -46,7 +46,7 @@ Nanashi (nombre que significa anónimo o sin nombre) ha llevado una vida de viol
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412564073 / 9788412564075
-- **Publicación original:** 2024-01-29
+- **Publicación original:** 2016-03-18
 - **Géneros:** [Terror](/tags/terror/), [Crimen](/tags/crimen/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Ficción extraña](/tags/ficcion-extrana/), [Noir](/tags/noir/), [Lovecraftiano](/tags/lovecraftiano/), [Misterio](/tags/misterio/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [El hombre sin nombre](https://www.goodreads.com/book/show/204376061-el-hombre-sin-nombre)
 

@@ -42,7 +42,7 @@ In order to relate the portentous life of comedian John Belushi and the strident
 - **Formato:** Paperback, 528 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8496879410 / 9788496879416
-- **Publicación original:** 2009-05-01
+- **Publicación original:** 1984
 - **Géneros:** [Biografía](/tags/biografia/), [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Música](/tags/musica/), [Comedia](/tags/comedia/), [Historia](/tags/historia/), [Cultura Pop](/tags/cultura-pop/), [Películas](/tags/peliculas/)
 - **Personajes:** John Belushi
 - **Lugares:** The United States of America

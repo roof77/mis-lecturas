@@ -42,7 +42,7 @@ Gert finally realizes that being such a murderous maniac might be the reason she
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** English
 - **ISBN:** 1534303308 / 9781534303300
-- **Publicación original:** 2017-10-24
+- **Publicación original:** 2015-12-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Humor](/tags/humor/), [Adultos](/tags/adultos/), [Ficción](/tags/ficcion/), [Comedia](/tags/comedia/), [Manga](/tags/manga/)
 - **Ficha en Goodreads:** [I Hate Fairyland, Vol. 3: Good Girl](https://www.goodreads.com/book/show/34975039-i-hate-fairyland-vol-3)
 

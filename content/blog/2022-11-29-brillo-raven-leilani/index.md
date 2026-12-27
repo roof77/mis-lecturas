@@ -53,7 +53,7 @@ Ganador de los premios NBCC John Leonard Prize, Kirkus, Premio Primera Novela de
 - **Formato:** Hardcover, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841873387X / 9788418733871
-- **Publicación original:** 2022-02-16
+- **Publicación original:** 2020-08-04
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Romance](/tags/romance/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/), [Raza](/tags/raza/), [Novela](/tags/novela/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Premios ganados:** Dylan Thomas Prize (2021), National Book Critics Circle Award (2020), Kirkus Prize (2020), The Center for Fiction First Novel Prize (2020)
 - **Nominaciones:** British Book Award (2022), Women's Prize for Fiction (2021), Goodreads Choice Award (2020), PEN/Jean Stein Book Award (2021), Brooklyn Public Library Literary Prize (2021), PEN/Hemingway Award for Debut Novel (2021), Readers' Favorite Fiction (2020), Readers' Favorite Debut Novel (2020)

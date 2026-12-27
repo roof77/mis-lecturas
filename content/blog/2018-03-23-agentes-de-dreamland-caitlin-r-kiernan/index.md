@@ -52,7 +52,7 @@ Y una mujer que flota fuera del tiempo busca en el futuro y en el pasado respues
 - **Formato:** Hardcover, 120 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491810730 / 9788491810735
-- **Publicación original:** 2018-03-15
+- **Publicación original:** 2017-02-28
 - **Géneros:** [Terror](/tags/terror/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Lovecraftiano](/tags/lovecraftiano/), [Ficción extraña](/tags/ficcion-extrana/), [Ficción especulativa](/tags/ficcion-especulativa/), [Misterio](/tags/misterio/)
 - **Nominaciones:** Bram Stoker Award (2017)
 - **Ficha en Goodreads:** [Agentes de Dreamland](https://www.goodreads.com/book/show/38450660-agentes-de-dreamland)

@@ -46,7 +46,7 @@ Un año más se celebra el Tanabata en Asagaya, esta vez acompañado de las fluc
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791387506223
-- **Publicación original:** 2024-11-27
+- **Publicación original:** 2024-04-11
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 7](https://www.goodreads.com/book/show/221536271-hirayasumi-vol-7)
 

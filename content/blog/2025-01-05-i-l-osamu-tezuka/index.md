@@ -38,7 +38,7 @@ nota: Muy recomendable
 - **Formato:** Hardcover, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8413416531 / 9788413416533
-- **Publicación original:** 2021-06-01
+- **Publicación original:** 1969-08-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [I.L.](https://www.goodreads.com/book/show/58392764-i-l)
 

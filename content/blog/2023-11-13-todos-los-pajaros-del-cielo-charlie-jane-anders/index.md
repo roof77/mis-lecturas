@@ -53,7 +53,7 @@ Además de aportar una mirada fresca a algunos de los temas clásicos de la cien
 - **Formato:** Paperback, 380 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494898604 / 9788494898600
-- **Publicación original:** 2018-07-16
+- **Publicación original:** 2016-01-26
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Mágia](/tags/magia/), [Romance](/tags/romance/), [Fantasía urbana](/tags/fantasia-urbana/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
 - **Lugares:** San Francisco, California (United States), California (United States)
 - **Premios ganados:** Nebula Award (2016), Locus Award (2017), IAFA William L. Crawford Fantasy Award (2017)

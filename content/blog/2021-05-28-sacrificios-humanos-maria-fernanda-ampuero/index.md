@@ -42,7 +42,7 @@ María Fernanda Ampuero se ha convertido en una de las voces indispensables de l
 - **Formato:** Paperback, 144 páginas
 - **Idioma:** Spanish
 - **ISBN:** 848393289X / 9788483932896
-- **Publicación original:** 2021-02-01
+- **Publicación original:** 2021-01-19
 - **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Thriller](/tags/thriller/), [Gótico](/tags/gotico/), [Adultos](/tags/adultos/), [Literatura hispana](/tags/literatura-hispana/)
 - **Lugares:** Argentina
 - **Ficha en Goodreads:** [Sacrificios humanos](https://www.goodreads.com/book/show/56509274-sacrificios-humanos)

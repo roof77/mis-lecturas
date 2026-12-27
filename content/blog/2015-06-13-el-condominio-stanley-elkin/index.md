@@ -36,7 +36,7 @@ CONDOMINIO
 - **Formato:** Paperback, 158 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494309633 / 9788494309632
-- **Publicación original:** 2015-05-01
+- **Publicación de esta edición:** 2015-05-01
 - **Géneros:** [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [El condominio](https://www.goodreads.com/book/show/25720480-el-condominio)
 

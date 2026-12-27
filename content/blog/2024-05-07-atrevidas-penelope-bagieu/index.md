@@ -43,7 +43,7 @@ EDICIÓN INTEGRAL DE UNO DE LOS CÓMICS MÁS IMPORTANTES DE LA ÚLTIMA DÉCADA. 
 - **Formato:** Hardcover, 312 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467958782 / 9788467958782
-- **Publicación original:** 2022-12-08
+- **Publicación original:** 2018-03-06
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Historia](/tags/historia/), [Biografía](/tags/biografia/), [Histórico](/tags/historico/), [LGTBIQ+](/tags/lgtbiq/), [Mujeres](/tags/mujeres/)
 - **Premios ganados:** Will Eisner Comic Industry Awards (2019)
 - **Nominaciones:** Lincoln Award (2022), Goodreads Choice Award (2018), Readers' Favorite Graphic Novels & Comics (2018)

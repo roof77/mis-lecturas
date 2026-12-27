@@ -43,7 +43,7 @@ Publicada por primera vez en 1974, Los reyes del jaco es hoy en día una novela 
 - **Formato:** Paperback, 267 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494236784 / 9788494236785
-- **Publicación original:** 2015-04-10
+- **Publicación original:** 1974
 - **Géneros:** [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [EEUU](/tags/eeuu/), [Noir](/tags/noir/)
 - **Nominaciones:** Edgar Award (1975)
 - **Ficha en Goodreads:** [Los reyes del jaco](https://www.goodreads.com/book/show/25442541-los-reyes-del-jaco)

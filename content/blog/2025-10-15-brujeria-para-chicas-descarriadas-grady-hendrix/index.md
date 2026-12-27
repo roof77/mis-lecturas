@@ -51,7 +51,7 @@ A través de voces potentes y heridas abiertas, Grady Hendrix teje una historia 
 - **Formato:** Paperback, 496 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445020951 / 9788445020951
-- **Publicación original:** 2025-09-17
+- **Publicación original:** 2025-01-14
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Brujas](/tags/brujas/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/)
 - **Lugares:** Florida (United States), St. Augustine, Florida (United States)
 - **Premios ganados:** Goodreads Choice Award (2025)

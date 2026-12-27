@@ -44,7 +44,7 @@ Del autor de Una breve historia de casi todo (200.000 ejemplares vendidosNos pas
 - **Formato:** Kindle Edition, 684 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849187626X / 9788491876267
-- **Publicación original:** 2020-02-27
+- **Publicación original:** 2019-10-15
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Ciencia](/tags/ciencia/), [Salud](/tags/salud/), [Biología](/tags/biologia/), [Medicina](/tags/medicina/), [Historia](/tags/historia/), [Humor](/tags/humor/), [Club de lectura](/tags/club-de-lectura/)
 - **Nominaciones:** Royal Society Science Book Prize (2020), PEN/E.O. Wilson Literary Science Writing Award (2020), Goodreads Choice Award (2019), Readers' Favorite Science & Technology (2019)
 - **Ficha en Goodreads:** [El cuerpo humano: Guía para ocupantes](https://www.goodreads.com/book/show/51808402-el-cuerpo-humano)

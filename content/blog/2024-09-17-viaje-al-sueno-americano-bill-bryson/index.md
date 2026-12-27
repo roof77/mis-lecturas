@@ -46,7 +46,7 @@ Por supuesto, había cosas que Bryson extrañaba de Gran Bretaña, pero cualquie
 - **Formato:** Kindle Edition, 363 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8411323757 / 9788411323758
-- **Publicación original:** 2023-04-20
+- **Publicación original:** 1998
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Viajes](/tags/viajes/), [Humor](/tags/humor/), [Memorias](/tags/memorias/), [Ensayo](/tags/ensayo/), [Biografía](/tags/biografia/), [EEUU](/tags/eeuu/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Viaje al sueño americano](https://www.goodreads.com/book/show/129113531-viaje-al-sue-o-americano)
 

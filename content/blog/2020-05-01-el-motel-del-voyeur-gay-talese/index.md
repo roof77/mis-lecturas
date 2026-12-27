@@ -50,7 +50,7 @@ Hoy, treinta y seis años más tarde, Foos está listo para hacerla pública y T
 - **Formato:** Kindle Edition, 229 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420426644 / 9788420426648
-- **Publicación original:** 2017-01-12
+- **Publicación original:** 2016-07-27
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Crime real](/tags/crime-real/), [Periodismo](/tags/periodismo/), [Biografía](/tags/biografia/), [Crimen](/tags/crimen/), [Psicología](/tags/psicologia/), [Sexualidad](/tags/sexualidad/), [Historia](/tags/historia/), [Club de lectura](/tags/club-de-lectura/), [Ensayo](/tags/ensayo/)
 - **Ficha en Goodreads:** [El motel del voyeur](https://www.goodreads.com/book/show/33666385-el-motel-del-voyeur)
 

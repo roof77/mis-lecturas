@@ -37,7 +37,7 @@ En este primer volumen de la serie de Baco, publicada originalmente entre 1986 y
 - **Formato:** Paperback, 216 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415685114 / 9788415685111
-- **Publicación original:** 2013-04-05
+- **Publicación de esta edición:** 2013-04-05
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Baco 1](https://www.goodreads.com/book/show/25451026-baco-1)
 

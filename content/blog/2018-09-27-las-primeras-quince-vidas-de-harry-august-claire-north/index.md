@@ -51,7 +51,7 @@ Esta es la historia de lo Harry August hace a continuación (y lo que hizo antes
 - **Formato:** Paperback, 544 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415709978 / 9788415709978
-- **Publicación original:** 2015-02-01
+- **Publicación original:** 2014-04-08
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Club de lectura](/tags/club-de-lectura/), [Ficción histórica](/tags/ficcion-historica/), [Adultos](/tags/adultos/), [Histórico](/tags/historico/), [Thriller](/tags/thriller/)
 - **Personajes:** Jenny, Harry August, Vincent Rankis, Franklin Phearson
 - **Premios ganados:** John W. Campbell Memorial Award (2015), Premio Ignotus (2016)

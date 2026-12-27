@@ -51,7 +51,7 @@ Stephen Graham Jones recrea en esta historia de atmósfera gótica la venganza d
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412281349 / 9788412281347
-- **Publicación original:** 2021-11-15
+- **Publicación original:** 2020-07-14
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Índigenas](/tags/indigenas/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Paranormal](/tags/paranormal/)
 - **Personajes:** Richard Boss Ribs, Lewis A. Clarke, Cassidy Sees Elk, Gabriel Cross Guns, Denorah Cross Guns, Victor Yellow Tail, Nathan Yellow Tail, Elk Head Woman
 - **Lugares:** Williston, North Dakota (United States), Montana (United States), North Dakota (United States)

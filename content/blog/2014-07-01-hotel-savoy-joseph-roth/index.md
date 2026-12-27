@@ -45,7 +45,7 @@ Un joven judío vienés, prisionero durante tres años, vuelve a casa una vez li
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8496136493 / 9788496136496
-- **Publicación original:** 2004-06-03
+- **Publicación original:** 1924
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura alemana](/tags/literatura-alemana/), [Novela](/tags/novela/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [Alemania](/tags/alemania/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Lugares:** Poland
 - **Ficha en Goodreads:** [Hotel Savoy](https://www.goodreads.com/book/show/12497034-hotel-savoy)

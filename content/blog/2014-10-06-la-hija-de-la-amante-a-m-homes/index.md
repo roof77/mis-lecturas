@@ -46,7 +46,7 @@ La adopción de A. M. Homes fue apalabrada antes de que naciera. Su madre bioló
 - **Formato:** Paperback, 220 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433974912 / 9788433974914
-- **Publicación original:** 2008-10-31
+- **Publicación original:** 2007
 - **Géneros:** [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Adopción](/tags/adopcion/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Autobiografía](/tags/autobiografia/), [Familia](/tags/familia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [La hija de la amante](https://www.goodreads.com/book/show/15859712-la-hija-de-la-amante)
 

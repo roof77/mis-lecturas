@@ -52,7 +52,7 @@ Premio Locus a Mejor Novela de Terror 2021.
 - **Formato:** Paperback, 349 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445009818 / 9788445009819
-- **Publicación original:** 2021-06-23
+- **Publicación original:** 2020-06-30
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Gótico](/tags/gotico/), [Misterio](/tags/misterio/), [Fantasía](/tags/fantasia/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/)
 - **Personajes:** Noemi Taboada, Catalina Doyle, Francis Doyle, Virgil Doyle, Florence Doyle, Howard Doyle
 - **Lugares:** Mexico

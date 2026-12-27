@@ -46,7 +46,7 @@ Astro City es una ciudad de superhéroes y villanos, de magos y monstruos, donde
 - **Formato:** Hardcover, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498473179 / 9788498473179
-- **Publicación original:** 2009-11-01
+- **Publicación original:** 1996-08-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Premios ganados:** Will Eisner Comic Industry Awards (1996)
 - **Ficha en Goodreads:** [Astro City #1: Vida en la Gran Ciudad](https://www.goodreads.com/book/show/7904191-astro-city-1)

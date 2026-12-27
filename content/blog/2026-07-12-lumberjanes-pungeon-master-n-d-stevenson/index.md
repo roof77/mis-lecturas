@@ -46,7 +46,7 @@ When you’re a scout, nothing is more important than being prepared, but how do
 - **Formato:** Kindle Edition, 25 páginas
 - **Idioma:** English
 - **ISBN:** 1613986874 / 9781613986875
-- **Publicación original:** 2017-09-19
+- **Publicación original:** 2014-09-03
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Aventuras](/tags/aventuras/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/)
 - **Ficha en Goodreads:** [Lumberjanes: Pungeon Master](https://www.goodreads.com/book/show/25088157-lumberjanes)
 

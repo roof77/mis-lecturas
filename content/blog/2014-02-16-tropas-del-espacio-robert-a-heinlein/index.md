@@ -43,10 +43,10 @@ Starship Troopers narra la formación de un soldado espacial y su aceptación fi
 - **Formato:** Paperback, 242 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8427007345 / 9788427007345
-- **Publicación original:** 1982-01-01
+- **Publicación original:** 1959-12-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción militar](/tags/ficcion-militar/), [Guerra](/tags/guerra/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Space Opera](/tags/space-opera/), [Espacio](/tags/espacio/)
 - **Personajes:** Juan Rico
-- **Premios ganados:** Hugo Award (-315590400000)
+- **Premios ganados:** Hugo Award (1960)
 - **Ficha en Goodreads:** [Tropas del espacio](https://www.goodreads.com/book/show/1911989.Tropas_del_espacio)
 
 ## Mi lectura

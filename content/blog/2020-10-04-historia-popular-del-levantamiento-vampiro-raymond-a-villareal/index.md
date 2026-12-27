@@ -49,7 +49,7 @@ A la manera de Guerra Mundial Z, esta es la escalofriante crónica, narrada a tr
 - **Formato:** Paperback, 512 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417834346 / 9788417834340
-- **Publicación original:** 2019-09-30
+- **Publicación original:** 2018-05-29
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Vampiros](/tags/vampiros/), [Fantasía](/tags/fantasia/), [Paranormal](/tags/paranormal/), [Ciencia ficción](/tags/ciencia-ficcion/), [Sobrenatural](/tags/sobrenatural/), [Adultos](/tags/adultos/), [Distopía](/tags/distopia/)
 - **Ficha en Goodreads:** [Historia popular del levantamiento vampiro](https://www.goodreads.com/book/show/50058049-historia-popular-del-levantamiento-vampiro)
 

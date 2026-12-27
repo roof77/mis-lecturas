@@ -45,7 +45,7 @@ Raina solo quiere ser normal. Pero una noche, tras una reunión de los scouts, s
 - **Formato:** Hardcover, 216 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416363641 / 9788416363643
-- **Publicación original:** 2016-03-10
+- **Publicación original:** 2009-07-12
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción realista](/tags/ficcion-realista/), [Ficción](/tags/ficcion/), [Niños](/tags/ninos/), [Contemporaneo](/tags/contemporaneo/), [Coming of age](/tags/coming-of-age/), [Humor](/tags/humor/)
 - **Personajes:** Raina Telgemeier
 - **Premios ganados:** Vermont Golden Dome Book Award (2012), Iowa Children's Choice Award (2012), Will Eisner Comic Industry Awards (2011), Rebecca Caudill Young Readers' Book Award (2013)

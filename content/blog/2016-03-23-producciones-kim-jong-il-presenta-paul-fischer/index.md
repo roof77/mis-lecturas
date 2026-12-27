@@ -49,7 +49,7 @@ Juntos iban a producir una de las películas más denostadas y celebradas de la 
 - **Formato:** Paperback, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416354367 / 9788416354368
-- **Publicación original:** 2015-01-01
+- **Publicación original:** 2015-02-03
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Biografía](/tags/biografia/), [Ásia](/tags/asia/), [Política](/tags/politica/), [Crime real](/tags/crime-real/), [Club de lectura](/tags/club-de-lectura/), [Películas](/tags/peliculas/), [Histórico](/tags/historico/)
 - **Lugares:** North Korea (Korea, Democratic People's Republic of)
 - **Nominaciones:** Goodreads Choice Award (2015), ALCS Dagger for Non-fiction (2015), Readers' Favorite History & Biography (2015)

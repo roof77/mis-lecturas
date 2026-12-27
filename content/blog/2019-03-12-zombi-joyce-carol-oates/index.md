@@ -50,7 +50,7 @@ Con esta novela escrita en forma de diario íntimo, Joyce Carol Oates nos mete e
 - **Formato:** Paperback, 216 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8497594959 / 9788497594950
-- **Publicación original:** 2003-04-02
+- **Publicación original:** 1995
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Contemporaneo](/tags/contemporaneo/), [Oscuro](/tags/oscuro/), [Adultos](/tags/adultos/), [Ficción Literaria](/tags/ficcion-literaria/), [Zombies](/tags/zombies/)
 - **Lugares:** Michigan (United States)
 - **Premios ganados:** Bram Stoker Award (1995)

@@ -46,7 +46,7 @@ An intense game of Capture the Flag gets even crazier when mythical ancient bein
 - **Formato:** Kindle Edition, 26 páginas
 - **Idioma:** English
 - **ISBN:** 1613986912 / 9781613986912
-- **Publicación original:** 2014-12-03
+- **Publicación original:** 2014
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Aventuras](/tags/aventuras/), [LGTBIQ+](/tags/lgtbiq/), [Mágia](/tags/magia/)
 - **Ficha en Goodreads:** [Lumberjanes: Jail Break](https://www.goodreads.com/book/show/25233412-lumberjanes)
 

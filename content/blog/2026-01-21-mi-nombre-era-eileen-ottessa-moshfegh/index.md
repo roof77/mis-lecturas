@@ -46,7 +46,7 @@ Cuando la brillante, guapa y alegre Rebecca Saint John hace su aparición como n
 - **Formato:** Paperback, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420423947 / 9788420423944
-- **Publicación original:** 2017-01-01
+- **Publicación original:** 2015-08-18
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción histórica](/tags/ficcion-historica/), [Contemporaneo](/tags/contemporaneo/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Eileen Dunlop, Charlie Dunlop, Rebecca Saint John, Randy, Leonard Polk, Rita Polk, Joanie Dunlop
 - **Lugares:** Massachusetts (United States)

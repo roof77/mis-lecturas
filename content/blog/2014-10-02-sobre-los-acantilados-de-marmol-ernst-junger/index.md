@@ -46,7 +46,7 @@ Novela visionaria y llena de simbolismo, Sobre los acantilados de mármol narra 
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483830817 / 9788483830819
-- **Publicación original:** 2008-07-01
+- **Publicación original:** 1939
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura alemana](/tags/literatura-alemana/), [Literatura](/tags/literatura/), [Clásico](/tags/clasico/), [Alemania](/tags/alemania/), [Siglo XX](/tags/siglo-xx/), [Novela](/tags/novela/), [Fantasía](/tags/fantasia/), [Filosofía](/tags/filosofia/), [Política](/tags/politica/)
 - **Premios ganados:** Ars Translationis (1997)
 - **Ficha en Goodreads:** [Sobre los acantilados de mármol](https://www.goodreads.com/book/show/6069877-sobre-los-acantilados-de-m-rmol)

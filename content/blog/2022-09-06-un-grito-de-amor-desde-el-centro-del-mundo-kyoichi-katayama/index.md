@@ -51,7 +51,7 @@ Un grito de amor desde el centro del mundo es la novela japonesa más leída de 
 - **Editorial:** Alfaguara
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2008-09-01
+- **Publicación original:** 2001-04-20
 - **Géneros:** [Romance](/tags/romance/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Jovenes adultos](/tags/jovenes-adultos/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/), [Drama](/tags/drama/), [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Un grito de amor desde el centro del mundo](https://www.goodreads.com/book/show/4655733-un-grito-de-amor-desde-el-centro-del-mundo)
 

@@ -51,7 +51,7 @@ Ingeniosa, mordaz y divertida, y también con un profundo sentido de la justicia
 - **Formato:** Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841651741X / 9788416517411
-- **Publicación original:** 2021-02-02
+- **Publicación original:** 2020-09-29
 - **Géneros:** [Fantasía](/tags/fantasia/), [Dark Academia](/tags/dark-academia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Mágia](/tags/magia/), [Terror](/tags/terror/), [Fantasía urbana](/tags/fantasia-urbana/), [Romance](/tags/romance/)
 - **Personajes:** El
 - **Nominaciones:** Hugo Award (2023), Nutmeg Book Award (2025), Goodreads Choice Award (2020), Lodestar Award (2021), BookNest Award (2020), RUSA CODES Reading List (2021), Readers' Favorite Fantasy (2020)

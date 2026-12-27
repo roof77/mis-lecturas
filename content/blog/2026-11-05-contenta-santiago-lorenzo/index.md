@@ -38,7 +38,7 @@ En el amor le va mejor. Se ha echado un novio que se llama Josito con el que se 
 - **Formato:** Hardcover, 240 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791388154751
-- **Publicación original:** 2026-10-07
+- **Publicación de esta edición:** 2026-10-07
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [Contenta](https://www.goodreads.com/book/show/256249446-contenta)
 

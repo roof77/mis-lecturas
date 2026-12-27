@@ -47,7 +47,7 @@ Es la historia, contada por él mismo, de John Douglas, el hombre que revolucion
 - **Formato:** Paperback, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417067590 / 9788417067595
-- **Publicación original:** 2018-01-09
+- **Publicación original:** 1995-10-31
 - **Géneros:** [Crime real](/tags/crime-real/), [No Ficción](/tags/no-ficcion/), [Crimen](/tags/crimen/), [Psicología](/tags/psicologia/), [Historia](/tags/historia/), [Biografía](/tags/biografia/), [Memorias](/tags/memorias/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/)
 - **Nominaciones:** Anthony Award (1996), Edgar Award (1996)
 - **Ficha en Goodreads:** [Mindhunter: Cazador de mentes](https://www.goodreads.com/book/show/37543890-mindhunter)

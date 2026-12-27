@@ -42,7 +42,7 @@ Cuando Vera era niña, un demonio rondaba su casa y acosaba a su madre, martille
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419670146 / 9788419670144
-- **Publicación original:** 2024-11-05
+- **Publicación original:** 2023-11-02
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Literatura hispana](/tags/literatura-hispana/), [No Ficción](/tags/no-ficcion/), [Arte](/tags/arte/), [Salud mentál](/tags/salud-mental/), [España](/tags/espana/), [Religión](/tags/religion/), [Memorias](/tags/memorias/)
 - **Premios ganados:** Prix du Festival d'Angoulême (2024)
 - **Ficha en Goodreads:** [El cuerpo de Cristo](https://www.goodreads.com/book/show/199510212-el-cuerpo-de-cristo)

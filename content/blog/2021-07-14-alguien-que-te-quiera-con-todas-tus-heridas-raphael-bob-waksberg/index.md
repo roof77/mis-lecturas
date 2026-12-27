@@ -43,7 +43,7 @@ A través de sus personajes rotos, el autor se ríe de lo que se asume como el t
 - **Formato:** Paperback, 300 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412226755 / 9788412226751
-- **Publicación original:** 2021-05-05
+- **Publicación original:** 2019-06-11
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Antología](/tags/antologia/)
 - **Nominaciones:** Goodreads Choice Award (2019), Readers' Favorite Humor (2019)
 - **Ficha en Goodreads:** [Alguien que te quiera con todas tus heridas](https://www.goodreads.com/book/show/57947563-alguien-que-te-quiera-con-todas-tus-heridas)

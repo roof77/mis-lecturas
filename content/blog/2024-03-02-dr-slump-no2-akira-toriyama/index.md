@@ -39,7 +39,7 @@ Dr. Slump es la obra más delirante de Akira Toriyama, el creador de Dragon Ball
 - **Formato:** Paperback, 250 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467483091 / 9788467483093
-- **Publicación original:** 2009-01-01
+- **Publicación original:** 1980
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [Dr. Slump Nº2](https://www.goodreads.com/book/show/13490321-dr-slump-ultimate-edition-n-2)
 

@@ -48,7 +48,7 @@ Una lectura deliciosamente perversa. Oscura y mortalmente ingeniosa Matemos al t
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415979118 / 9788415979111
-- **Publicación original:** 2014-10-01
+- **Publicación original:** 1963
 - **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Humor](/tags/humor/), [Canada](/tags/canada/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/), [Clásico](/tags/clasico/), [Crimen](/tags/crimen/), [Gótico](/tags/gotico/), [Literatura](/tags/literatura/)
 - **Personajes:** Christie MacNab, Barnaby Gaunt, Sergeant Albert Edward George Coulter, Major Sylvester Murchison-Gaunt, Sydney Brooks, Agnes Duncan, Lady Syddyns, Rev. Rice-Hope, Gwynneth Rice-Hope, Miss Proudfoot
 - **Lugares:** British Columbia (Canada)

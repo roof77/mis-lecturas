@@ -44,7 +44,7 @@ Esa extraña nueva familia está esperando conocer sangre fresca... Una por cada
 - **Formato:** Paperback, 98 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8496402746 / 9788496402744
-- **Publicación original:** 2006-01-01
+- **Publicación original:** 2005-11-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Halloween](/tags/halloween/), [Vampiros](/tags/vampiros/)
 - **Ficha en Goodreads:** [Peculia y los vampiros del Bosque Siniestro](https://www.goodreads.com/book/show/35629898-peculia-y-los-vampiros-del-bosque-siniestro)
 

@@ -45,7 +45,7 @@ Después de la carrera de clubes, Isaki empieza a emitir por radio y se decide a
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419195804 / 9788419195807
-- **Publicación original:** 2022-08-25
+- **Publicación original:** 2022-01-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 8](https://www.goodreads.com/book/show/62020967-insomniacs-after-school-vol-8)
 

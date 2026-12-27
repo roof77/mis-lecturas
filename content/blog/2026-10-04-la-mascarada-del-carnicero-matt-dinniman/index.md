@@ -56,7 +56,7 @@ Bienvenidos, mazmorreros. Bienvenidos al sexto piso de la mazmorra.
 - **Formato:** Paperback, 760 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410466384 / 9788410466388
-- **Publicación original:** 2026-07-09
+- **Publicación original:** 2022-02-28
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Litrpg](/tags/litrpg/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Distopía](/tags/distopia/), [Aventuras](/tags/aventuras/), [Comedia](/tags/comedia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [La mascarada del carnicero](https://www.goodreads.com/book/show/250700425-la-mascarada-del-carnicero)
 

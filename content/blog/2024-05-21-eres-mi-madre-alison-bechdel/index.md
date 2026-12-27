@@ -41,7 +41,7 @@ La autora del bestseller Fun Home regresa a su exitosa saga familiar. Si has le�
 - **Formato:** Paperback, 290 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439726058 / 9788439726050
-- **Publicación original:** 2012-09-01
+- **Publicación original:** 2012-05-01
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Biografía](/tags/biografia/), [Psicología](/tags/psicologia/)
 - **Premios ganados:** The Publishing Triangle Award (2013)
 - **Nominaciones:** Lambda Literary Award (2013), Green Carnation Prize (2012), Goodreads Choice Award (2012), Readers' Favorite Graphic Novels & Comics (2012)

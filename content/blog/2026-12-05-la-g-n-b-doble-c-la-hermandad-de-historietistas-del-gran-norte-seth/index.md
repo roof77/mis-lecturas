@@ -40,7 +40,7 @@ Seth abre su cuaderno de bocetos a un invisible mundo de cómics canadienses, al
 - **Formato:** Hardcover, 136 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8415530161 / 9788415530169
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 2011-10-11
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Canada](/tags/canada/), [Ficción](/tags/ficcion/), [Arte](/tags/arte/)
 - **Lugares:** Ontario (Canada)
 - **Ficha en Goodreads:** [La G. N. B. Doble C: La Hermandad de Historietistas del Gran Norte](https://www.goodreads.com/book/show/18482366-la-g-n-b-doble-c)

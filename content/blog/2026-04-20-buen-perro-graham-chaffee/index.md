@@ -40,7 +40,7 @@ Iván es un buen perro atormentado por pesadillas de conejos y gallinas, cuya vi
 - **Formato:** Paperback, 104 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416400733 / 9788416400737
-- **Publicación original:** 2017-07-06
+- **Publicación original:** 2013-04-21
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Perros](/tags/perros/), [Animales](/tags/animales/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Fantasía](/tags/fantasia/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2014)
 - **Ficha en Goodreads:** [Buen Perro](https://www.goodreads.com/book/show/71574171-buen-perro)

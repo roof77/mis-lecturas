@@ -41,7 +41,7 @@ nota: Imprescindible
 - **Formato:** Hardcover, 200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498470889 / 9788498470888
-- **Publicación original:** 2009-11-17
+- **Publicación original:** 1967
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Aventuras](/tags/aventuras/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Literatura italiana](/tags/literatura-italiana/), [Italia](/tags/italia/)
 - **Personajes:** Corto Maltese, Pandora Groovesnore, Cain Groovesnore, Tarao, Cranio, Rasputin (Corto Maltese), Christian Slütter, The Monk (Corto Maltese)
 - **Lugares:** Polynesia, Fiji, Pacific Ocean, Melanesia, Oceania, German Empire (Germany), New Guinea, Papua New Guinea

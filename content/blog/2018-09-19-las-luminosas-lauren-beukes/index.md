@@ -47,7 +47,7 @@ Chicago, 1992. La vida de Kirby Mazrachi se ha trastocado tras el brutal intento
 - **Formato:** Paperback, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788490066621
-- **Publicación original:** 2013-09-01
+- **Publicación original:** 2013-04-15
 - **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Ciencia ficción](/tags/ciencia-ficcion/), [Crimen](/tags/crimen/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Kirby Mazrachi, Harper Curtis, Dan Velasquez
 - **Lugares:** Chicago, Illinois (United States), Chicago, Illinois (United States), Illinois (United States)

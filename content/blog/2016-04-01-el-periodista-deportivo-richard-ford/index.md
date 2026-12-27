@@ -46,7 +46,7 @@ Frank Bascombe tiene treinta y ocho años y un magnífico porvenir como escritor
 - **Formato:** Mass Market Paperback, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433967517 / 9788433967510
-- **Publicación original:** 2003-05-01
+- **Publicación original:** 1986-03-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Clásico](/tags/clasico/), [Deportes](/tags/deportes/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Frank Bascombe, Walter Luckett, Vicki Arcenault
 - **Lugares:** New Jersey (United States), Detroit, Michigan (United States)

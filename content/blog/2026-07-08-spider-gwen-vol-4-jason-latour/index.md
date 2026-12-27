@@ -42,7 +42,7 @@ Is Gwen Stacy's alternate Earth ready for...Gwenom?! Matt "Kingpin" Murdock's pl
 - **Formato:** Hardcover, 248 páginas
 - **Idioma:** English
 - **ISBN:** 1302916440 / 9781302916442
-- **Publicación original:** 2019-03-26
+- **Publicación de esta edición:** 2019-03-26
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Superheroes](/tags/superheroes/), [Colecciones](/tags/colecciones/), [Acción](/tags/accion/)
 - **Ficha en Goodreads:** [Spider-Gwen, Vol. 4](https://www.goodreads.com/book/show/40943788-spider-gwen-vol-4)
 

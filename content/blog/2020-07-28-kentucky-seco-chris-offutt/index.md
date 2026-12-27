@@ -46,7 +46,7 @@ Chris Offutt debutó en 1992 con esta colección de relatos con la que quiso «b
 - **Formato:** Paperback, 180 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494850121 / 9788494850127
-- **Publicación original:** 2019-03-01
+- **Publicación original:** 1992-10-27
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Gótico sureño](/tags/gotico-sureno/), [EEUU](/tags/eeuu/), [Sureño](/tags/sureno/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [Kentucky seco](https://www.goodreads.com/book/show/45155250-kentucky-seco)
 

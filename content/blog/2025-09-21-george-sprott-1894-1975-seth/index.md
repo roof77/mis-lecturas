@@ -39,7 +39,7 @@ George Sprott 1894-1975. Una novela gráfica del dibujante Seth. "Este libro es 
 - **Formato:** Paperback, 64 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439722001 / 9788439722007
-- **Publicación original:** 2009-10-01
+- **Publicación original:** 2009
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Manga](/tags/manga/), [Arte](/tags/arte/)
 - **Lugares:** Ontario (Canada)
 - **Ficha en Goodreads:** [George Sprott, 1894-1975](https://www.goodreads.com/book/show/20318498-george-sprott-1894-1975)

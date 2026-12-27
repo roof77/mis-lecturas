@@ -42,7 +42,7 @@ Sydney seems like a normal 15-year-old freshman. She hangs out underneath the bl
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** English
 - **ISBN:** 1683960629 / 9781683960621
-- **Publicación original:** 2017-12-12
+- **Publicación original:** 2017
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Fantasía](/tags/fantasia/), [Salud mentál](/tags/salud-mental/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [I Am Not Okay with This](https://www.goodreads.com/book/show/34445185-i-am-not-okay-with-this)
 

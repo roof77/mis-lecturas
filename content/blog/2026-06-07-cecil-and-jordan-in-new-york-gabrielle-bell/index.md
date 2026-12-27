@@ -40,7 +40,7 @@ Short stories, including the adapted-to-film original Cecil and Jordan in New Yo
 - **Formato:** Hardcover, 148 páginas
 - **Idioma:** English
 - **ISBN:** 1897299575 / 9781897299579
-- **Publicación original:** 2009-03-17
+- **Publicación original:** 2008-09-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Nueva York](/tags/nueva-york/), [Mujeres](/tags/mujeres/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Cecil and Jordan in New York](https://www.goodreads.com/book/show/3061857-cecil-and-jordan-in-new-york)
 

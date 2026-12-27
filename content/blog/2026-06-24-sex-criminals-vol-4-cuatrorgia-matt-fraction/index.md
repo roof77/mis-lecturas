@@ -49,7 +49,7 @@ Sex Criminals recibió los premios Eisner y Harvey a la mejor serie de cómic en
 - **Formato:** Hardcover, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416880964 / 9788416880966
-- **Publicación original:** 2019-01-31
+- **Publicación original:** 2017-10-03
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ciencia ficción](/tags/ciencia-ficcion/), [Romance](/tags/romance/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Sex Criminals, Vol. 4: Cuatrorgia](https://www.goodreads.com/book/show/44224500-sex-criminals-vol-4)
 

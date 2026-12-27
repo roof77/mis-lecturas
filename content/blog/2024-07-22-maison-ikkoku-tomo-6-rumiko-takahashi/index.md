@@ -43,7 +43,7 @@ Una de las mejores obras de una de las principales autoras de manga de todos los
 - **Formato:** Paperback, 360 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484495248 / 9788484495246
-- **Publicación original:** 2005-06-30
+- **Publicación original:** 1993-02-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Humor](/tags/humor/), [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [Maison Ikkoku tomo 6](https://www.goodreads.com/book/show/345428.Maison_Ikkoku_tomo_6)
 

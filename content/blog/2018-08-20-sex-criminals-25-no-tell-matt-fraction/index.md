@@ -42,7 +42,7 @@ How have we gotten through 24 issues already and not made an "exciting climax" j
 - **Editorial:** Image Comics
 - **Formato:** Unknown Binding, 40 páginas
 - **Idioma:** English
-- **Publicación original:** 2018-06-27
+- **Publicación de esta edición:** 2018-06-27
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Sex Criminals #25: No Tell](https://www.goodreads.com/book/show/40207692-sex-criminals-25)
 

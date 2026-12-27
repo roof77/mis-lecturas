@@ -58,7 +58,7 @@ Tres oscuras y perturbadoras historias de terror de una nueva y sorprendente voz
 - **Editorial:** Dilatando Mentes
 - **Formato:** Board book, 268 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2022-10-25
+- **Publicación original:** 2021-06-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Novella](/tags/novella/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Relatos](/tags/relatos/), [Lesbianismo](/tags/lesbianismo/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** Bram Stoker Award (2021)
 - **Ficha en Goodreads:** [Las cosas han empeorado desde la última vez que hablamos](https://www.goodreads.com/book/show/63141636-las-cosas-han-empeorado-desde-la-ltima-vez-que-hablamos)

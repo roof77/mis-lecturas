@@ -44,7 +44,7 @@ nota: Pasable
 - **Formato:** Paperback, 188 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387831301
-- **Publicación original:** 2025-07-30
+- **Publicación original:** 2016-05-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Drama](/tags/drama/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [Romance](/tags/romance/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 8](https://www.goodreads.com/book/show/252669705-dentro-de-mari-8)
 

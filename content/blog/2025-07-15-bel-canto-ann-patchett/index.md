@@ -43,7 +43,7 @@ En algún lugar de Sudamérica, el vicepresidente de la nación celebra en su re
 - **Formato:** Hardcover, 381 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8497620577 / 9788497620574
-- **Publicación original:** 2003-01-01
+- **Publicación original:** 2001-05-22
 - **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Ficción histórica](/tags/ficcion-historica/), [Música](/tags/musica/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Katsumi Hosokawa, Roxane Coss, Gen Watanabe, Carmen Lowell
 - **Lugares:** South America

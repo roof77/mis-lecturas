@@ -38,7 +38,7 @@ nota: Recomendable
 - **Formato:** Hardcover, 312 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491672818 / 9788491672814
-- **Publicación original:** 2018-01-10
+- **Publicación original:** 1986-01-10
 - **Géneros:** [Marvel](/tags/marvel/), [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [100% Marvel HC. El Castigador: Círculo de Sangre](https://www.goodreads.com/book/show/39101207-100-marvel-hc-el-castigador)
 

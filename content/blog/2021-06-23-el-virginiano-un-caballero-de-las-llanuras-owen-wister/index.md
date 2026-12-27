@@ -50,7 +50,7 @@ El Virginiano refiere diferentes historias de vaqueros y de su vida en el rancho
 - **Formato:** Hardcover, 512 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477028753 / 9788477028758
-- **Publicación original:** 2018-02-01
+- **Publicación original:** 1902
 - **Géneros:** [Oeste](/tags/oeste/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Aventuras](/tags/aventuras/), [Romance](/tags/romance/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Histórico](/tags/historico/), [Literatura](/tags/literatura/)
 - **Lugares:** Wyoming (United States)
 - **Ficha en Goodreads:** [El Virginiano: Un caballero de las llanuras](https://www.goodreads.com/book/show/38966260-el-virginiano)

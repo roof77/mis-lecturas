@@ -40,7 +40,7 @@ Concebida como una novela con un pie en el realismo y otro en un posible futuro,
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788432234637
-- **Publicación original:** 2019-01-17
+- **Publicación original:** 2019-01-14
 - **Géneros:** [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [El aliado](https://www.goodreads.com/book/show/43468739-el-aliado)
 

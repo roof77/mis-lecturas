@@ -48,7 +48,7 @@ Publicada en 1926 con un éxito inmediato, Lolly Willowes es la primera y más m
 - **Formato:** Paperback, 212 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416638780 / 9788416638789
-- **Publicación original:** 2016-01-01
+- **Publicación original:** 1926
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Fantasía](/tags/fantasia/), [Feminismo](/tags/feminismo/), [Brujas](/tags/brujas/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/)
 - **Ficha en Goodreads:** [Lolly Willowes](https://www.goodreads.com/book/show/30981924-lolly-willowes)
 

@@ -50,7 +50,7 @@ Con esta novela, en la que el autor se enfrenta por primera vez con el recuerdo 
 - **Formato:** Paperback, 210 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493501824 / 9788493501822
-- **Publicación original:** 2006-09-01
+- **Publicación original:** 1937
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Familia](/tags/familia/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/)
 - **Ficha en Goodreads:** [Vinieron como golondrinas](https://www.goodreads.com/book/show/2297722.Vinieron_como_golondrinas)
 

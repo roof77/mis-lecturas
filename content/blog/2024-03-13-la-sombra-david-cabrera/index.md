@@ -39,7 +39,7 @@ La Sombra es una reflexión sobre la culpabilidad, el castigo y las trampas de l
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419119148 / 9788419119148
-- **Publicación original:** 2022-06-13
+- **Publicación de esta edición:** 2022-06-13
 - **Géneros:** [No Ficción](/tags/no-ficcion/)
 - **Ficha en Goodreads:** [La Sombra](https://www.goodreads.com/book/show/61254837-la-sombra)
 

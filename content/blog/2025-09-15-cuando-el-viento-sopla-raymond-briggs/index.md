@@ -45,7 +45,7 @@ En ella los Blogg, un matrimonio inglés atemorizado por un posible ataque sovi�
 - **Formato:** Hardcover, 80 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410025108 / 9788410025103
-- **Publicación original:** 2024-02-14
+- **Publicación original:** 1982
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Postapocalíptico](/tags/postapocaliptico/), [Política](/tags/politica/), [Literatura británica](/tags/literatura-britanica/), [Niños](/tags/ninos/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Premios ganados:** The Other Award (1982)
 - **Ficha en Goodreads:** [Cuando el viento sopla](https://www.goodreads.com/book/show/206197004-cuando-el-viento-sopla)

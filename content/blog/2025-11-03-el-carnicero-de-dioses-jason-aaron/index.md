@@ -45,7 +45,7 @@ Comienza la más aclamada etapa actual de Thor! A lo largo de los siglos, los di
 - **Formato:** Hardcover, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491673725 / 9788491673729
-- **Publicación original:** 2018-04-01
+- **Publicación de esta edición:** 2018-04-01
 - **Géneros:** [Marvel](/tags/marvel/), [Comics](/tags/comics/), [Superheroes](/tags/superheroes/)
 - **Ficha en Goodreads:** [El Carnicero de Dioses](https://www.goodreads.com/book/show/39931985-el-carnicero-de-dioses)
 

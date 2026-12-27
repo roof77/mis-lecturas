@@ -52,7 +52,7 @@ La diva destroy punk de las letras francesas, escritora de novelas en las que la
 - **Formato:** Paperback, 126 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8496614271 / 9788496614765
-- **Publicación original:** 2009-01-01
+- **Publicación original:** 2006-10-04
 - **Géneros:** [Feminismo](/tags/feminismo/), [No Ficción](/tags/no-ficcion/), [Ensayo](/tags/ensayo/), [Francia](/tags/francia/), [Mujeres](/tags/mujeres/), [Política](/tags/politica/), [Filosofía](/tags/filosofia/), [Queer](/tags/queer/), [Género](/tags/genero/), [Literatura francesa](/tags/literatura-francesa/)
 - **Premios ganados:** Lambda Literary Award (2011)
 - **Ficha en Goodreads:** [Teoría King Kong](https://www.goodreads.com/book/show/6364510-teor-a-king-kong)

@@ -48,7 +48,7 @@ Matt Fraction y Chip Zdarsky ponen fin con este sexto volumen a Sex Criminals, l
 - **Formato:** Hardcover, 136 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418215852 / 9788418215858
-- **Publicación original:** 2021-09-01
+- **Publicación original:** 2020-12-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Romance](/tags/romance/), [Ciencia ficción](/tags/ciencia-ficcion/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [Sex Criminals, Vol. 6: Seis criminales](https://www.goodreads.com/book/show/59222719-sex-criminals-vol-6)
 

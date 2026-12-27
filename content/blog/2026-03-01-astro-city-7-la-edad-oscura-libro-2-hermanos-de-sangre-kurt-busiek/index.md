@@ -42,7 +42,7 @@ Today Astro City is a shining metropolis on a hill where super-heroes patrol the
 - **Formato:** Hardcover, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467905484 / 9788467905489
-- **Publicación original:** 2011-05-01
+- **Publicación original:** 2010-10-26
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Crimen](/tags/crimen/), [Acción](/tags/accion/)
 - **Ficha en Goodreads:** [Astro City #7: La Edad Oscura Libro 2: Hermanos de sangre](https://www.goodreads.com/book/show/13616812-astro-city-7)
 

@@ -47,7 +47,7 @@ Con No es un río, Selva Almada completa su trilogía de varones, inaugurada con
 - **Formato:** Kindle Edition, 104 páginas
 - **Idioma:** Spanish
 - **ISBN:** 987769123X / 9789877691238
-- **Publicación original:** 2020-09-01
+- **Publicación original:** 2020
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Novella](/tags/novella/), [Contemporaneo](/tags/contemporaneo/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Literatura latinoamericana](/tags/literatura-latinoamericana/)
 - **Lugares:** Argentina
 - **Nominaciones:** International Booker Prize (2024), Dublin Literary Award (2025)

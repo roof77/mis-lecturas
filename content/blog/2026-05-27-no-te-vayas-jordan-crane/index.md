@@ -42,7 +42,7 @@ Will y Connie han discutido en el viaje. Minucias, cosas de pareja. Al llegar a 
 - **Formato:** Paperback, 324 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418809809 / 9788418809804
-- **Publicación original:** 2023-10-19
+- **Publicación original:** 2022-07-12
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Adultos](/tags/adultos/), [Salud mentál](/tags/salud-mental/), [Contemporaneo](/tags/contemporaneo/), [Muerte](/tags/muerte/)
 - **Nominaciones:** Foreword INDIES Book of the Year Award (2022)
 - **Ficha en Goodreads:** [No te vayas](https://www.goodreads.com/book/show/202308894-no-te-vayas)

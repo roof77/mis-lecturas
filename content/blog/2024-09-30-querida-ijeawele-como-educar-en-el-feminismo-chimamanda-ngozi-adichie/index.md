@@ -45,7 +45,7 @@ El feminismo empieza en la educación. Con su voz cálida y directa,  Chimamanda
 - **Formato:** Paperback, 89 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439732708 / 9788439732709
-- **Publicación original:** 2017-03-01
+- **Publicación original:** 2017-03-07
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Ensayo](/tags/ensayo/), [Mujeres](/tags/mujeres/), [Paternidad](/tags/paternidad/), [África](/tags/africa/), [Adultos](/tags/adultos/), [Nigeria](/tags/nigeria/), [Política](/tags/politica/)
 - **Personajes:** Chimamanda Ngozi Adichie
 - **Nominaciones:** Readers' Favorite Nonfiction (2017)

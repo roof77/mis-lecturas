@@ -44,7 +44,7 @@ Contiene Spider-Gwen v2, 9-15 y Annual 1 USA
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490949972 / 9788490949979
-- **Publicación original:** 2017-06-07
+- **Publicación de esta edición:** 2017-06-07
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Superheroes](/tags/superheroes/), [Colecciones](/tags/colecciones/), [Acción](/tags/accion/)
 - **Ficha en Goodreads:** [Spider-Gwen, Vol. 2: El Arma Elegida](https://www.goodreads.com/book/show/39099830-spider-gwen-vol-2)
 

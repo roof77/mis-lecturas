@@ -42,7 +42,7 @@ Su última maniobra ha sido mudarse a Columbus, en Ohio, paraíso del arte y la 
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417442758 / 9788417442750
-- **Publicación original:** 2020-11-26
+- **Publicación original:** 2017-05-16
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/)
 - **Ficha en Goodreads:** [Fante Bukowski Dos](https://www.goodreads.com/book/show/56969865-fante-bukowski-dos)
 

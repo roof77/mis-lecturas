@@ -44,7 +44,7 @@ Tras retomar el contacto con Nishimiya, Shôya se ha abierto a un mundo de posib
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494456636 / 9788494456633
-- **Publicación original:** 2015-10-23
+- **Publicación original:** 2014-08-16
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Shonen](/tags/shonen/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 5](https://www.goodreads.com/book/show/27266763-a-silent-voice-vol-5)
 

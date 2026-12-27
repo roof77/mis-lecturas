@@ -40,7 +40,7 @@ Eduard Palomares recoge el legado del género negro barcelonés para darle una s
 - **Formato:** Paperback, 250 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417007814 / 9788417007812
-- **Publicación original:** 2019-06-03
+- **Publicación de esta edición:** 2019-06-03
 - **Géneros:** [Misterio](/tags/misterio/), [Detectives](/tags/detectives/), [Thriller](/tags/thriller/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [No cerramos en agosto](https://www.goodreads.com/book/show/46000531-no-cerramos-en-agosto)
 

@@ -47,7 +47,7 @@ Lo malo es que corre el rumor de que el chupasangre que mordió a Jody no debía
 - **Formato:** Paperback, 317 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849800411X / 9788498004113
-- **Publicación original:** 2008-01-01
+- **Publicación original:** 2007
 - **Géneros:** [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Vampiros](/tags/vampiros/), [Comedia](/tags/comedia/), [Paranormal](/tags/paranormal/), [Fantasía urbana](/tags/fantasia-urbana/), [Terror](/tags/terror/), [Romance](/tags/romance/), [Sobrenatural](/tags/sobrenatural/)
 - **Personajes:** Jody Stroud, C. Thomas Flood, The Emperor of San Francisco, Abby Normal
 - **Ficha en Goodreads:** [¡Chúpate esa!](https://www.goodreads.com/book/show/6461637-ch-pate-esa)

@@ -50,7 +50,7 @@ Después de esta experiencia, el autor se incorporó al Museo Británico, cuyo d
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433925180 / 9788433925183
-- **Publicación original:** 1994-02-28
+- **Publicación original:** 1983
 - **Géneros:** [Antropología](/tags/antropologia/), [No Ficción](/tags/no-ficcion/), [África](/tags/africa/), [Viajes](/tags/viajes/), [Humor](/tags/humor/), [Ciencia](/tags/ciencia/), [Sociología](/tags/sociologia/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Ciencias sociales](/tags/ciencias-sociales/)
 - **Ficha en Goodreads:** [El antropólogo inocente](https://www.goodreads.com/book/show/61476.El_antrop_logo_inocente)
 

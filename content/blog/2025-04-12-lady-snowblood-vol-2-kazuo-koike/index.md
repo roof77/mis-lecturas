@@ -41,7 +41,7 @@ La sed de venganza de Osayo, una mujer que lo perdió todo a manos de cuatro ind
 - **Formato:** Hardcover, 520 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8411123820 / 9788411123822
-- **Publicación original:** 2023-06-14
+- **Publicación original:** 2004-02-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [Lady Snowblood, vol. 2](https://www.goodreads.com/book/show/123248034-lady-snowblood-vol-2)
 

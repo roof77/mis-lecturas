@@ -47,7 +47,7 @@ Kokoro Anzai es una alumna de primero de secundaria que no ha salido de casa des
 - **Formato:** Paperback, 220 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419195553 / 9788419195555
-- **Publicación original:** 2022-07-28
+- **Publicación original:** 2019-12-19
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/), [Jovenes adultos](/tags/jovenes-adultos/), [Misterio](/tags/misterio/), [Salud mentál](/tags/salud-mental/)
 - **Ficha en Goodreads:** [El castillo a través del espejo, Vol. 1 (El castillo a través del espejo, #1)](https://www.goodreads.com/book/show/61737099-el-castillo-a-trav-s-del-espejo-vol-1)
 

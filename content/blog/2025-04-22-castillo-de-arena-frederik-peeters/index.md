@@ -45,7 +45,7 @@ El gusto por lo simbólico, los apuntes bufonescos y una de las claves de la tra
 - **Formato:** Paperback, 101 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492769734 / 9788492769735
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 2010
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Fantasía](/tags/fantasia/), [Francia](/tags/francia/)
 - **Premios ganados:** Prix de la meilleure bande dessinée de science-fiction (2011)
 - **Ficha en Goodreads:** [Castillo de arena](https://www.goodreads.com/book/show/17786796-castillo-de-arena)

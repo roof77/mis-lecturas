@@ -52,7 +52,7 @@ Fallaste una misión menos de cinco minutos después de recibirla. Eso sí que e
 - **Formato:** Paperback, 592 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410466368 / 9788410466364
-- **Publicación original:** 2026-05-05
+- **Publicación original:** 2021-06-14
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Litrpg](/tags/litrpg/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Distopía](/tags/distopia/), [Aventuras](/tags/aventuras/), [Comedia](/tags/comedia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [El portal de los dioses ferales](https://www.goodreads.com/book/show/247752357-el-portal-de-los-dioses-ferales)
 

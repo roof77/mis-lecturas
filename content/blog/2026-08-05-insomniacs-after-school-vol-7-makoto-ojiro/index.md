@@ -45,7 +45,7 @@ Ganta e Isaki han logrado su objetivo: fotografiar las ruinas de Mawaki. Ahora c
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419195529 / 9788419195524
-- **Publicación original:** 2022-06-28
+- **Publicación original:** 2021-10-29
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Slice of life](/tags/slice-of-life/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 7](https://www.goodreads.com/book/show/62020945-insomniacs-after-school-vol-7)
 

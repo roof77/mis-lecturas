@@ -44,7 +44,7 @@ Un día, en octubre de 1949, Helene Hanff, una joven escritora desconocida, env�
 - **Formato:** Paperback, 126 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843396982X / 9788433969828
-- **Publicación original:** 2002-01-01
+- **Publicación original:** 1970
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Libros sobre libros](/tags/libros-sobre-libros/), [Memorias](/tags/memorias/), [Clásico](/tags/clasico/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Literatura británica](/tags/literatura-britanica/), [Historia](/tags/historia/)
 - **Personajes:** Frank Doel, Helene Hanff
 - **Lugares:** London, England, New York City, New York (United States)

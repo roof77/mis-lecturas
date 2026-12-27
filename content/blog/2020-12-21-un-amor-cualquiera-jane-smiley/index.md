@@ -40,7 +40,7 @@ En Un amor cualquiera, Jane Smiley retoma el universo de las relaciones familiar
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417517707 / 9788417517700
-- **Publicación original:** 2020-06-15
+- **Publicación de esta edición:** 2020-06-15
 - **Géneros:** [Ficción](/tags/ficcion/), [Familia](/tags/familia/)
 - **Ficha en Goodreads:** [Un amor cualquiera](https://www.goodreads.com/book/show/53443162-un-amor-cualquiera)
 

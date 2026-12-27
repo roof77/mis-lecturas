@@ -54,7 +54,7 @@ Tú no la conoces. Ella a ti, sí.
 - **Formato:** Hardcover, 496 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408141473 / 9788408141471
-- **Publicación original:** 2015-06-02
+- **Publicación original:** 2015-01-13
 - **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Suspense](/tags/suspense/), [Contemporaneo](/tags/contemporaneo/), [Adultos](/tags/adultos/)
 - **Personajes:** Rachel Watson, Anna Watson, Tom Watson, Megan Hipwell, Scott Hipwell, Kamal Abdic, Cathy (The Girl on the Train), Detective Gaskill, Detective Sergeant Riley
 - **Lugares:** London, England, England

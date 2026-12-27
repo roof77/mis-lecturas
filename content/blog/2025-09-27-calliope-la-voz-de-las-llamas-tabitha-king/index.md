@@ -53,7 +53,7 @@ Allí Calley descubrirá que puede oír voces que no son de este mundo y que est
 - **Formato:** Kindle Edition, 556 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445020943 / 9788445020944
-- **Publicación original:** 2025-09-03
+- **Publicación original:** 2006-05-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Fantasmas](/tags/fantasmas/), [Gótico](/tags/gotico/), [Paranormal](/tags/paranormal/), [Gótico sureño](/tags/gotico-sureno/), [Ficción histórica](/tags/ficcion-historica/)
 - **Ficha en Goodreads:** [Calliope. La voz de las llamas](https://www.goodreads.com/book/show/237920009-calliope-la-voz-de-las-llamas)
 

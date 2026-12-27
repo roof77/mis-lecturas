@@ -49,7 +49,7 @@ P. Djèlí Clark es un autor multipremiado y una de las más grandes voces de la
 - **Editorial:** Obscura Editorial
 - **Formato:** Paperback, 132 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2023-06-15
+- **Publicación original:** 2018-08-21
 - **Géneros:** [Fantasía](/tags/fantasia/), [Steampunk](/tags/steampunk/), [Novella](/tags/novella/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ucronía](/tags/ucronia/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/)
 - **Lugares:** New Orleans, Louisiana (United States), Louisiana (United States)
 - **Premios ganados:** ALA Alex Award (2019), Neffy Award (2019)

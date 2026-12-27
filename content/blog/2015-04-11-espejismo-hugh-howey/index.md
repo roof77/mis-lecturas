@@ -49,7 +49,7 @@ Espejismo fue publicado originalmente como cinco historias cortas; el éxito con
 - **Formato:** Kindle Edition, 46 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788445001585
-- **Publicación original:** 2013-07-30
+- **Publicación original:** 2011-07-30
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Postapocalíptico](/tags/postapocaliptico/), [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Apocalipsis](/tags/apocalipsis/)
 - **Ficha en Goodreads:** [Espejismo](https://www.goodreads.com/book/show/18270865-espejismo)
 

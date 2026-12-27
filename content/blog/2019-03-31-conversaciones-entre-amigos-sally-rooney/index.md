@@ -52,7 +52,7 @@ Mientras sus personajes descubren el poder que tienen sobre los otros, Rooney ar
 - **Editorial:** Literatura Random House
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2018-06-01
+- **Publicación original:** 2017-05-25
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Ficción Literaria](/tags/ficcion-literaria/), [LGTBIQ+](/tags/lgtbiq/), [Club de lectura](/tags/club-de-lectura/), [Queer](/tags/queer/), [Irlanda](/tags/irlanda/), [Novela](/tags/novela/)
 - **Personajes:** Frances, Bobbi Connolly, Nick Conway
 - **Lugares:** Dublin (Ireland), Ireland, France

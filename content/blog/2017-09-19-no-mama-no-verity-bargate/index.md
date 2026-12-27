@@ -46,7 +46,7 @@ No, mamá, no (1978), la primera novela de Verity Bargate, es un extraño y esti
 - **Formato:** Kindle Edition, 120 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490653232 / 9788490653234
-- **Publicación original:** 2017-05-10
+- **Publicación original:** 1978
 - **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Feminismo](/tags/feminismo/), [Drama](/tags/drama/), [Club de lectura](/tags/club-de-lectura/), [Mujeres](/tags/mujeres/)
 - **Ficha en Goodreads:** [No, mamá, no](https://www.goodreads.com/book/show/35144489-no-mam-no)
 

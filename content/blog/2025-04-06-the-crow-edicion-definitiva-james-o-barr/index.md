@@ -45,7 +45,7 @@ Nacida del dolor experimentado por su creador, J. O'Barr, ante la pérdida de un
 - **Formato:** Hardcover, 248 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8499471358 / 9788499471358
-- **Publicación original:** 2012-01-01
+- **Publicación original:** 1989
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Fantasía urbana](/tags/fantasia-urbana/), [Crimen](/tags/crimen/)
 - **Lugares:** Detroit, Michigan (United States)
 - **Ficha en Goodreads:** [The Crow: Edición definitiva](https://www.goodreads.com/book/show/17865068-the-crow)

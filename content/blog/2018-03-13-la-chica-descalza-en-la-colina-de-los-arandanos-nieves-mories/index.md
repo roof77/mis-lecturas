@@ -38,7 +38,7 @@ En Blueberry Hill no hay arándanos. Y es solo una de las cosas que van mal en e
 - **Formato:** Paperback, 136 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494745441 / 9788494745447
-- **Publicación original:** 2017-09-01
+- **Publicación de esta edición:** 2017-09-01
 - **Géneros:** [Terror](/tags/terror/), [Literatura hispana](/tags/literatura-hispana/)
 - **Ficha en Goodreads:** [La chica descalza en la colina de los arándanos](https://www.goodreads.com/book/show/36181081-la-chica-descalza-en-la-colina-de-los-ar-ndanos)
 

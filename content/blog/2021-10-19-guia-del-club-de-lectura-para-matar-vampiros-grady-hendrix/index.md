@@ -51,7 +51,7 @@ Poco a poco, James se irá introduciendo en la vida cotidiana de Patricia tratan
 - **Formato:** Paperback, 471 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445009958 / 9788445009956
-- **Publicación original:** 2021-10-13
+- **Publicación original:** 2020-04-07
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Vampiros](/tags/vampiros/), [Club de lectura](/tags/club-de-lectura/), [Thriller](/tags/thriller/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/)
 - **Personajes:** Patricia Campbell, Korey Campbell, Carter "Blue" Campbell Jr., Carter Campbell, Slick Paley, Kitty Scruggs, Grace Cavanaugh, Maryellen
 - **Lugares:** Charleston, South Carolina (United States), South Carolina (United States)

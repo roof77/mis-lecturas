@@ -51,7 +51,7 @@ La joven acepta y poco a poco va descubriendo el encanto de esta pequeña librer
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 846666856X / 9788466668569
-- **Publicación original:** 2020-10-15
+- **Publicación original:** 2017-09-29
 - **Géneros:** [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Libros sobre libros](/tags/libros-sobre-libros/), [Comfortable](/tags/comfortable/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [La librería del señor Livingstone](https://www.goodreads.com/book/show/54919980-la-librer-a-del-se-or-livingstone)
 

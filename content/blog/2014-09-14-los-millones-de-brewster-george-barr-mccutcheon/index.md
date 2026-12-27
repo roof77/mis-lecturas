@@ -44,7 +44,7 @@ En plena fiesta de su 25º cumpleaños Monty Brewster recibe la noticia de que s
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490650179 / 9788490650172
-- **Publicación original:** 2014-03-09
+- **Publicación original:** 1902
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [EEUU](/tags/eeuu/), [Nueva York](/tags/nueva-york/)
 - **Personajes:** George Brewster
 - **Ficha en Goodreads:** [Los millones de Brewster](https://www.goodreads.com/book/show/23150340-los-millones-de-brewster)

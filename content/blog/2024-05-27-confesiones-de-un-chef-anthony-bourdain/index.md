@@ -44,7 +44,7 @@ El cocinero más salvaje, procaz y desarmantemente sincero del planeta cuenta si
 - **Formato:** Paperback, 285 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9871068484 / 9789871068487
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 2000-08-01
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Comida](/tags/comida/), [Biografía](/tags/biografia/), [Cocina](/tags/cocina/), [Autobiografía](/tags/autobiografia/), [Club de lectura](/tags/club-de-lectura/), [Humor](/tags/humor/)
 - **Personajes:** Anthony Bourdain
 - **Lugares:** New York City, New York (United States)

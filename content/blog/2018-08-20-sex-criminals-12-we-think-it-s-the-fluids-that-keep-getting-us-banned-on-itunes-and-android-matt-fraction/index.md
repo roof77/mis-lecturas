@@ -39,7 +39,7 @@ By Hollywood jerkhole MATT FRACTION (ODY-C, SATELLITE SAM, Hawkeye) and literall
 - **Editorial:** Image Comics
 - **Formato:** Unknown Binding, 22 páginas
 - **Idioma:** English
-- **Publicación original:** 2015-09-16
+- **Publicación original:** 2015-07-22
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Sex Criminals #12: We Think It's the Fluids That Keep Getting Us Banned On iTunes and Android](https://www.goodreads.com/book/show/25699332-sex-criminals-12)
 

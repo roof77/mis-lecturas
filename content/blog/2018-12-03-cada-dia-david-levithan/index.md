@@ -44,7 +44,7 @@ Cada mañana, A despierta en el cuerpo y la vida de una persona diferente. Nunca
 - **Formato:** Paperback, 302 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8427203225 / 9788427203228
-- **Publicación original:** 2012-10-25
+- **Publicación original:** 2012-08-28
 - **Géneros:** [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [LGTBIQ+](/tags/lgtbiq/), [Realismo mágico](/tags/realismo-magico/), [Paranormal](/tags/paranormal/), [Adolescencia](/tags/adolescencia/)
 - **Personajes:** A, Nathan Daldry, Justin (Every Day), Anderson Poole, Rhiannon (Every Day)
 - **Lugares:** Maryland (United States), The United States of America

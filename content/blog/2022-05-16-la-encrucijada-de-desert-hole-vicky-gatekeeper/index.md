@@ -33,7 +33,7 @@ El Proyecto Estefanía recupera el imaginario de los relatos de ‘western’ qu
 - **Editorial:** Proyecto Estefanía
 - **Formato:** Paperback, 42 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2021-03-01
+- **Publicación de esta edición:** 2021-03-01
 - **Ficha en Goodreads:** [La encrucijada de Desert Hole](https://www.goodreads.com/book/show/58444559-la-encrucijada-de-desert-hole)
 
 ## Mi lectura

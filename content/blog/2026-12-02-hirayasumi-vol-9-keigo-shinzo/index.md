@@ -46,7 +46,7 @@ Donde hay encuentros también hay despedidas: algunas relaciones se alejan y otr
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387831936
-- **Publicación original:** 2025-11-27
+- **Publicación original:** 2025-07-30
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 9](https://www.goodreads.com/book/show/244565375-hirayasumi-vol-9)
 

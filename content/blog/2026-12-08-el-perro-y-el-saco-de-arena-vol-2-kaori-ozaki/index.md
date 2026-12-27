@@ -36,7 +36,7 @@ Nichiko ha tenido que soportar la soledad de Tokio. A Chimaki, por su parte, lo 
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410223643 / 9788410223646
-- **Publicación original:** 2024-07-30
+- **Publicación de esta edición:** 2024-07-30
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [El perro y el saco de arena, vol. 2](https://www.goodreads.com/book/show/216992746-el-perro-y-el-saco-de-arena-vol-2)
 

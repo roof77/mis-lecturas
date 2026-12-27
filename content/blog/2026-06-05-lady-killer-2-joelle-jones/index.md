@@ -45,7 +45,7 @@ Josie Schuller es el prototipo de ama de casa, esposa y madre perfecta, ¡pero t
 - **Editorial:** Dark Horse Comics
 - **Formato:** Unknown Binding, 26 páginas
 - **Idioma:** English
-- **Publicación original:** 2015-02-01
+- **Publicación original:** 2015-02-04
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Lady Killer #2](https://www.goodreads.com/book/show/24872041-lady-killer-2)
 

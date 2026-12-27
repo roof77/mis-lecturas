@@ -43,7 +43,7 @@ Maison Ikkoku unterscheidet sich etwas von Rumiko Takahashis verrücktchaotische
 - **Formato:** Paperback, 340 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484495264 / 9788484495260
-- **Publicación original:** 2005-09-30
+- **Publicación original:** 1993-04-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Slice of life](/tags/slice-of-life/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Maison Ikkoku tomo 8](https://www.goodreads.com/book/show/345434.Maison_Ikkoku_tomo_8)
 

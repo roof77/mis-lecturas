@@ -46,7 +46,7 @@ ENGLISH DESCRIPTIONOn a regular January evening, the universe jolts the small to
 - **Formato:** Paperback, 215 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439732015 / 9788439732013
-- **Publicación original:** 2016-10-31
+- **Publicación original:** 2014-10-10
 - **Géneros:** [Portugal](/tags/portugal/), [Romance](/tags/romance/), [Literatura portuguesa](/tags/literatura-portuguesa/), [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/)
 - **Premios ganados:** Prêmio Oceanos (2016)
 - **Ficha en Goodreads:** [Galveias / Galveias](https://www.goodreads.com/book/show/32332855-galveias-galveias)

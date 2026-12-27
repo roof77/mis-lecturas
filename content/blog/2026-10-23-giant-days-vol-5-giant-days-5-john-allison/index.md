@@ -50,7 +50,7 @@ Escrito por John Allison e ilustrado por las artistas Max Sarin y Liz Fleming, e
 - **Formato:** Tapa blanda sin solapas, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058397 / 9788417058395
-- **Publicación original:** 2019-05-23
+- **Publicación original:** 2017-06-20
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Emilia Martinez, Dean Thompson, Ingrid Oesterle
 - **Lugares:** Sheffield, Yorkshire, England

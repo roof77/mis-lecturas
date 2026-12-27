@@ -44,7 +44,7 @@ El temor hace ya varios meses que recorre las callejuelas del casco antiguo de H
 - **Formato:** Paperback, 180 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415724888 / 9788415724889
-- **Publicación original:** 2014-12-10
+- **Publicación original:** 2010-09-30
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Crimen](/tags/crimen/), [Literatura alemana](/tags/literatura-alemana/), [Terror](/tags/terror/), [Colecciones](/tags/colecciones/), [Thriller](/tags/thriller/), [Histórico](/tags/historico/)
 - **Lugares:** Hanover (Germany)
 - **Ficha en Goodreads:** [Haarmann](https://www.goodreads.com/book/show/51082517-haarmann)

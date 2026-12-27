@@ -51,7 +51,7 @@ Ganta e Isaki viajan por Noto tomando fotos... Llega el 23 de diciembre, cumplea
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419536245 / 9788419536242
-- **Publicación original:** 2022-12-05
+- **Publicación original:** 2022-06-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Slice of life](/tags/slice-of-life/), [Jovenes adultos](/tags/jovenes-adultos/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 9](https://www.goodreads.com/book/show/63834554-insomniacs-after-school-vol-9)
 

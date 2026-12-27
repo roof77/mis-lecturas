@@ -43,7 +43,7 @@ nota: Muy bien
 - **Editorial:** Alfaguara
 - **Formato:** Kindle Edition, 280 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2010-07-15
+- **Publicación original:** 1989
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Contemporaneo](/tags/contemporaneo/), [Clásicos modernos](/tags/clasicos-modernos/), [Clásico](/tags/clasico/), [Universidad](/tags/universidad/)
 - **Personajes:** Clare Bayes
 - **Lugares:** Oxford, Oxfordshire, England

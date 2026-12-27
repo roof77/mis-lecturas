@@ -85,7 +85,7 @@ Redrum Reviews
 - **Formato:** Paperback, 270 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494995375 / 9788494995378
-- **Publicación original:** 2020-03-02
+- **Publicación original:** 2019-03-25
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Fantasía](/tags/fantasia/), [LGTBIQ+](/tags/lgtbiq/), [Ficción Literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/), [Bizarro](/tags/bizarro/)
 - **Ficha en Goodreads:** [Una bomba en mi interior](https://www.goodreads.com/book/show/52085771-una-bomba-en-mi-interior)
 

@@ -48,7 +48,7 @@ David Peace, en su serie de cuatro novelas Red Riding (de la que 1974 es la prim
 - **Formato:** 454 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484285790 / 9788484285793
-- **Publicación original:** 2010-09-01
+- **Publicación original:** 1999
 - **Géneros:** [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Noir](/tags/noir/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Histórico](/tags/historico/)
 - **Premios ganados:** Deutscher Krimi Preis (2006)
 - **Ficha en Goodreads:** [1974](https://www.goodreads.com/book/show/9643298-1974)

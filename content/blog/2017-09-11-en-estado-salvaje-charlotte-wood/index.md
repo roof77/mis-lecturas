@@ -50,7 +50,7 @@ Al hilo de la mejor tradición literaria, con ecos que nos recuerdan las escenas
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8426404200 / 9788426404206
-- **Publicación original:** 2017-09-01
+- **Publicación original:** 2015-10-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Australia](/tags/australia/), [Feminismo](/tags/feminismo/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Ciencia ficción](/tags/ciencia-ficcion/), [Terror](/tags/terror/), [Literatura](/tags/literatura/)
 - **Premios ganados:** Australian Independent Booksellers Indie Book Award (2016), The Stella Prize (2016)
 - **Nominaciones:** Miles Franklin Literary Award (2016), Victorian Premier's Literary Award (2016), James Tiptree Jr. Award (2016), Australian Book Industry Award (ABIA) (2016), Nita B. Kibble Literary Award (2016), Voss Literary Prize (2016)

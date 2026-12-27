@@ -48,7 +48,7 @@ Hearstopper trata del amor, la amistad y la lealtad, pero también de trastornos
 - **Formato:** Kindle Edition, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408236431 / 9788408236436
-- **Publicación original:** 2020-11-17
+- **Publicación original:** 2020-02-06
 - **Géneros:** [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Salud mentál](/tags/salud-mental/), [Gay](/tags/gay/)
 - **Lugares:** Paris (France), Kent, England (United Kingdom)
 - **Premios ganados:** Goodreads Choice Award (2020)

@@ -44,6 +44,7 @@ Los flows siguen produciendo particulares fenómenos que afectan a la vida cotid
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9788419195630
+- **Publicación original:** 2020-02-21
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Gatos](/tags/gatos/), [Slice of life](/tags/slice-of-life/)
 - **Ficha en Goodreads:** [Cuando los gatos miran al oeste, vol. 2 (猫が西向きゃ / Neko ga Nishi Mukya, #2)](https://www.goodreads.com/book/show/61231274-when-a-cat-faces-west-vol-2)
 

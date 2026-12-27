@@ -51,7 +51,7 @@ Esta es la historia de un asesino en serie. Una niña robada. Venganza. Muerte. 
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788413624501
-- **Publicación original:** 2021-09-09
+- **Publicación original:** 2021-03-18
 - **Géneros:** [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Crimen](/tags/crimen/), [Gótico](/tags/gotico/)
 - **Premios ganados:** British Fantasy Award (2022)
 - **Nominaciones:** World Fantasy Award (2022), British Book Award (2022), The Kitschies (2022), Goodreads Choice Award (2021), Ladies of Horror Fiction Award (2021), Readers' Favorite Horror (2021)

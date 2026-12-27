@@ -41,7 +41,7 @@ nota: Recomendable
 - **Formato:** Hardcover, 344 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416131112 / 9788416131112
-- **Publicación original:** 2014-01-01
+- **Publicación original:** 2009-07-07
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Filosofía](/tags/filosofia/), [Arte](/tags/arte/), [Arquitectura](/tags/arquitectura/)
 - **Personajes:** Asterios Polyp, Hana Sonnenschein, Stiff Major, Ursula Major, Willy Ilium
 - **Lugares:** The United States of America

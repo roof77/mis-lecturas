@@ -47,7 +47,7 @@ La única forma de romper este bucle es identificar al asesino. Pero cada vez qu
 - **Formato:** Paperback, 496 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416222819 / 9788416222810
-- **Publicación original:** 2018-10-03
+- **Publicación original:** 2018-02-08
 - **Géneros:** [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Ficción histórica](/tags/ficcion-historica/), [Adultos](/tags/adultos/)
 - **Personajes:** Evelyn Hardcastle, Michael Hardcastle, Dr. Sebastian Bell, Dr Richard Acker (Dickie), Daniel Coleridge, Ted Stanwin, Gregory Gold, Anna (The Seven Deaths of Evelyn Hardcastle), Aiden Bishop, Lord Peter Hardcastle
 - **Lugares:** Blackheath House, England, United Kingdom

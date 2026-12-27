@@ -41,7 +41,7 @@ La guía emocional para transformar tu vida familiar con respeto y empatía.
 - **Formato:** Kindle Edition, 391 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416076995 / 9788416076994
-- **Publicación original:** 2019-01-17
+- **Publicación de esta edición:** 2019-01-17
 - **Géneros:** [Paternidad](/tags/paternidad/)
 - **Ficha en Goodreads:** [Educar sin perder los nervios: Guía emocional para transformar tu vida familiar](https://www.goodreads.com/book/show/43580250-educar-sin-perder-los-nervios)
 

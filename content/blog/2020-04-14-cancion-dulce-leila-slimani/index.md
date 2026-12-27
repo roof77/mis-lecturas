@@ -48,7 +48,7 @@ Con un estilo directo, incisivo y tenebroso en ocasiones, Leila Slimani desplieg
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494443488 / 9788494443480
-- **Publicación original:** 2017-03-01
+- **Publicación original:** 2016-08-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Crimen](/tags/crimen/), [Club de lectura](/tags/club-de-lectura/), [Suspense](/tags/suspense/)
 - **Lugares:** Paris (France), France
 - **Premios ganados:** Prix Goncourt (2016)

@@ -49,7 +49,7 @@ Lucy Beatrice Malleson, conocida por los seudónimos de J. Kilmeny Keith, Anthon
 - **Formato:** Kindle Edition, 236 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490655030 / 9788490655030
-- **Publicación original:** 2019-06-25
+- **Publicación original:** 1933
 - **Géneros:** [Misterio](/tags/misterio/), [Navidad](/tags/navidad/), [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura británica](/tags/literatura-britanica/), [Vacaciones](/tags/vacaciones/), [Ficción histórica](/tags/ficcion-historica/), [Thriller](/tags/thriller/), [Histórico](/tags/historico/)
 - **Ficha en Goodreads:** [Retrato de un asesino. Crimen en Navidad](https://www.goodreads.com/book/show/43073726-retrato-de-un-asesino-crimen-en-navidad)
 

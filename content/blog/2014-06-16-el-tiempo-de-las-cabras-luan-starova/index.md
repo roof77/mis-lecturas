@@ -41,7 +41,7 @@ Basada en un episodio aparentemente trivial de la reciente historia balcánica, 
 - **Formato:** Paperback, 232 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493659703 / 9788493659707
-- **Publicación original:** 2008-10-01
+- **Publicación original:** 1993
 - **Géneros:** [Ficción](/tags/ficcion/)
 - **Nominaciones:** Angelus (2006)
 - **Ficha en Goodreads:** [El tiempo de las cabras](https://www.goodreads.com/book/show/9464114-el-tiempo-de-las-cabras)

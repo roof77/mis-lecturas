@@ -34,7 +34,7 @@ Discothèque es una comedia negra y coral. La parodia de géneros, el culebrón
 - **Formato:** Hardcover, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433924753 / 9788433924759
-- **Publicación original:** 2001-02-01
+- **Publicación original:** 2001
 - **Ficha en Goodreads:** [Discothèque](https://www.goodreads.com/book/show/6845059-discoth-que)
 
 ## Mi lectura

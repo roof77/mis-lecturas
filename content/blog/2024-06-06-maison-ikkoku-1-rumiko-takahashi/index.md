@@ -46,7 +46,7 @@ Yusaku Godai didn’t get accepted into college on the first try, so he’s stud
 - **Formato:** Paperback, 344 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484495191 / 9788484495192
-- **Publicación original:** 2004-01-01
+- **Publicación original:** 1992-09-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Humor](/tags/humor/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Maison Ikkoku 1](https://www.goodreads.com/book/show/345405.Maison_Ikkoku_1)
 

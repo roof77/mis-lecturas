@@ -45,7 +45,7 @@ En un caótico Neo-Tokio recién emergido de las cenizas de la III Guerra Mundia
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498144175 / 9788498144178
-- **Publicación original:** 2006-05-01
+- **Publicación original:** 1987-07-07
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Cyberpunk](/tags/cyberpunk/), [Japón](/tags/japon/), [Distopía](/tags/distopia/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Akira, No. 3](https://www.goodreads.com/book/show/15780573-akira-no-3)
 

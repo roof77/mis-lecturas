@@ -44,11 +44,11 @@ Fahrenheit 451 ofrece la historia de un sombrío y horroroso futuro. Montag, el 
 - **Formato:** Mass Market Paperback, 158 páginas
 - **Idioma:** Spanish
 - **ISBN:** 0307347974 / 9780307347978
-- **Publicación original:** 2004-10-01
+- **Publicación original:** 1953
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Colegio](/tags/colegio/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/)
 - **Personajes:** Guy Montag, Clarisse McClellan, Mildred Montag, Captain Beatty, Professor Faber, The Mechanical Hound
 - **Lugares:** The United States of America
-- **Premios ganados:** Prometheus Hall of Fame Award (1984), Geffen Award (2002), California Book Award (-536428800000), Retro Hugo Award (2004), AudioFile Earphones Award
+- **Premios ganados:** Prometheus Hall of Fame Award (1984), Geffen Award (2002), California Book Award (1953), Retro Hugo Award (2004), AudioFile Earphones Award
 - **Ficha en Goodreads:** [Fahrenheit 451](https://www.goodreads.com/book/show/4381.Fahrenheit_451)
 
 ## Mi lectura

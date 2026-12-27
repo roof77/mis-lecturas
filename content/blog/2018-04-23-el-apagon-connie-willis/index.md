@@ -45,7 +45,7 @@ En principio, nada se sale de lo meramente rutinario. Pero al llegar a sus desti
 - **Formato:** Paperback, 624 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8466649794 / 9788466649797
-- **Publicación original:** 2011-11-01
+- **Publicación original:** 2010-01-28
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Histórico](/tags/historico/), [Fantasía](/tags/fantasia/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/), [Premios Hugo](/tags/premios-hugo/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Polly Churchill, Merope Ward, Michael Davies
 - **Lugares:** Oxford, Oxfordshire, England, London, England

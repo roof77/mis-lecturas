@@ -45,7 +45,7 @@ Guía moral e intelectual de la generación llegada a la madurez entre las ruina
 - **Editorial:** Alianza Editorial
 - **Formato:** Unknown Binding, 124 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 1999-01-01
+- **Publicación original:** 1942-05-19
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Filosofía](/tags/filosofia/), [Francia](/tags/francia/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Literatura francesa](/tags/literatura-francesa/), [Colegio](/tags/colegio/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Meursault, Raymond Sintès, Marie Cardona, Salamano
 - **Lugares:** Algeria, North Africa, New Mexico (United States)

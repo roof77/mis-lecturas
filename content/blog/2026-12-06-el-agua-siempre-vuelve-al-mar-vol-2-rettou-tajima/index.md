@@ -42,7 +42,7 @@ En medio de esta tensión silenciosa, Naotatsu y Sakaki conviven condicionados p
 
 - **Autor:** [Rettou Tajima](/autores/rettou-tajima/)
 - **Serie:** 水は海に向かって流れる [Mizu wa Umi ni Mukatte Nagareru] (#2)
-- **Colaboradores:** [田島列島](/autores//) (Author)
+- **Colaboradores:** [田島列島](/autores/田島列島/) (Author)
 - **Editorial:** Kodansha
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Japanese

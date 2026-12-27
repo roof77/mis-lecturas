@@ -52,7 +52,7 @@ John Allison (Bad Machinery, Scary Go Round) y los ilustradores Caanan Grall, Li
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058494 / 9788417058494
-- **Publicación original:** 2019-10-03
+- **Publicación original:** 2018-06-26
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Shelley Winters
 - **Lugares:** Sheffield, Yorkshire, England, London, England

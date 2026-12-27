@@ -42,7 +42,7 @@ Tras plantar el campamento base en un territorio surreal y desternillante donde 
 - **Formato:** Paperback, 144 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841670936X / 9788416709366
-- **Publicación original:** 2017-01-01
+- **Publicación original:** 2016-05-10
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Humor](/tags/humor/), [Sexualidad](/tags/sexualidad/), [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Mujeres](/tags/mujeres/)
 - **Ficha en Goodreads:** [Que alguien se acueste conmigo, por favor](https://www.goodreads.com/book/show/34113811-que-alguien-se-acueste-conmigo-por-favor)
 

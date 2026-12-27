@@ -46,7 +46,7 @@ Ganadora del premio Nebula y finalista de los premios Locus, Hugo, Ignyte y Worl
 - **Formato:** Kindle Edition, 165 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412890639 / 9788412890631
-- **Publicación original:** 2024-09-18
+- **Publicación original:** 2022-11-07
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción histórica](/tags/ficcion-historica/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Misterio](/tags/misterio/), [Romance](/tags/romance/), [Lesbianismo](/tags/lesbianismo/), [Novella](/tags/novella/), [Histórico](/tags/historico/), [Ficción](/tags/ficcion/)
 - **Lugares:** Chicago, Illinois (United States), Illinois (United States)
 - **Premios ganados:** Nebula Award (2022)

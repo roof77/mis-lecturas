@@ -45,7 +45,7 @@ Ambientada en las ruinas de Londres durante la difícil primavera y el verano in
 - **Formato:** Paperback, 182 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415130058 / 9788415130055
-- **Publicación original:** 2011-01-01
+- **Publicación original:** 1963
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Novella](/tags/novella/), [Literatura](/tags/literatura/)
 - **Personajes:** Jane Wright, Nicholas Farringdon, Selina Redwood, Anne Markham, Joanna Childe, Pauline Fox
 - **Lugares:** London, England, England

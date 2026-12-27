@@ -43,7 +43,7 @@ Koichi Toki es un joven oficinista un tanto agobiado por su matrimonio y por la 
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494231774 / 9788494231773
-- **Publicación original:** 2014-11-28
+- **Publicación original:** 2010-04-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Terror](/tags/terror/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Cibercafé a la deriva, vol. 4](https://www.goodreads.com/book/show/25061012-cibercaf-a-la-deriva-vol-4)
 

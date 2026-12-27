@@ -46,7 +46,7 @@ Así, alternando provocativas observaciones sobre la vida de las mujeres con his
 - **Formato:** Paperback, 354 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433978705 / 9788433978707
-- **Publicación original:** 2013-06-01
+- **Publicación original:** 2011-06-16
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Memorias](/tags/memorias/), [Humor](/tags/humor/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Mujeres](/tags/mujeres/), [Ensayo](/tags/ensayo/)
 - **Premios ganados:** Galaxy National Book Award (2011)
 - **Nominaciones:** Goodreads Choice Award (2012)

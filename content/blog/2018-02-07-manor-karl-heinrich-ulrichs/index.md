@@ -39,7 +39,7 @@ Manor, un joven marinero, rescata al pequeño Har de morir ahogado. A partir de 
 - **Autor:** [Karl Heinrich Ulrichs](/autores/karl-heinrich-ulrichs/)
 - **Formato:** ebook, 9 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 1884-01-01
+- **Publicación original:** 1885
 - **Géneros:** [LGTBIQ+](/tags/lgtbiq/), [Vampiros](/tags/vampiros/), [Romance](/tags/romance/), [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Gótico](/tags/gotico/), [Terror](/tags/terror/), [Queer](/tags/queer/), [Literatura alemana](/tags/literatura-alemana/)
 - **Personajes:** Manor
 - **Ficha en Goodreads:** [Manor](https://www.goodreads.com/book/show/15982949-manor)

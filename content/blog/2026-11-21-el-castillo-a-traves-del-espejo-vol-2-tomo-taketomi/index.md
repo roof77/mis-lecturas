@@ -47,7 +47,7 @@ Sette ragazzini delle medie si ritrovano in un bizzarro castello delle meravigli
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419195790 / 9788419195791
-- **Publicación original:** 2022-08-25
+- **Publicación original:** 2020-07-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Misterio](/tags/misterio/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [El castillo a través del espejo, Vol. 2](https://www.goodreads.com/book/show/61894834-el-castillo-a-trav-s-del-espejo-vol-2)
 

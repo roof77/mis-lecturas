@@ -33,7 +33,7 @@ Entre 1991 y 1993, poco antes de alcanzar la fama a nivel mundial, Seth publicó
 - **Editorial:** Fulgencio Pimentel
 - **Formato:** Paperback, 88 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2016-05-01
+- **Publicación de esta edición:** 2016-05-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Un verano en las dunas](https://www.goodreads.com/book/show/30830358-un-verano-en-las-dunas)
 

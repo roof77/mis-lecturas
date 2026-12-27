@@ -36,7 +36,7 @@ Argel. Adel y Yasmine son hermanos, y aunque de pequeños estaban unidos, han cr
 - **Formato:** Paperback, 96 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788416461011
-- **Publicación original:** 2015-10-13
+- **Publicación original:** 2011-05-01
 - **Géneros:** [Argelia](/tags/argelia/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [El reverso de los demás](https://www.goodreads.com/book/show/28108674-el-reverso-de-los-dem-s)
 

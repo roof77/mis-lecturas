@@ -48,7 +48,7 @@ En Aquel verano, las primas Mariko y Jillian Tamaki, autoras de la galardonada S
 - **Formato:** Paperback, 324 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415724721 / 9788415724728
-- **Publicación original:** 2014-07-01
+- **Publicación original:** 2014-05-06
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción realista](/tags/ficcion-realista/), [Coming of age](/tags/coming-of-age/), [Libros prohibidos](/tags/libros-prohibidos/), [Adolescencia](/tags/adolescencia/)
 - **Lugares:** Ontario (Canada), Canada
 - **Premios ganados:** Governor General's Literary Awards / Prix littéraires du Gouverneur général (2014), Gran Guinigi (2014), Will Eisner Comic Industry Awards (2015)

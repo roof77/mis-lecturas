@@ -45,7 +45,7 @@ Su hermano, Arthur Harari, con quien firma 'El caso David Zimmerman', es el cogu
 - **Formato:** Hardcover, 360 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410332442 / 9788410332447
-- **Publicación original:** 2025-06-05
+- **Publicación original:** 2024-11-13
 - **Géneros:** [Comics](/tags/comics/), [Francia](/tags/francia/), [Novela gráfica](/tags/novela-grafica/), [Siglo XXI](/tags/siglo-xxi/)
 - **Ficha en Goodreads:** [El caso David Zimmerman](https://www.goodreads.com/book/show/233192865-el-caso-david-zimmerman)
 

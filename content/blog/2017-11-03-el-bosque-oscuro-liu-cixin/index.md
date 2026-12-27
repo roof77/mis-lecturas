@@ -47,7 +47,7 @@ En El bosque oscuro, la humanidad se recupera del impacto producido por la inmin
 - **Formato:** Paperback, 576 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8466660925 / 9788466660921
-- **Publicación original:** 2017-09-01
+- **Publicación original:** 2008-05-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [China](/tags/china/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Extraterrestres](/tags/extraterrestres/), [Espacio](/tags/espacio/), [Novela](/tags/novela/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Mike Evans, Wu Yue, George Fitzroy, Albert Ringier, Zhang Yuanchao, Yang Jinwen, Miao Fuquan, Shi Xiaoming, Kent, Secretary General Say
 - **Lugares:** Beijing (China), New York City, New York (United States)

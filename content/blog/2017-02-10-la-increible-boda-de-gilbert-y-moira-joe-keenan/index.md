@@ -48,7 +48,7 @@ Ambientada en el Nueva York de finales de los ochenta, La increíble boda de Gil
 - **Formato:** Paperback, 376 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494517007 / 9788494517006
-- **Publicación original:** 2016-03-21
+- **Publicación original:** 1988
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Gay](/tags/gay/), [LGTBIQ+](/tags/lgtbiq/), [Comedia](/tags/comedia/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Nueva York](/tags/nueva-york/), [Novela](/tags/novela/)
 - **Lugares:** New York City, New York (United States)
 - **Nominaciones:** Lambda Literary Award (1989)

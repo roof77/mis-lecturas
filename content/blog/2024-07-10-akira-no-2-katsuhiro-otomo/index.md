@@ -44,7 +44,7 @@ En un caótico Neo-Tokio recién emergido de las cenizas de la III Guerra Mundia
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498144167 / 9788498144161
-- **Publicación original:** 2006-02-01
+- **Publicación original:** 1984
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Cyberpunk](/tags/cyberpunk/), [Japón](/tags/japon/), [Distopía](/tags/distopia/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Lugares:** Japan
 - **Ficha en Goodreads:** [Akira, No. 2](https://www.goodreads.com/book/show/13052288-akira-no-2)

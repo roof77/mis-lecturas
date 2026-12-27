@@ -48,7 +48,7 @@ El mejor esgrimista, el hombre más inteligente y el más fuerte del mundo son c
 - **Formato:** Paperback, 480 páginas
 - **Idioma:** Spanish
 - **ISBN:** 842703105X / 9788427031050
-- **Publicación original:** 2005-06-30
+- **Publicación original:** 1973-09-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Aventuras](/tags/aventuras/), [Jovenes adultos](/tags/jovenes-adultos/), [Club de lectura](/tags/club-de-lectura/), [Comedia](/tags/comedia/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Buttercup, Westley, Prince Humperdinck, Inigo Montoya, Fezzik, Vizzini, Count Rugen, Miracle Max, The Dread Pirate Roberts, Ty Cobb
 - **Ficha en Goodreads:** [La princesa prometida](https://www.goodreads.com/book/show/6745890-la-princesa-prometida)

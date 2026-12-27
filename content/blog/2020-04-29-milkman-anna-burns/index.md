@@ -47,7 +47,7 @@ En esta ciudad anónima, ser interesante es peligroso. La hermana mediana, nuest
 - **Formato:** Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491814345 / 9788491814344
-- **Publicación original:** 2019-04-01
+- **Publicación original:** 2018-05-15
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Irlanda](/tags/irlanda/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Histórico](/tags/historico/)
 - **Lugares:** Northern Ireland (United Kingdom)
 - **Premios ganados:** Booker Prize (2018), Orwell Prize (2019), National Book Critics Circle Award (2018), Dublin Literary Award (2020)

@@ -46,7 +46,7 @@ La vida en Astro City es muy distinta a la de las demás ciudades. Para un simpl
 - **Formato:** Hardcover, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467901292 / 9788467901290
-- **Publicación original:** 2010-05-28
+- **Publicación original:** 1997-09-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [DC](/tags/dc/), [Crimen](/tags/crimen/)
 - **Premios ganados:** Will Eisner Comic Industry Awards (1998)
 - **Ficha en Goodreads:** [Astro City #3: Album de familia](https://www.goodreads.com/book/show/9104300-astro-city-3)

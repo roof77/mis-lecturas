@@ -46,7 +46,7 @@ A principios de verano de 1966, Kaoru se muda desde Yokosuka y entra en un insti
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494456687 / 9788494456688
-- **Publicación original:** 2015-12-31
+- **Publicación original:** 2009-03-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Josei](/tags/josei/), [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Kids on the Slope, vol. 3](https://www.goodreads.com/book/show/28480386-kids-on-the-slope-vol-3)
 

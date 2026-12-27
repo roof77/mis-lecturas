@@ -53,7 +53,7 @@ Along with his artistic credits on JOE THE BARBARIAN and AMERICAN  SURVIVAL OF T
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** English
 - **ISBN:** 1401237681 / 9781401237684
-- **Publicación original:** 2013-04-09
+- **Publicación original:** 2013
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Religión](/tags/religion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Música](/tags/musica/), [DC](/tags/dc/)
 - **Premios ganados:** Prix de la meilleure bande dessinée de science-fiction (2014), IGN Award (2012)
 - **Ficha en Goodreads:** [Punk Rock Jesus](https://www.goodreads.com/book/show/15798792-punk-rock-jesus)

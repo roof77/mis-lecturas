@@ -44,7 +44,7 @@ Yori y yo éramos inseparables. Pero cuando mi madre se marcha de casa, mi ident
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387831592
-- **Publicación original:** 2025-09-25
+- **Publicación original:** 2016-09-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Novela gráfica](/tags/novela-grafica/), [Drama](/tags/drama/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Romance](/tags/romance/), [Queer](/tags/queer/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 9](https://www.goodreads.com/book/show/252669818-dentro-de-mari-9)
 

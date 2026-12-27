@@ -45,7 +45,7 @@ La vida en Artemisa, la primera y única ciudad de la Luna, es difícil si no er
 - **Formato:** Kindle Edition, 324 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490698953 / 9788490698952
-- **Publicación original:** 2017-11-22
+- **Publicación original:** 2017-11-14
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Espacio](/tags/espacio/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/)
 - **Personajes:** Jasmine "Jazz" Bashara, Trond Landvik, Ammar Bashara, Bob Lewis, Dale Shapiro, Kelvin Otieno, Rudy DuBois, Martin Svoboda, Jin Chu, Fidelis Ngugi
 - **Lugares:** The Moon

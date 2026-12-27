@@ -47,7 +47,7 @@ La máquina del tiempo fue la primera obra de éxito de G. H. Wells y pionera en
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 607076109X / 9786070761096
-- **Publicación original:** 2019-06-18
+- **Publicación original:** 1895
 - **Géneros:** [Clásico](/tags/clasico/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Fantasía](/tags/fantasia/), [Distopía](/tags/distopia/), [Literatura](/tags/literatura/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Weena, The Time Traveller
 - **Lugares:** London, England, England, United Kingdom

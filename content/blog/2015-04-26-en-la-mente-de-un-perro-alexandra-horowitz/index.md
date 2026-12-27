@@ -42,7 +42,7 @@ nota: '4'
 - **Formato:** Kindle Edition, 415 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498679664
-- **Publicación original:** 2013-10-01
+- **Publicación original:** 2009
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Perros](/tags/perros/), [Animales](/tags/animales/), [Ciencia](/tags/ciencia/), [Psicología](/tags/psicologia/), [Naturaleza](/tags/naturaleza/), [Biología](/tags/biologia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [En la mente de un perro](https://www.goodreads.com/book/show/19385488-en-la-mente-de-un-perro)
 

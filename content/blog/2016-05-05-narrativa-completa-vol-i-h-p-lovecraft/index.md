@@ -51,7 +51,7 @@ Howard Phillips Lovecraft (1890-1937) fue un ave nocturna y un cazador de sueño
 - **Formato:** Hardcover, 832 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477025290 / 9788477025290
-- **Publicación original:** 2005-01-01
+- **Publicación original:** 2005
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Lovecraftiano](/tags/lovecraftiano/), [Clásico](/tags/clasico/), [EEUU](/tags/eeuu/), [Relatos](/tags/relatos/), [Ciencia ficción](/tags/ciencia-ficcion/), [Pulp](/tags/pulp/), [Ficción](/tags/ficcion/), [Literatura](/tags/literatura/)
 - **Ficha en Goodreads:** [Narrativa completa vol. I](https://www.goodreads.com/book/show/4503434-narrativa-completa)
 

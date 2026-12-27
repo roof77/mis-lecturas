@@ -49,11 +49,11 @@ Con una lógica siniestra, Yossarian, un piloto subordinado de Cathcart que inte
 - **Formato:** Paperback, 656 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478718591 / 9788478718597
-- **Publicación original:** 2007-01-01
+- **Publicación original:** 1961-11-10
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Guerra](/tags/guerra/), [Humor](/tags/humor/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Sátira](/tags/satira/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/)
 - **Personajes:** Yossarian, Chaplain Tappman, Milo Minderbinder, Nately, Colonel Cathcart, Doc Daneeka, General Dreedle, Major Major Major Major, Orr, Chief White Halfoat
 - **Lugares:** Italy
-- **Premios ganados:** National Book Award Finalist (-252432000000)
+- **Premios ganados:** National Book Award Finalist (1962)
 - **Ficha en Goodreads:** [Trampa 22](https://www.goodreads.com/book/show/439804.Trampa_22)
 
 ## Mi lectura

@@ -45,7 +45,7 @@ La obra de Juan Rulfo es sin duda la creación literaria mexicana que ha recibid
 - **Editorial:** Editorial RM - Fundación Juan Rulfo
 - **Formato:** Paperback, 136 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2017-06-01
+- **Publicación original:** 1955-03-19
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Realismo mágico](/tags/realismo-magico/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Fantasía](/tags/fantasia/), [Literatura latinoamericana](/tags/literatura-latinoamericana/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Juan Preciado
 - **Lugares:** Comala (Mexico), Mexico

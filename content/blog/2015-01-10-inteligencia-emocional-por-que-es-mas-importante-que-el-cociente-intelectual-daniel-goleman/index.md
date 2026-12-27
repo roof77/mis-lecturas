@@ -41,7 +41,7 @@ nota: '3'
 - **Editorial:** Ediciones B
 - **Formato:** Hardcover, 400 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2007-10-01
+- **Publicación original:** 1995
 - **Géneros:** [Psicología](/tags/psicologia/), [No Ficción](/tags/no-ficcion/), [Autoayuda](/tags/autoayuda/), [Negocios](/tags/negocios/), [Desarrollo personal](/tags/desarrollo-personal/), [Ciencia](/tags/ciencia/), [Liderazgo](/tags/liderazgo/), [Educación](/tags/educacion/)
 - **Personajes:** Matilda Crabtree, Joyce Andrews
 - **Ficha en Goodreads:** [Inteligencia emocional. Por qué es más importante que el cociente intelectual](https://www.goodreads.com/book/show/20651133-inteligencia-emocional-por-qu-es-m-s-importante-que-el-cociente-intele)

@@ -43,7 +43,7 @@ Astro City, la década de los 70. Nixon es el actual y polémico presidente; el 
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467904879 / 9788467904871
-- **Publicación original:** 2012-04-01
+- **Publicación original:** 2008-07-29
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Crimen](/tags/crimen/), [DC](/tags/dc/)
 - **Ficha en Goodreads:** [Astro City #6: La Edad Oscura Libro 1: Hermanos y otros extraños](https://www.goodreads.com/book/show/13614119-astro-city-6)
 

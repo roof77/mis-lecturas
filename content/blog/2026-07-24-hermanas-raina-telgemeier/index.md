@@ -43,7 +43,7 @@ Raina siempre había querido tener una hermana, pero cuando nació Amara las cos
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841636396X / 9788416363964
-- **Publicación original:** 2017-02-21
+- **Publicación original:** 2014-08-26
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Hermanas](/tags/hermanas/), [Ficción realista](/tags/ficcion-realista/), [Niños](/tags/ninos/), [Ficción](/tags/ficcion/), [Familia](/tags/familia/), [Humor](/tags/humor/)
 - **Premios ganados:** Will Eisner Comic Industry Awards (2015), Prix Bédélys Jeunesse (2014)
 - **Nominaciones:** Goodreads Choice Award (2014), Readers' Favorite Middle Grade & Children's (2014)

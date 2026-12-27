@@ -43,7 +43,7 @@ nota: '4'
 - **Formato:** Hardcover, 368 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849793296X / 9788497932967
-- **Publicación original:** 2004-05-01
+- **Publicación original:** 1999
 - **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Club de lectura](/tags/club-de-lectura/), [Nueva York](/tags/nueva-york/), [Novela](/tags/novela/), [Thriller](/tags/thriller/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Lionel Essrog, Frank Minna, Moses Randolph, Laura Rose, Tony Vermonte
 - **Lugares:** Brooklyn, New York City, New York (United States)

@@ -48,7 +48,7 @@ Dibujo: Moebius
 - **Formato:** Hardcover, 80 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498857627 / 9788498857627
-- **Publicación original:** 2011-09-16
+- **Publicación original:** 1988-01-19
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Marvel](/tags/marvel/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/)
 - **Premios ganados:** Will Eisner Comic Industry Awards (1989)
 - **Ficha en Goodreads:** [Estela Plateada: Parábola](https://www.goodreads.com/book/show/12593546-estela-plateada)

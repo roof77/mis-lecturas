@@ -43,7 +43,7 @@ Moon es todo lo que Christine no es: impulsiva, segura y creativa. A pesar de ha
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412059077 / 9788412059076
-- **Publicación original:** 2020-04-30
+- **Publicación original:** 2019-09-10
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Amistad](/tags/amistad/), [Ficción realista](/tags/ficcion-realista/), [Ficción](/tags/ficcion/), [Niños](/tags/ninos/), [Contemporaneo](/tags/contemporaneo/), [Jovenes adultos](/tags/jovenes-adultos/)
 - **Premios ganados:** Asian/Pacific American Award for Literature (2020), Oklahoma Sequoyah Book Award (2021)
 - **Nominaciones:** Judy Lopez Memorial Award for Children's Literature (2020)

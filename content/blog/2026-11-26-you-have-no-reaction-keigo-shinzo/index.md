@@ -37,7 +37,7 @@ Entre la esperanza, la frustración y las ganas de vivir, este volumen recopilat
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Castillian; Spanish
 - **ISBN:** 9791387831769
-- **Publicación original:** 2025-10-30
+- **Publicación original:** 2021
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [You Have No Reaction](https://www.goodreads.com/book/show/212165617-no-reaction)
 

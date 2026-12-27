@@ -51,7 +51,7 @@ Este libro explica, entre otras cosas, el origen de los ordenadores, de la predi
 - **Formato:** Paperback, 391 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433911007 / 9788433911001
-- **Publicación original:** 2023-10-25
+- **Publicación original:** 2023-10-03
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Filosofía](/tags/filosofia/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Histórico](/tags/historico/), [Novela](/tags/novela/), [Física](/tags/fisica/), [Inteligencia artificial](/tags/inteligencia-artificial/)
 - **Ficha en Goodreads:** [MANIAC](https://www.goodreads.com/book/show/199066748-maniac)
 

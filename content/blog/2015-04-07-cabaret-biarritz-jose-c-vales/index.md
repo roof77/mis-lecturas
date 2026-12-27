@@ -38,7 +38,7 @@ Novela de investigación, divertidísima, polifónica y extravagante, una obra q
 - **Formato:** Hardcover, 456 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423349284 / 9788423349289
-- **Publicación original:** 2015-01-01
+- **Publicación original:** 2015
 - **Géneros:** [Humor](/tags/humor/), [Ficción](/tags/ficcion/)
 - **Lugares:** Biarritz (France)
 - **Premios ganados:** Premio Nadal (2015)

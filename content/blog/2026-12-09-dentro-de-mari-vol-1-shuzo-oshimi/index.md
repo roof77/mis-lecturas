@@ -46,7 +46,7 @@ Isao se trasladó desde su Gunma natal a Tokio para estudiar en la universidad, 
 - **Formato:** Paperback, 194 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410223333 / 9788410223332
-- **Publicación original:** 2024-05-28
+- **Publicación original:** 2012-12-07
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Misterio](/tags/misterio/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Queer](/tags/queer/), [Fantasía](/tags/fantasia/), [Drama](/tags/drama/)
 - **Personajes:** Mari Yoshizaki (吉崎 麻理), Yori Kakiguchi (柿口 依), Isao Komori (小森 功)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 1](https://www.goodreads.com/book/show/213602708-dentro-de-mari-vol-1)

@@ -43,7 +43,7 @@ En la noche, cuando estaba echado en la cama pensando en la chica de la que esta
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9879397991 / 9789879397992
-- **Publicación original:** 2008-09-01
+- **Publicación original:** 2007-09-06
 - **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Oscar de León, Lola de León, Hypatía Belicia "Beli" Cabral de León, La Inca, Yunior de Las Casas, Ybón Pimentel, Dr Abelard Luis Cabral
 - **Lugares:** Paterson, New Jersey (United States), Santo Domingo (Dominican Republic), Santiago, Dominican Republic, Dominican Republic, New York City, New York (United States), New Jersey (United States), New Brunswick, New Jersey (United States)

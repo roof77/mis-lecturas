@@ -48,7 +48,7 @@ Empieza el segundo año y Daisy, Susan y Esther han llevado su amistad a un nuev
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058567 / 9788417058562
-- **Publicación original:** 2019-12-01
+- **Publicación original:** 2017-10-24
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/), [Romance](/tags/romance/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Emilia Martinez, Dean Thompson, Ingrid Oesterle
 - **Lugares:** Sheffield, Yorkshire, England

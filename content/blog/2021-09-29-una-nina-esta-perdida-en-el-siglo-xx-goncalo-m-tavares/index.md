@@ -44,7 +44,7 @@ En la Europa del siglo xx un hombre enigmático que huye de su pasado y una ni�
 - **Formato:** Paperback, 233 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8432228915 / 9788432228919
-- **Publicación original:** 2016-03-08
+- **Publicación original:** 2014
 - **Géneros:** [Portugal](/tags/portugal/), [Ficción](/tags/ficcion/), [Literatura portuguesa](/tags/literatura-portuguesa/), [Romance](/tags/romance/), [Literatura](/tags/literatura/), [Guerra](/tags/guerra/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Una niña está perdida en el siglo XX](https://www.goodreads.com/book/show/29388408-una-ni-a-est-perdida-en-el-siglo-xx)
 

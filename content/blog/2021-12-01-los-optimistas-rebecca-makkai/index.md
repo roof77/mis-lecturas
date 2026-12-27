@@ -49,7 +49,7 @@ Entrelazando las historias de Yale y Fiona, Rebecca Makkai nos ofrece una formid
 - **Formato:** Paperback, 572 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841834251X / 9788418342516
-- **Publicación original:** 2021-10-11
+- **Publicación original:** 2018-06-19
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/)
 - **Personajes:** Yale Tishman, Fiona Marcus/Blanchard, Richard Campo, Charlie Keene
 - **Lugares:** Chicago, Illinois (United States), Paris (France), Wisconsin (United States), Illinois (United States)

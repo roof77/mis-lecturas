@@ -35,7 +35,7 @@ Buddy y los Bradley nos ofrece las primeras aventuras del pringado de Buddy Brad
 - **Formato:** Paperback, 84 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478333517 / 9788478333516
-- **Publicación original:** 2003-01-01
+- **Publicación original:** 2005-04-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Buddy y los Bradley: Aquellos odiosos años](https://www.goodreads.com/book/show/5982502-buddy-y-los-bradley)
 

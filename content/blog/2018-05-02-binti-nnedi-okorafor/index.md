@@ -52,7 +52,7 @@ Este viaje transformará a quien lo emprende de forma irremediable, sin posibili
 - **Formato:** Paperback, 110 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788494795817
-- **Publicación original:** 2018-02-15
+- **Publicación original:** 2015-09-22
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Jovenes adultos](/tags/jovenes-adultos/), [Relatos](/tags/relatos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/), [Extraterrestres](/tags/extraterrestres/)
 - **Premios ganados:** Hugo Award (2016), Nebula Award (2015), Premio Ignotus (2019), Nommo Award (2017)
 - **Nominaciones:** Locus Award (2016)

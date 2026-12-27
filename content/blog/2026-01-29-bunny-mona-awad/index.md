@@ -58,7 +58,7 @@ Bunny, la nueva y fascinante novela de una de las cronistas más intrépidas de 
 - **Formato:** Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791387595241
-- **Publicación original:** 2025-10-21
+- **Publicación original:** 2019-06-11
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/), [Realismo mágico](/tags/realismo-magico/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Personajes:** Samantha Heather Mackey
 - **Lugares:** New England (United States)

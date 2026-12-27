@@ -40,7 +40,7 @@ Osayo era una mujer que lo perdió todo a manos de cuatro indeseables, que asesi
 - **Formato:** Hardcover, 512 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8411123790 / 9788411123792
-- **Publicación original:** 2023-05-24
+- **Publicación original:** 2004-01-26
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Drama](/tags/drama/), [Ficción histórica](/tags/ficcion-historica/)
 - **Ficha en Goodreads:** [Lady Snowblood, vol. 1](https://www.goodreads.com/book/show/120802099-lady-snowblood-vol-1)
 

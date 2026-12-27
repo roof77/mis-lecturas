@@ -41,7 +41,7 @@ JONATHAN AMES'S LATEST BOOK, his eighth, is a hilarious, erotically charged, and
 - **Formato:** Paperback, 223 páginas
 - **Idioma:** English
 - **ISBN:** 1439102333 / 9781439102336
-- **Publicación original:** 2009-07-14
+- **Publicación original:** 2009-07-01
 - **Géneros:** [Ensayo](/tags/ensayo/), [No Ficción](/tags/no-ficcion/), [Relatos](/tags/relatos/), [Humor](/tags/humor/), [Colecciones](/tags/colecciones/), [Memorias](/tags/memorias/), [Periodismo](/tags/periodismo/)
 - **Ficha en Goodreads:** [The Double Life is Twice as Good](https://www.goodreads.com/book/show/6224991-the-double-life-is-twice-as-good)
 

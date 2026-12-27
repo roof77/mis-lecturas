@@ -45,7 +45,7 @@ El joven George Willard, reportero del periódico local, observa la vida de los 
 - **Formato:** 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849264916X / 9788492649167
-- **Publicación original:** 2000-01-01
+- **Publicación original:** 1919-05-08
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/), [Novela](/tags/novela/), [Ficción histórica](/tags/ficcion-historica/)
 - **Personajes:** Elizabeth Willard, Doctor Parcival, Louise Trunnion, Jesse Bentley, Louise Bentley, David Hardy, Joe Welling, Alice Hindman, Wash Williams, Seth Richmond
 - **Lugares:** Ohio (United States), Midwest (United States)

@@ -38,7 +38,7 @@ En un futuro de sexo, drogas y violencia, un loco sheriff se ha propuesto lelvar
 - **Formato:** Paperback, 74 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484316904 / 9788484316909
-- **Publicación original:** 2004-01-01
+- **Publicación original:** 2004
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [El Asco: Nosotros contra ellos](https://www.goodreads.com/book/show/13482424-el-asco)
 

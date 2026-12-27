@@ -49,7 +49,7 @@ Esta novela es obra de una debutante que, dada su juventud, ha dejado boquiabier
 - **Formato:** Paperback, 344 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788433979582
-- **Publicación original:** 2016-08-31
+- **Publicación original:** 2016-06-14
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Coming of age](/tags/coming-of-age/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/)
 - **Lugares:** California (United States)
 - **Premios ganados:** Shirley Jackson Award (2016)

@@ -44,7 +44,7 @@ nota: 3,75
 - **Formato:** Kindle Edition, 496 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417771948 / 9788417771942
-- **Publicación original:** 2019-06-06
+- **Publicación original:** 2019-03-05
 - **Géneros:** [Terror](/tags/terror/), [Ficción histórica](/tags/ficcion-historica/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Histórico](/tags/historico/), [Gótico](/tags/gotico/), [Crimen](/tags/crimen/)
 - **Nominaciones:** RUSA CODES Reading List (2020)
 - **Ficha en Goodreads:** [El aspecto del diablo](https://www.goodreads.com/book/show/45894335-el-aspecto-del-diablo)

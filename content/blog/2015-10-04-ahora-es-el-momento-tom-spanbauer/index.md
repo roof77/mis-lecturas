@@ -49,7 +49,7 @@ Ahora es el momento ha sido elegida por la revista Publishers Weekly como una de
 - **Formato:** Hardcover, 576 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439720572 / 9788439720577
-- **Publicación original:** 2007-04-28
+- **Publicación original:** 2006
 - **Géneros:** [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Gay](/tags/gay/), [Coming of age](/tags/coming-of-age/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** Lambda Literary Award (2006)
 - **Ficha en Goodreads:** [Ahora es el momento](https://www.goodreads.com/book/show/5972245-ahora-es-el-momento)

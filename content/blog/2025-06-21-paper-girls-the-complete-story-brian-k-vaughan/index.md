@@ -53,7 +53,7 @@ Collects PAPER GIRLS #1-30
 - **Formato:** Paperback, 784 páginas
 - **Idioma:** English
 - **ISBN:** 1534319999 / 9781534319998
-- **Publicación original:** 2021-11-02
+- **Publicación original:** 2021-10-27
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Fantasía](/tags/fantasia/)
 - **Personajes:** Erin Tieng, MacKenzie Coyle, Tiffany Quilkin, Karina "KaJe", Jahpo Thāpā, Wari Thāpā, Qanta Braunstein
 - **Lugares:** Cleveland, Ohio (United States)

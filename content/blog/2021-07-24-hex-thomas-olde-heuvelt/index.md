@@ -52,7 +52,7 @@ Nadie se imagina la siniestra pesadilla que entonces los aguarda.
 - **Formato:** Paperback, 512 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417834524 / 9788417834524
-- **Publicación original:** 2020-01-20
+- **Publicación original:** 2013-04-17
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Thriller](/tags/thriller/), [Brujas](/tags/brujas/), [Paranormal](/tags/paranormal/), [Sobrenatural](/tags/sobrenatural/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/)
 - **Personajes:** Steve Grant, Jocelyn Grant, Tyler Grant, Matt Grant, Robert Grim, Pete VanderMere, Colton Mathers, Griselda Holst, Jaydon Holst
 - **Lugares:** Black Springs (United States)

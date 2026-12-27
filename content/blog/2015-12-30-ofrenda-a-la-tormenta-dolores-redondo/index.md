@@ -48,7 +48,7 @@ Trepidante y estremecedora, la trama se acelera hacia una resolución sorprenden
 - **Formato:** Paperback, 544 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423348687 / 9788423348688
-- **Publicación original:** 2014-11-25
+- **Publicación original:** 2014
 - **Géneros:** [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Suspense](/tags/suspense/), [Fantasía](/tags/fantasia/)
 - **Personajes:** Amaia Salazar
 - **Nominaciones:** CWA International Dagger (2018)

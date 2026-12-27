@@ -52,7 +52,7 @@ Unas memorias brillantes, emotivísimas, desde su infancia en Cádiz hasta las m
 - **Formato:** Hardcover, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416290512 / 9788416290512
-- **Publicación original:** 2016-01-01
+- **Publicación de esta edición:** 2016-01-01
 - **Ficha en Goodreads:** [El mundo de la tarántula](https://www.goodreads.com/book/show/29914494-el-mundo-de-la-tar-ntula)
 
 ## Mi lectura

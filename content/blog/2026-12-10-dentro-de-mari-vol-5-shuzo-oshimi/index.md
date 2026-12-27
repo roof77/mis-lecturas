@@ -44,7 +44,7 @@ La decisión está tomada: he partido peras con Momoka y compañía y he decidid
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387506414
-- **Publicación original:** 2025-01-30
+- **Publicación original:** 2015-03-27
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Drama](/tags/drama/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Japón](/tags/japon/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 5](https://www.goodreads.com/book/show/233048769-dentro-de-mari-5)
 

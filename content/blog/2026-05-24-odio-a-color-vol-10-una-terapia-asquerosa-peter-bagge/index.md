@@ -37,7 +37,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 68 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478335463 / 9788478335466
-- **Publicación original:** 2003-11-01
+- **Publicación de esta edición:** 2003-11-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio a color, vol. 10: Una terapia asquerosa](https://www.goodreads.com/book/show/40224974-odio-a-color-vol-10)
 

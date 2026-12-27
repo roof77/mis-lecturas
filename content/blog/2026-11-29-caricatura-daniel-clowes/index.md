@@ -48,7 +48,7 @@ Time Out
 - **Formato:** Paperback, 108 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8478337113 / 9788478337118
-- **Publicación original:** 2006-06-01
+- **Publicación original:** 1997
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [EEUU](/tags/eeuu/), [Humor](/tags/humor/)
 - **Nominaciones:** Prix du Festival d'Angoulême (2001)
 - **Ficha en Goodreads:** [Caricatura](https://www.goodreads.com/book/show/2311687.Caricatura)

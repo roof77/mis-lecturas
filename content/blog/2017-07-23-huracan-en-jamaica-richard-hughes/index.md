@@ -44,11 +44,11 @@ En Jamaica, a mediados del siglo XIX, los cinco hijos de la familia inglesa Bas-
 - **Formato:** Paperback, 264 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484283437 / 9788484283430
-- **Publicación original:** 2007-01-01
+- **Publicación original:** 1929
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Aventuras](/tags/aventuras/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/), [Piratas](/tags/piratas/), [Literatura británica](/tags/literatura-britanica/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Personajes:** Frederic Bas-Thornton, Emily Bas-Thornton, John Bas-Thornton, Rachel Bas-Thornton, Edward Bas-Thornton, Laura Bas-Thornton, Margaret Fernandez, Jimmie Fernandez, Harry Fernandez, Marpole
 - **Lugares:** Caribbean Sea, Jamaica
-- **Premios ganados:** Prix Femina - Vie Heureuse (-1230739200000)
+- **Premios ganados:** Prix Femina - Vie Heureuse (1931)
 - **Ficha en Goodreads:** [Huracán en Jamaica](https://www.goodreads.com/book/show/25372280-hurac-n-en-jamaica)
 
 ## Mi lectura

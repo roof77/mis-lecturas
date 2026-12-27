@@ -46,7 +46,7 @@ El regreso a Canadá se acerca... ¡Pero a Mike aún le quedan un montón de cos
 - **Formato:** Paperback, 360 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8413342252 / 9788413342252
-- **Publicación original:** 2019-12-19
+- **Publicación original:** 2018-02-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Adultos](/tags/adultos/), [Familia](/tags/familia/)
 - **Lugares:** Tokyo (Japan)
 - **Premios ganados:** VLA Graphic Novel Diversity Award (2018)

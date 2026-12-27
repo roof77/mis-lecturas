@@ -48,7 +48,7 @@ Ahmed Saadawi dibuja una iluminadora sátira del conflicto iraquí y de la esper
 - **Formato:** Paperback, 328 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417007938 / 9788417007935
-- **Publicación original:** 2019-09-09
+- **Publicación original:** 2013-03-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Realismo mágico](/tags/realismo-magico/), [Medio oriente](/tags/medio-oriente/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Ciencia ficción](/tags/ciencia-ficcion/), [Guerra](/tags/guerra/)
 - **Personajes:** محمود السوادي, الشسمه, هادي العتاگ, إيليشوا, الساحر, السفسطائي
 - **Premios ganados:** Grand Prix de l'Imaginaire (2017), The Kitschies (2018), International Prize for Arabic Fiction | الجائزة العالمية للرواية العربية (2014)

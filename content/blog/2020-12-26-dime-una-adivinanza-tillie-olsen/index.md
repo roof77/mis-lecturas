@@ -47,7 +47,7 @@ Dime una adivinanza está considerado, con justicia, un verdadero clásico de la
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412145763 / 9788412145762
-- **Publicación original:** 2020-06-01
+- **Publicación original:** 1961
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Feminismo](/tags/feminismo/), [Mujeres](/tags/mujeres/), [EEUU](/tags/eeuu/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/)
 - **Ficha en Goodreads:** [Dime una adivinanza](https://www.goodreads.com/book/show/53361948-dime-una-adivinanza)
 

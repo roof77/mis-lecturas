@@ -44,7 +44,7 @@ Aranmanoth es una novela de iniciación a la vida y al amor, protagonizada por u
 - **Formato:** Hardcover, 191 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423979741 / 9788423979745
-- **Publicación original:** 2000-01-01
+- **Publicación de esta edición:** 2000-01-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Literatura hispana](/tags/literatura-hispana/), [Histórico](/tags/historico/), [Ficción](/tags/ficcion/), [España](/tags/espana/), [Coming of age](/tags/coming-of-age/), [Cuentos de hadas](/tags/cuentos-de-hadas/), [Novela](/tags/novela/), [Literatura portuguesa](/tags/literatura-portuguesa/)
 - **Ficha en Goodreads:** [Aranmanoth](https://www.goodreads.com/book/show/102835.Aranmanoth)
 

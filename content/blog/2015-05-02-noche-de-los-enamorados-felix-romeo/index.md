@@ -36,7 +36,7 @@ En las anteriores palabras, Romeo hace referencia implícita a un asesinato que 
 - **Formato:** Hardcover, 144 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439725752 / 9788439725756
-- **Publicación original:** 2012-01-01
+- **Publicación original:** 2012
 - **Ficha en Goodreads:** [Noche de los enamorados](https://www.goodreads.com/book/show/13493645-noche-de-los-enamorados)
 
 ## Mi lectura

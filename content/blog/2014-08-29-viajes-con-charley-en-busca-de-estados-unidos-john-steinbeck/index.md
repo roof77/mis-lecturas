@@ -46,7 +46,7 @@ En 1960, Steinbeck, acompañado por su perro Charley, recorrió más de 16.000 k
 - **Formato:** Paperback, 292 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416112290 / 9788416112296
-- **Publicación original:** 2014-06-10
+- **Publicación original:** 1961
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Viajes](/tags/viajes/), [Clásico](/tags/clasico/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/)
 - **Personajes:** John Steinbeck, Charley (Travels with Charley)
 - **Lugares:** California (United States), Yellowstone National Park (United States), San Francisco, California (United States)

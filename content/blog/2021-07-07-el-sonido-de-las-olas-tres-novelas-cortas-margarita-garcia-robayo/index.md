@@ -42,7 +42,7 @@ Alejandro Zambra
 - **Formato:** Paperback, 284 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9585496984 / 9789585496989
-- **Publicación original:** 2020-01-01
+- **Publicación original:** 2020
 - **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [El sonido de las olas: Tres novelas cortas](https://www.goodreads.com/book/show/51154652-el-sonido-de-las-olas)
 

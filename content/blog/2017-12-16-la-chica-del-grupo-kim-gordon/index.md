@@ -48,7 +48,7 @@ La chica del grupo explora de manera inteligente y crítica el punto de vista de
 - **Formato:** Paperback, 344 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494216783 / 9788494216787
-- **Publicación original:** 2015-02-25
+- **Publicación original:** 2015-02-01
 - **Géneros:** [Música](/tags/musica/), [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Autobiografía](/tags/autobiografia/), [Feminismo](/tags/feminismo/), [Arte](/tags/arte/), [Mujeres](/tags/mujeres/)
 - **Nominaciones:** Goodreads Choice Award (2015), Readers' Favorite Memoir & Autobiography (2015)
 - **Ficha en Goodreads:** [La chica del grupo](https://www.goodreads.com/book/show/24698360-la-chica-del-grupo)

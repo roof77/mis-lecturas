@@ -38,7 +38,7 @@ Agotados tras quince horas de vuelo, dos jóvenes guatemaltecos esperan sus male
 - **Editorial:** Libros del Asteroide
 - **Formato:** Kindle Edition, 58 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2014-05-19
+- **Publicación original:** 2014
 - **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [Latino américa](/tags/latino-america/)
 - **Nominaciones:** BTBA Best Translated Book Award (2015)
 - **Ficha en Goodreads:** [Monasterio](https://www.goodreads.com/book/show/22313983-monasterio)

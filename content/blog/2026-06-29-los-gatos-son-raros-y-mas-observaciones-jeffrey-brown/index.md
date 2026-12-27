@@ -41,7 +41,7 @@ Los dibujos de Jeffrey Brown capturan a la perfección la comicidad y el caráct
 - **Formato:** Hardcover, 116 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478339213 / 9788478339211
-- **Publicación original:** 2010-11-01
+- **Publicación original:** 2010-07-28
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Humor](/tags/humor/), [Gatos](/tags/gatos/), [Animales](/tags/animales/), [No Ficción](/tags/no-ficcion/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Los gatos son raros y más observaciones](https://www.goodreads.com/book/show/13606670-los-gatos-son-raros-y-m-s-observaciones)
 

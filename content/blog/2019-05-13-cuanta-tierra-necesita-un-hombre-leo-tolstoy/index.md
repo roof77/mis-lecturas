@@ -50,7 +50,7 @@ La prosa de Tolstói —decía Nabokov— late al ritmo de nuestro corazón. Ele
 - **Formato:** Paperback, 66 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849268335X / 9788492683352
-- **Publicación original:** 2011-11-01
+- **Publicación original:** 1886
 - **Géneros:** [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Literatura rusa](/tags/literatura-rusa/), [Rusia](/tags/rusia/), [Filosofía](/tags/filosofia/), [Literatura](/tags/literatura/), [Siglo XIX](/tags/siglo-xix/), [Novela](/tags/novela/), [Ficción histórica](/tags/ficcion-historica/)
 - **Personajes:** Pakhom
 - **Lugares:** Russian Empire

@@ -48,7 +48,7 @@ En una Europa recorrida por el fantasma de los totalitarismos, Pereira, un perio
 - **Editorial:** Anagrama
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 1999-08-01
+- **Publicación original:** 1994
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura italiana](/tags/literatura-italiana/), [Ficción histórica](/tags/ficcion-historica/), [Portugal](/tags/portugal/), [Clásico](/tags/clasico/), [Italia](/tags/italia/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Histórico](/tags/historico/)
 - **Personajes:** Pereira, Francesco Monteiro Rossi, Marta (Pereira Maintains)
 - **Lugares:** Lisbon (Portugal), Portugal

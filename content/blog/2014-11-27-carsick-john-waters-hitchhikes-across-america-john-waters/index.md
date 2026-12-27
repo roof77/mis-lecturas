@@ -44,7 +44,7 @@ Before he leaves for this bizarre adventure, Waters fantasizes about the best an
 - **Formato:** Hardcover, 323 páginas
 - **Idioma:** English
 - **ISBN:** 0374298637 / 9780374298630
-- **Publicación original:** 2014-06-03
+- **Publicación original:** 2014
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Humor](/tags/humor/), [Viajes](/tags/viajes/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Comedia](/tags/comedia/), [Club de lectura](/tags/club-de-lectura/), [Queer](/tags/queer/)
 - **Nominaciones:** Grammy Award (2015)
 - **Ficha en Goodreads:** [Carsick: John Waters Hitchhikes Across America](https://www.goodreads.com/book/show/18490657-carsick)

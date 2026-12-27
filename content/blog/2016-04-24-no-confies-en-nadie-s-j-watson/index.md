@@ -49,7 +49,7 @@ Este es el angustioso mapa de los intentos de Christine por lograr que todo lo q
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 0307883027 / 9780307883025
-- **Publicación original:** 2011-11-01
+- **Publicación original:** 2011-10-01
 - **Géneros:** [Thriller](/tags/thriller/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Suspense](/tags/suspense/), [Crimen](/tags/crimen/), [Contemporaneo](/tags/contemporaneo/), [Thriller psicológico](/tags/thriller-psicologico/), [Adultos](/tags/adultos/)
 - **Personajes:** Ben, Christine Lucas, Dr. Nash, Clare
 - **Lugares:** Crouch End (United Kingdom)

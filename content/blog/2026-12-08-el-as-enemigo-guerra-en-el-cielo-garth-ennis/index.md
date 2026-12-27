@@ -40,7 +40,7 @@ Es el mejor en lo que hace... ¡Pero es el enemigo!
 - **Formato:** Paperback, 50 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8484318478 / 9788484318477
-- **Publicación original:** 2003-11-01
+- **Publicación original:** 2003-08-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción histórica](/tags/ficcion-historica/), [DC](/tags/dc/), [Guerra](/tags/guerra/), [Ficción militar](/tags/ficcion-militar/), [Ficción](/tags/ficcion/)
 - **Personajes:** Baron Hans Von Hammer
 - **Ficha en Goodreads:** [El As enemigo: Guerra en el cielo](https://www.goodreads.com/book/show/18659358-el-as-enemigo)

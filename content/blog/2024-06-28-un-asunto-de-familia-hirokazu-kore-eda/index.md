@@ -44,7 +44,7 @@ Así arranca esta preciosa novela de Hirokazu Kore-eda sobre una familia que, co
 - **Editorial:** Nocturna
 - **Formato:** Paperback, 232 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2019-06-01
+- **Publicación original:** 2018-05-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ásia](/tags/asia/)
 - **Personajes:** Osamu Shibata, Nobuyo Shibata, Shota Shibata, Yuri
 - **Ficha en Goodreads:** [Un asunto de familia](https://www.goodreads.com/book/show/46273171-un-asunto-de-familia)

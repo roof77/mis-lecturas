@@ -35,7 +35,7 @@ Meet the Bradleys, America's most dysfunctional family. Yes, even more dysfuncti
 - **Formato:** Paperback, 80 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1594971285 / 9781594971280
-- **Publicación original:** 2005-04-25
+- **Publicación original:** 2005
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Buddy y los Bradley, vol. 2: La tribu De Los Bradley](https://www.goodreads.com/book/show/514827.Buddy_y_los_Bradley_vol_2)
 

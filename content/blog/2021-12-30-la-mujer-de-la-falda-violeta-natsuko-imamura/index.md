@@ -55,7 +55,7 @@ EL MÁS IMPORTANTE EN JAPÓN
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417761721 / 9788417761721
-- **Publicación original:** 2020-08-31
+- **Publicación original:** 2019-06-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Ficción Literaria](/tags/ficcion-literaria/), [Ásia](/tags/asia/), [Misterio](/tags/misterio/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Lugares:** Japan
 - **Premios ganados:** Akutagawa Prize 芥川龍之介賞 (2019)

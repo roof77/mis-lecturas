@@ -37,7 +37,7 @@ Céleste Bompard es el objeto de deseo de todas las mujeres por su habilidad y d
 - **Formato:** Hardcover, 80 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415850816 / 9788415850816
-- **Publicación original:** 2015-05-01
+- **Publicación original:** 2015-01-14
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [La Isla de las Mujeres](https://www.goodreads.com/book/show/31700248-la-isla-de-las-mujeres)
 

@@ -50,7 +50,7 @@ Margaret Atwood recupera la historia quince años después de que Offred se aden
 - **Formato:** Paperback, 506 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498389496 / 9788498389494
-- **Publicación original:** 2019-09-01
+- **Publicación original:** 2019-09-10
 - **Géneros:** [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Feminismo](/tags/feminismo/), [Clásico](/tags/clasico/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/)
 - **Personajes:** Aunt Lydia, Agnes Jemima, Daisy
 - **Lugares:** Republic of Gilead, Toronto, Ontario (Canada)

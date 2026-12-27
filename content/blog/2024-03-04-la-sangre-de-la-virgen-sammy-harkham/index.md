@@ -42,7 +42,7 @@ California. 1971. Un joven ambicioso trata de abrirse camino en la industria del
 - **Formato:** Hardcover, 296 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419737070 / 9788419737076
-- **Publicación original:** 2023-04-10
+- **Publicación original:** 2023-05-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Películas](/tags/peliculas/), [Judaismo](/tags/judaismo/), [Terror](/tags/terror/)
 - **Nominaciones:** Los Angeles Times Book Prize (2023)
 - **Ficha en Goodreads:** [La sangre de la virgen](https://www.goodreads.com/book/show/125607047-la-sangre-de-la-virgen)

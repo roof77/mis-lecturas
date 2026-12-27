@@ -47,7 +47,7 @@ Igual que en las dos primeras partes de la serie -La piedra filosofal y La cáma
 - **Formato:** Paperback, 359 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478886559 / 9788478886555
-- **Publicación original:** 2001-01-01
+- **Publicación original:** 1999-07-08
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Aventuras](/tags/aventuras/), [Clásico](/tags/clasico/)
 - **Personajes:** Sirius Black, Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Rubeus Hagrid, Minerva McGonagall, Neville Longbottom, Fred Weasley
 - **Lugares:** Hogwarts School of Witchcraft and Wizardry (United Kingdom), Scotland, United Kingdom

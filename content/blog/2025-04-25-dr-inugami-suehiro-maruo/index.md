@@ -37,7 +37,7 @@ Una terrorífica y deliciosa historia del maestro Maruo. Una densa trama de sata
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484498050 / 9788484498056
-- **Publicación original:** 2005-10-30
+- **Publicación original:** 1994-08-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Dr. Inugami](https://www.goodreads.com/book/show/91824.Dr_Inugami)
 

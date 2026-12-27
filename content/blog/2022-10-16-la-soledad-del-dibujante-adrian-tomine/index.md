@@ -44,7 +44,7 @@ En esta ocasión el impecable estilo de Tomine se eleva a sus líneas más puras
 - **Editorial:** Sapristi
 - **Formato:** ebook, 166 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2020-09-17
+- **Publicación original:** 2020-07-21
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Humor](/tags/humor/), [Arte](/tags/arte/)
 - **Ficha en Goodreads:** [La soledad del dibujante](https://www.goodreads.com/book/show/55453071-la-soledad-del-dibujante)
 

@@ -37,7 +37,7 @@ Piso compartido es una novela de interior. Un relato costumbrista donde magia, m
 - **Formato:** Hardcover, 112 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412260414 / 9788412260410
-- **Publicación original:** 2021-04-01
+- **Publicación original:** 2018
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [Feminismo](/tags/feminismo/)
 - **Ficha en Goodreads:** [Piso compartido](https://www.goodreads.com/book/show/57818147-piso-compartido)
 

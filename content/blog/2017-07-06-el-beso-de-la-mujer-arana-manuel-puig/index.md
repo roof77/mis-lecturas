@@ -46,7 +46,7 @@ El beso de la mujer araña es una elegante y fascinante novela sobre el amor y l
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 0679755454 / 9780679755456
-- **Publicación original:** 1994-10-04
+- **Publicación original:** 1976
 - **Géneros:** [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Clásico](/tags/clasico/), [Queer](/tags/queer/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Literatura latinoamericana](/tags/literatura-latinoamericana/), [Colegio](/tags/colegio/)
 - **Personajes:** Valentín Arregui Paz, Luis Molina
 - **Lugares:** Argentina, Buenos Aires (Argentina)

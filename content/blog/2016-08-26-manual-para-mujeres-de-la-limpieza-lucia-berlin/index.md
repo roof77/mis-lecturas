@@ -46,7 +46,7 @@ Uno de los mejores libros del año según The New York Times, The Guardian, NPR 
 - **Formato:** Kindle Edition, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 842042160X / 9788420421605
-- **Publicación original:** 2016-03-17
+- **Publicación original:** 2015-04-01
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Mujeres](/tags/mujeres/), [Literatura](/tags/literatura/)
 - **Premios ganados:** California Book Award (2015), Premi Llibreter de narrativa (2016)
 - **Nominaciones:** 本屋大賞 (2020), Kirkus Prize (2015)

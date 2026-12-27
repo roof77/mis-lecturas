@@ -46,7 +46,7 @@ Navidad de 1884. El joven médico y aspirante a escritor Arthur Conan Doyle es i
 - **Formato:** Paperback, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791387641078
-- **Publicación original:** 2025-06-02
+- **Publicación original:** 1993-09-17
 - **Géneros:** [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Ficción histórica](/tags/ficcion-historica/), [Fantasía](/tags/fantasia/), [Thriller](/tags/thriller/), [Steampunk](/tags/steampunk/), [Histórico](/tags/historico/), [Crimen](/tags/crimen/)
 - **Nominaciones:** Edgar Award (1994)
 - **Ficha en Goodreads:** [La lista de los siete](https://www.goodreads.com/book/show/230878041-la-lista-de-los-siete)

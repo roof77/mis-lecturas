@@ -44,7 +44,7 @@ Diez narraciones ambientadas en Montana, un lugar semisalvaje, un paisaje frío 
 - **Formato:** Mass Market Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843396769X / 9788433967695
-- **Publicación original:** 2004-04-28
+- **Publicación original:** 1987
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Oeste](/tags/oeste/), [Contemporaneo](/tags/contemporaneo/), [Siglo XX](/tags/siglo-xx/)
 - **Ficha en Goodreads:** [Rock Springs](https://www.goodreads.com/book/show/92984.Rock_Springs)
 

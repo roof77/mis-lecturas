@@ -46,7 +46,7 @@ Shôya decide seguir viviendo para devolverle a Shôko la felicidad que le arreb
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494406469 / 9788494406461
-- **Publicación original:** 2015-06-26
+- **Publicación original:** 2014-03-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Shonen](/tags/shonen/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 3](https://www.goodreads.com/book/show/25825560-a-silent-voice-vol-3)
 

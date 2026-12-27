@@ -47,7 +47,7 @@ Escrita con un ritmo implacable, a medio camino entre la exuberancia tropical y 
 - **Formato:** Paperback, 359 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433976893 / 9788433976895
-- **Publicación original:** 2016-02-01
+- **Publicación original:** 1994
 - **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [Latino américa](/tags/latino-america/), [Literatura hispana](/tags/literatura-hispana/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Siglo XX](/tags/siglo-xx/), [Literatura latinoamericana](/tags/literatura-latinoamericana/), [Romance](/tags/romance/)
 - **Personajes:** Pedro Juan
 - **Lugares:** Havana (Cuba)

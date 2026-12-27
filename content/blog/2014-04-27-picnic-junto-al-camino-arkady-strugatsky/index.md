@@ -51,7 +51,7 @@ Los hermanos Strugatski -Arkadi, el mayor, filólogo especializado en lenguas or
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788466605151
-- **Publicación original:** 2001-07-01
+- **Publicación original:** 1972
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Rusia](/tags/rusia/), [Clásico](/tags/clasico/), [Distopía](/tags/distopia/), [Literatura rusa](/tags/literatura-rusa/), [Fantasía](/tags/fantasia/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Red Schuhart
 - **Lugares:** Russia

@@ -46,7 +46,7 @@ Dostoievski despliega toda su genialidad en una cartografía de pasiones y obses
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410180146 / 9788410180147
-- **Publicación original:** 2025-02-04
+- **Publicación original:** 1866-03-10
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Rusia](/tags/rusia/), [Literatura rusa](/tags/literatura-rusa/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Siglo XIX](/tags/siglo-xix/), [Filosofía](/tags/filosofia/), [Romance](/tags/romance/)
 - **Personajes:** Alexei Ivanovich, Polina Aleksandrovna
 - **Lugares:** Russia, Eastern Europe

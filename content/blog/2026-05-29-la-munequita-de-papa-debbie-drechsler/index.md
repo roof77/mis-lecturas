@@ -41,7 +41,7 @@ Una estremecedora historia de incesto magistralmente narrada por una de sus víc
 - **Formato:** Mass Market Paperback, 96 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478335943 / 9788478335947
-- **Publicación original:** 2004-11-25
+- **Publicación original:** 1996
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Feminismo](/tags/feminismo/), [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Mujeres](/tags/mujeres/), [Autobiografía](/tags/autobiografia/), [Arte](/tags/arte/)
 - **Ficha en Goodreads:** [La muñequita de papá](https://www.goodreads.com/book/show/2420469.La_mu_equita_de_pap_)
 

@@ -46,7 +46,7 @@ La fecha crucial se acerca. Cuando cumpla diecisiete años, Harry perderá el en
 - **Formato:** Hardcover, 638 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498381452 / 9788498381450
-- **Publicación original:** 2008-02-01
+- **Publicación original:** 2007-07-21
 - **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Aventuras](/tags/aventuras/), [Clásico](/tags/clasico/)
 - **Personajes:** Sirius Black, Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Rubeus Hagrid, Lord Voldemort, Minerva McGonagall, Neville Longbottom
 - **Lugares:** London, England, Hogwarts School of Witchcraft and Wizardry (United Kingdom), Pagford (United Kingdom)

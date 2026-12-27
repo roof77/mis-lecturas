@@ -37,7 +37,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 52 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478335218 / 9788478335213
-- **Publicación original:** 2003-04-24
+- **Publicación de esta edición:** 2003-04-24
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio a color, vol. 9: Persiguiendo a Lisa](https://www.goodreads.com/book/show/40224954-odio-a-color-vol-9)
 

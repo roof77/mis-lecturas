@@ -40,7 +40,7 @@ Collects Evil Eye #1-9 and a brand new colour chapter Doll Parts.
 - **Formato:** Paperback, 104 páginas
 - **Idioma:** English
 - **ISBN:** 1560974958 / 9781560974956
-- **Publicación original:** 2002-10-13
+- **Publicación original:** 2002-08-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Peculia](https://www.goodreads.com/book/show/808944.Peculia)
 

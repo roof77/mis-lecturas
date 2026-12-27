@@ -48,7 +48,7 @@ Crónica de un pájaro que da cuerda al mundo: El joven Tooru Okada, que acaba d
 - **Formato:** Paperback, 912 páginas
 - **Idioma:** Spanish
 - **ISBN:** 848383510X / 9788483835104
-- **Publicación original:** 2001-01-15
+- **Publicación original:** 1994-04-12
 - **Géneros:** [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Japón](/tags/japon/), [Fantasía](/tags/fantasia/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Misterio](/tags/misterio/)
 - **Personajes:** Toru Okada, Kumiko Okada, Noboru Wataya, Malta Kano, May Kasahara, Creta Kano, Tokutaro Mamiya, Nutmeg Akasaka, Cinnamon Akasaka, Boris Gromov
 - **Lugares:** Japan, Tokyo (Japan)

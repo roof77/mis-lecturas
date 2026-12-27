@@ -46,7 +46,7 @@ Ramiro, Gildo y Ángel, tres soldados republicanos de León, huyen en plena noch
 - **Formato:** Paperback, 153 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843224550X / 9788432245503
-- **Publicación original:** 1985-09-01
+- **Publicación original:** 1985
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Guerra civil española](/tags/guerra-civil-espanola/), [Guerra](/tags/guerra/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Literatura](/tags/literatura/)
 - **Ficha en Goodreads:** [Luna de lobos](https://www.goodreads.com/book/show/348018.Luna_de_lobos)
 

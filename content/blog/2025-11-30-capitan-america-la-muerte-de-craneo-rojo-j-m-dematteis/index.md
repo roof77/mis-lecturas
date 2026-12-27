@@ -39,7 +39,7 @@ Autores: J. M. DeMatteis, Bill Mantlo, Mike Carlin, Ron Frenz, Herb Trimpe, Paul
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490248451 / 9788490248454
-- **Publicación original:** 2014-08-01
+- **Publicación de esta edición:** 2014-08-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Capitán América: La muerte de Cráneo Rojo](https://www.goodreads.com/book/show/26853456-capit-n-am-rica)
 

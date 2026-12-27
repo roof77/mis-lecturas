@@ -47,7 +47,7 @@ En el campamento, tras disfrutar de una noche mágica en la playa, Nakami e Isak
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418788453 / 9788418788451
-- **Publicación original:** 2021-08-31
+- **Publicación original:** 2020-04-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Slice of life](/tags/slice-of-life/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Seinen manga](/tags/seinen-manga/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Insomniacs After School, Vol. 3](https://www.goodreads.com/book/show/58855360-insomniacs-after-school-vol-3)
 

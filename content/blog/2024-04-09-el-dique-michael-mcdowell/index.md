@@ -46,7 +46,7 @@ Mientras Perdido se recupera de la inundación, se propone la construcción de u
 - **Formato:** Mass Market Paperback, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419654914 / 9788419654915
-- **Publicación original:** 2024-02-21
+- **Publicación original:** 1983-02-01
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Ficción histórica](/tags/ficcion-historica/), [Gótico sureño](/tags/gotico-sureno/), [Histórico](/tags/historico/)
 - **Personajes:** Elinor Dammert, Mary-Love Caskey, Oscar Caskey, Sister Caskey, James Caskey, Grace Caskey, Zaddie Sapp, Ivey Sapp, Queenie Strickland, Early Haskew
 - **Lugares:** Perdido, Alabama (United States), Alabama (United States), The United States of America

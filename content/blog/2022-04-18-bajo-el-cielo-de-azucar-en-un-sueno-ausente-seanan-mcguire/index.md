@@ -44,7 +44,7 @@ La serie de Los Niños Descarriados ha recibido los premios Hugo, Nébula, Alex 
 - **Formato:** Hardcover, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8413626293 / 9788413626291
-- **Publicación original:** 2022-02-24
+- **Publicación de esta edición:** 2022-02-24
 - **Géneros:** [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Bajo el cielo de azúcar / En un sueño ausente](https://www.goodreads.com/book/show/60187916-bajo-el-cielo-de-az-car-en-un-sue-o-ausente)
 

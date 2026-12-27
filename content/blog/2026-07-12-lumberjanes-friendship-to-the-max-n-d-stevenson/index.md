@@ -46,7 +46,7 @@ Diane suddenly becomes important as she and Jen ban together with the regular ca
 - **Formato:** Kindle Edition, 27 páginas
 - **Idioma:** English
 - **ISBN:** 1613986920 / 9781613986929
-- **Publicación original:** 2016-12-14
+- **Publicación original:** 2014-10-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Aventuras](/tags/aventuras/)
 - **Ficha en Goodreads:** [Lumberjanes: Friendship to the Max](https://www.goodreads.com/book/show/25233413-lumberjanes)
 

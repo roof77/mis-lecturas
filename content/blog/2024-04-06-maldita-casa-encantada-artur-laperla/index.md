@@ -38,7 +38,7 @@ Angélica debe encontrar a su mascota en el interior de una escalofriante mansi�
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494785281 / 9788494785283
-- **Publicación original:** 2019-05-30
+- **Publicación de esta edición:** 2019-05-30
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Maldita casa encantada](https://www.goodreads.com/book/show/43216634-maldita-casa-encantada)
 

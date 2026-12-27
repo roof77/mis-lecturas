@@ -47,7 +47,7 @@ In this collection of short stories, originally published in 1974, Grace Paley "
 - **Formato:** Hardcover, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433930249 / 9788433930248
-- **Publicación original:** 1983-01-01
+- **Publicación original:** 1974
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Mujeres](/tags/mujeres/), [EEUU](/tags/eeuu/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Nueva York](/tags/nueva-york/), [Autoras](/tags/autoras/)
 - **Premios ganados:** National Book Award Finalist (1975)
 - **Ficha en Goodreads:** [Enormes cambios de último minuto](https://www.goodreads.com/book/show/1132694.Enormes_cambios_de_ltimo_minuto)

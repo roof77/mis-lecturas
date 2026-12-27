@@ -45,7 +45,7 @@ Robby y sus amigos solo quieren descargarse algo de porno un viernes por la noch
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412822129 / 9788412822120
-- **Publicación original:** 2024-09-09
+- **Publicación original:** 2020-03-01
 - **Géneros:** [Terror](/tags/terror/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Paranormal](/tags/paranormal/), [Relatos](/tags/relatos/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Oscuro](/tags/oscuro/), [Fantasmas](/tags/fantasmas/)
 - **Ficha en Goodreads:** [La cinta Duncan](https://www.goodreads.com/book/show/218507754-la-cinta-duncan)
 

@@ -42,7 +42,7 @@ En 1980, Hunter S. Thompson recibe una propuesta de una revista desconocida, lla
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416358990 / 9788416358991
-- **Publicación original:** 2016-04-01
+- **Publicación original:** 1983-11-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Viajes](/tags/viajes/), [Periodismo](/tags/periodismo/), [Humor](/tags/humor/), [Arte](/tags/arte/), [Novela](/tags/novela/), [Negocios](/tags/negocios/), [Clásico](/tags/clasico/)
 - **Lugares:** Honolulu, Hawaii (United States), Kona, Hawaii (United States)
 - **Ficha en Goodreads:** [La maldición de Lono](https://www.goodreads.com/book/show/29914913-la-maldici-n-de-lono)

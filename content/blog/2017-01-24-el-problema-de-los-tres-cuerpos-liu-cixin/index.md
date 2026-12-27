@@ -50,7 +50,7 @@ El público y la crítica de los cinco continentes se rinden ante esta obra maes
 - **Formato:** ebook, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490695288 / 9788490695289
-- **Publicación original:** 2016-09-06
+- **Publicación original:** 2006-05-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [China](/tags/china/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Extraterrestres](/tags/extraterrestres/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Ye Zhetai, Shao Lin, Ye Wenxue, Lei Zhicheng, Yang Weining, Wang Miao, Shen Yufei, Wei Cheng, Pan Han, Sha Ruishan
 - **Lugares:** China, Beijing (China), Panama Canal (Panama)

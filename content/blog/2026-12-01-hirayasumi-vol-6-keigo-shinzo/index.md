@@ -50,7 +50,7 @@ Llega el resplandeciente inicio de verano viviendo en una casa familiar en la qu
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410223201 / 9788410223202
-- **Publicación original:** 2024-04-28
+- **Publicación original:** 2023-08-30
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 6](https://www.goodreads.com/book/show/212192261-hirayasumi-vol-6)
 

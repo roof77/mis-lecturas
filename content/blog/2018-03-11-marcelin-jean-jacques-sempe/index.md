@@ -40,7 +40,7 @@ Marcelín es un niño como cualquier otro, pero padece una curiosa molestia: se 
 - **Formato:** Hardcover, 127 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416290741 / 9788416290741
-- **Publicación original:** 2016-03-01
+- **Publicación original:** 1969
 - **Géneros:** [Francia](/tags/francia/), [Niños](/tags/ninos/), [Ficción](/tags/ficcion/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Idiomas](/tags/idiomas/), [Literatura francesa](/tags/literatura-francesa/)
 - **Ficha en Goodreads:** [Marcelín](https://www.goodreads.com/book/show/29769609-marcel-n)
 

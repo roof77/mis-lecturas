@@ -52,7 +52,7 @@ Mellick ha sido galardonado con el premio Wonderland de bizarro, y en 2013 el di
 - **Formato:** Paperback, 254 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788494518102
-- **Publicación original:** 2016-03-11
+- **Publicación original:** 2013-06-01
 - **Géneros:** [Terror](/tags/terror/), [Bizarro](/tags/bizarro/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Ficción extraña](/tags/ficcion-extrana/), [EEUU](/tags/eeuu/), [Fantasía oscura](/tags/fantasia-oscura/), [Gótico](/tags/gotico/)
 - **Ficha en Goodreads:** [La casa de arenas movedizas](https://www.goodreads.com/book/show/29505093-la-casa-de-arenas-movedizas)
 

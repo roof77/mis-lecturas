@@ -47,7 +47,7 @@ Kôichi Toki es un oficinista del montón de 29 años que está a punto de ser p
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494231715 / 9788494231711
-- **Publicación original:** 2014-06-24
+- **Publicación original:** 2009-02-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Seinen manga](/tags/seinen-manga/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Novela gráfica](/tags/novela-grafica/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [Cibercafé a la deriva, vol. 1](https://www.goodreads.com/book/show/25038818-cibercaf-a-la-deriva-vol-1)
 

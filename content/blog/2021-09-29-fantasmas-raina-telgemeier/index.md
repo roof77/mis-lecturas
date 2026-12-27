@@ -42,7 +42,7 @@ Catrina y su familia se mudan a la costa norte de California porque la hermana d
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1338133683 / 9781338133684
-- **Publicación original:** 2017-01-31
+- **Publicación original:** 2016-09-13
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasmas](/tags/fantasmas/), [Niños](/tags/ninos/), [Paranormal](/tags/paranormal/), [Familia](/tags/familia/)
 - **Lugares:** Bahía De La Luna, California (United States)
 - **Premios ganados:** Pennsylvania Young Readers' Choice Award (2018), Will Eisner Comic Industry Awards (2017), DCLA SLS Three Stars Book Award (2017)

@@ -46,7 +46,7 @@ Shôko Nishimiya es una chica sorda que después de varios años se reencuentra 
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494429639 / 9788494429637
-- **Publicación original:** 2015-08-25
+- **Publicación original:** 2014-06-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Shonen](/tags/shonen/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 4](https://www.goodreads.com/book/show/26213996-a-silent-voice-vol-4)
 

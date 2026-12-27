@@ -47,7 +47,7 @@ Samanta Schweblin ha escrito un relato extraordinario e hipnótico, urgente y pe
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788439729488
-- **Publicación original:** 2015-02-01
+- **Publicación original:** 2014-10-02
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/), [Novella](/tags/novella/), [Contemporaneo](/tags/contemporaneo/), [Misterio](/tags/misterio/), [Literatura hispana](/tags/literatura-hispana/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** Shirley Jackson Award (2017), Tähtifantasia Award (2019), Premio Tigre Juan (2015), The Rooster -- The Morning News Tournament of Books (2018)
 - **Nominaciones:** Warwick Prize for Women in Translation (2017), International Booker Prize (2017)

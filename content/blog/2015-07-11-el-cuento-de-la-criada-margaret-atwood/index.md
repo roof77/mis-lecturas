@@ -50,7 +50,7 @@ En el estado de Gilead, donde tras una hecatombe nuclear la población ha visto 
 - **Formato:** Paperback, 480 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8402420966 / 9788402420961
-- **Publicación original:** 2008-10-15
+- **Publicación original:** 1985-04-17
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Feminismo](/tags/feminismo/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Literatura](/tags/literatura/)
 - **Personajes:** The Commander, Offred, Serena Joy, Ofglen, Moira, Aunt Lydia, Nick (The Handmaid's Tale), Janine (The Handmaid's Tale)
 - **Lugares:** Republic of Gilead, The United States of America, Bangor, Maine (United States)

@@ -93,7 +93,7 @@ Un volumen temático que incluye dieciséis historias, la mayoría premiadas con
 - **Formato:** Paperback, 318 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416637393 / 9788416637393
-- **Publicación original:** 2017-06-01
+- **Publicación de esta edición:** 2017-06-01
 - **Géneros:** [Terror](/tags/terror/), [Literatura hispana](/tags/literatura-hispana/), [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/)
 - **Premios ganados:** Premio Guillermo de Baskerville (2017)
 - **Ficha en Goodreads:** [Dark Fantasies. Antología de fantasía oscura, terror y horror internacional](https://www.goodreads.com/book/show/35226108-dark-fantasies-antolog-a-de-fantas-a-oscura-terror-y-horror-internacio)

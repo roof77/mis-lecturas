@@ -42,7 +42,7 @@ Noah Van Sciver (New Jersey, 1984) empezó a llamar la atención de los lectores
 - **Formato:** Paperback, 124 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416400970 / 9788416400973
-- **Publicación original:** 2018-03-22
+- **Publicación original:** 2015-03-24
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/), [Slice of life](/tags/slice-of-life/)
 - **Ficha en Goodreads:** [Saint Cole](https://www.goodreads.com/book/show/41728561-saint-cole)
 

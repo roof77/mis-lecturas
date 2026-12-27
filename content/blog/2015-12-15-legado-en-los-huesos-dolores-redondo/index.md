@@ -44,7 +44,7 @@ El juicio contra el padrastro de la joven Johana Márquez está a punto de comen
 - **Formato:** Paperback, 560 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423347451 / 9788423347452
-- **Publicación original:** 2013-11-19
+- **Publicación original:** 2013
 - **Géneros:** [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Suspense](/tags/suspense/), [Fantasía](/tags/fantasia/)
 - **Personajes:** Amaia Salazar
 - **Nominaciones:** CWA International Dagger (2017)

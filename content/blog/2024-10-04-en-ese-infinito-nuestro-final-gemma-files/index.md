@@ -47,7 +47,7 @@ Esta obra ganó el premio Bram Stoker a mejor antología de 2021.
 - **Formato:** Paperback, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412822102 / 9788412822106
-- **Publicación original:** 2024-01-01
+- **Publicación original:** 2021-02-15
 - **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Ficción extraña](/tags/ficcion-extrana/), [Antología](/tags/antologia/), [Colecciones](/tags/colecciones/), [Fantasía](/tags/fantasia/), [Oscuro](/tags/oscuro/), [Sobrenatural](/tags/sobrenatural/)
 - **Premios ganados:** Bram Stoker Award (2021)
 - **Ficha en Goodreads:** [En ese infinito, nuestro final](https://www.goodreads.com/book/show/215365815-en-ese-infinito-nuestro-final)

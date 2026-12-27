@@ -45,9 +45,9 @@ Ambientada en el convulso Dublín durante los años posteriores a la guerra civi
 - **Formato:** Paperback, 252 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493544884 / 9788493544881
-- **Publicación original:** 2007-11-01
+- **Publicación original:** 1925
 - **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Espionaje](/tags/espionaje/), [Guerra](/tags/guerra/), [Novela](/tags/novela/)
-- **Premios ganados:** James Tait Black Memorial Prize (-1420041600000)
+- **Premios ganados:** James Tait Black Memorial Prize (1925)
 - **Ficha en Goodreads:** [El delator](https://www.goodreads.com/book/show/3718548-el-delator)
 
 ## Mi lectura

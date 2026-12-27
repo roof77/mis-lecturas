@@ -47,7 +47,7 @@ Mientras se divierten y asustan en la gran ciudad, ¡Haida no puede esconder má
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410223074 / 9788410223073
-- **Publicación original:** 2024-03-25
+- **Publicación original:** 2023-06-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Slice of life](/tags/slice-of-life/), [Jovenes adultos](/tags/jovenes-adultos/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Adolescencia](/tags/adolescencia/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 13](https://www.goodreads.com/book/show/210228585-insomniacs-after-school-vol-13)
 

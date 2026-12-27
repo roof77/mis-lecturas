@@ -54,7 +54,7 @@ Deseemos suerte a Jack, y recuerda que, como en este cuento para ñinos grandes,
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439721951 / 9788439721956
-- **Publicación original:** 2009-09-30
+- **Publicación original:** 2007
 - **Géneros:** [Fantasía](/tags/fantasia/), [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Steampunk](/tags/steampunk/), [Jovenes adultos](/tags/jovenes-adultos/), [Francia](/tags/francia/), [Realismo mágico](/tags/realismo-magico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura francesa](/tags/literatura-francesa/)
 - **Ficha en Goodreads:** [La mecánica del corazón](https://www.goodreads.com/book/show/6713167-la-mec-nica-del-coraz-n)
 

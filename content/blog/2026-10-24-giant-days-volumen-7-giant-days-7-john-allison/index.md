@@ -47,7 +47,7 @@ La divertida traducción corre a cargo de Inma S. Andreu, quien ha trabajado has
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058605 / 9788417058609
-- **Publicación original:** 2020-06-25
+- **Publicación original:** 2018-03-27
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Dean Thompson, Ingrid Oesterle
 - **Lugares:** Sheffield, Yorkshire, England

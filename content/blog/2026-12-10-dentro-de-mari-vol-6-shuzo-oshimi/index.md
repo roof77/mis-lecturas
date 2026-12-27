@@ -48,7 +48,7 @@ Cuando me parece que ya no puedo más, recupero un recuerdo de su pasado... El p
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387506650
-- **Publicación original:** 2025-03-27
+- **Publicación original:** 2015-08-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Drama](/tags/drama/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Queer](/tags/queer/), [Japón](/tags/japon/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 6](https://www.goodreads.com/book/show/233048854-dentro-de-mari-6)
 

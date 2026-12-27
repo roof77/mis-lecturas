@@ -34,7 +34,7 @@ En La vida cotidiana del dibujante under­ground, centrado en sus andanzas en la
 - **Formato:** Kindle Edition, 326 páginas
 - **Idioma:** Catalan; Valencian
 - **ISBN:** 8433939548 / 9788433939548
-- **Publicación original:** 2018-06-20
+- **Publicación original:** 2018-06-01
 - **Ficha en Goodreads:** [Sevilla y la Casita de las Pirañas](https://www.goodreads.com/book/show/41882221-sevilla-y-la-casita-de-las-pira-as)
 
 ## Mi lectura

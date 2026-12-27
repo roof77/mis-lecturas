@@ -47,7 +47,7 @@ Carmen Martín Gaite ha rescatado el vigor, la riqueza y la naturalidad expresiv
 - **Formato:** Paperback, 694 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490651930 / 9788490651933
-- **Publicación original:** 2016-04-06
+- **Publicación original:** 1847-10-19
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Gótico](/tags/gotico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Histórico](/tags/historico/), [Colegio](/tags/colegio/), [Literatura clásica](/tags/literatura-clasica/)
 - **Personajes:** Jane Eyre, Grace Poole, Blanche Ingram, Adèle Varens, St. John Rivers, Helen Burns, Richard Mason, Diana Rivers, Mary Rivers, Maria Temple
 - **Lugares:** Thornfield Hall (United Kingdom), England, United Kingdom

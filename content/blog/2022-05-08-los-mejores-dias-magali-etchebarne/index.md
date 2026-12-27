@@ -38,7 +38,7 @@ Desde su publicación en Argentina, Los mejores días ha pasado de ser un secret
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494983709 / 9788494983702
-- **Publicación original:** 2019-03-01
+- **Publicación de esta edición:** 2019-03-01
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Los mejores días](https://www.goodreads.com/book/show/44581187-los-mejores-d-as)
 

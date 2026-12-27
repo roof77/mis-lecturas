@@ -48,7 +48,7 @@ Tengo dieciséis años y estudio en un exclusivo internado americano, la Brangwy
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408009273 / 9788408009276
-- **Publicación original:** 2012-10-01
+- **Publicación original:** 2002
 - **Géneros:** [Terror](/tags/terror/), [Jovenes adultos](/tags/jovenes-adultos/), [Vampiros](/tags/vampiros/), [Gótico](/tags/gotico/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Dark Academia](/tags/dark-academia/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [LGTBIQ+](/tags/lgtbiq/)
 - **Personajes:** Ernessa Bloch
 - **Ficha en Goodreads:** [Diario de una mariposa nocturna](https://www.goodreads.com/book/show/16116506-diario-de-una-mariposa-nocturna)

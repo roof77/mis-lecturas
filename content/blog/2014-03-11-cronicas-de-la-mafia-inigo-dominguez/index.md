@@ -38,7 +38,7 @@ Este libro es el resultado natural de ambas pasiones. Por un lado, contiene vein
 - **Formato:** Paperback, 431 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416001057 / 9788416001057
-- **Publicación original:** 2014-01-27
+- **Publicación original:** 2014-01-23
 - **Géneros:** [Historia](/tags/historia/), [No Ficción](/tags/no-ficcion/)
 - **Ficha en Goodreads:** [Crónicas de la Mafia](https://www.goodreads.com/book/show/20627474-cr-nicas-de-la-mafia)
 

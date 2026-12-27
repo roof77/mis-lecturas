@@ -40,7 +40,7 @@ Esta tercera edición incluye un prólogo de Javier Castañeda de la Torre, que 
 - **Formato:** Paperback, 212 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494642251 / 9788494642258
-- **Publicación original:** 2017-03-01
+- **Publicación de esta edición:** 2017-03-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [Feminismo](/tags/feminismo/)
 - **Premios ganados:** Premio Ignotus (2018)
 - **Ficha en Goodreads:** [36](https://www.goodreads.com/book/show/34600079-36)

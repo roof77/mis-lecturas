@@ -47,7 +47,7 @@ Por otra parte, en las montañas, el rey de una mina de enanos decide enviar a s
 - **Formato:** Mass Market Paperback, 395 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8497931866 / 9788497931861
-- **Publicación original:** 2004-01-07
+- **Publicación original:** 1989-08-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Dragones](/tags/dragones/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/), [Alta fantasía](/tags/alta-fantasia/), [Sátira](/tags/satira/)
 - **Personajes:** Nobby Nobbs, Carrot Ironfoundersson, Sam Vimes, Cut Me Own Throat Dibbler, Havelock Vetinari, Sybil Deidre Olgivanna Ramkin, DEATH, The Librarian, Lupine Wonse, Fred Colon
 - **Lugares:** Ankh-Morpork, Discworld

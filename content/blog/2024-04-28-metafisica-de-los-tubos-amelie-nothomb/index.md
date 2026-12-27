@@ -44,7 +44,7 @@ Esta novela narra los primeros años de la vida de una niña obsesionada por el 
 - **Formato:** Hardcover, 144 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433969536 / 9788433969538
-- **Publicación original:** 2001-12-01
+- **Publicación original:** 2000
 - **Géneros:** [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Novela](/tags/novela/), [Literatura francesa](/tags/literatura-francesa/), [Bélgica](/tags/belgica/), [Literatura](/tags/literatura/)
 - **Premios ganados:** Premio San Clemente (2003)
 - **Ficha en Goodreads:** [Metafísica de los tubos](https://www.goodreads.com/book/show/71530.Metaf_sica_de_los_tubos)

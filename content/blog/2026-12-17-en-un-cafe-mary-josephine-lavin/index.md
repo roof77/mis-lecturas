@@ -49,7 +49,7 @@ En la senda de Chéjov unas veces, de Katherine Mansfield otras —y anticipando
 - **Formato:** Paperback, 424 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8416544670 / 9788416544677
-- **Publicación original:** 2018-02-01
+- **Publicación original:** 1985
 - **Géneros:** [Relatos](/tags/relatos/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [En un café](https://www.goodreads.com/book/show/38352636-en-un-caf)
 

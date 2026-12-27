@@ -43,7 +43,7 @@ Burt sólo tiene ocho años, pero su pequeño corazón ya ha conocido grandes se
 - **Formato:** Hardcover, 200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494167642 / 9788494167645
-- **Publicación original:** 2013-10-01
+- **Publicación original:** 1981
 - **Géneros:** [Ficción](/tags/ficcion/), [Salud mentál](/tags/salud-mental/), [Enfermedad mentál](/tags/enfermedad-mental/), [Psicología](/tags/psicologia/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Club de lectura](/tags/club-de-lectura/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [Cuando yo tenía cinco años, me maté](https://www.goodreads.com/book/show/18751723-cuando-yo-ten-a-cinco-a-os-me-mat)
 

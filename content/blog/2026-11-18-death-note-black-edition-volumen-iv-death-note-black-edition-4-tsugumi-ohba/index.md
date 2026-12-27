@@ -46,7 +46,7 @@ La Yotsuba, una empresa que se ha hecho con el cuaderno asesino, lo está usando
 - **Formato:** Paperback, 408 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 846791212X / 9788467912128
-- **Publicación original:** 2013-07-26
+- **Publicación original:** 2003
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Jovenes adultos](/tags/jovenes-adultos/)
 - **Ficha en Goodreads:** [Death Note: Black Edition, Volumen IV (Death Note: Black Edition, #4)](https://www.goodreads.com/book/show/18633690-death-note)
 

@@ -51,7 +51,7 @@ El universo literario de Karin Tidbeck revela una de las voces más originales s
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788493937980
-- **Publicación original:** 2014-03-10
+- **Publicación original:** 2012-06-27
 - **Géneros:** [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Terror](/tags/terror/), [Realismo mágico](/tags/realismo-magico/), [Ficción extraña](/tags/ficcion-extrana/), [Ficción especulativa](/tags/ficcion-especulativa/), [Suecia](/tags/suecia/), [Colección de relatos](/tags/coleccion-de-relatos/)
 - **Premios ganados:** IAFA William L. Crawford Fantasy Award (2013)
 - **Nominaciones:** World Fantasy Award (2013), James Tiptree Jr. Award (2012)

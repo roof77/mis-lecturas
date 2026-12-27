@@ -51,7 +51,7 @@ Un texto lúcido y estremecedor. Una crítica social extraordinaria y una encend
 - **Formato:** Paperback, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494426397 / 9788494426391
-- **Publicación original:** 2016-06-13
+- **Publicación original:** 1903
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Clásico](/tags/clasico/), [Sociología](/tags/sociologia/), [Política](/tags/politica/), [Londres](/tags/londres/), [Periodismo](/tags/periodismo/), [Viajes](/tags/viajes/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/)
 - **Personajes:** Jack London
 - **Lugares:** London, England

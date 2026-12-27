@@ -48,7 +48,7 @@ En este ensayo controvertido, tan minucioso como iluminador, la socióloga Orna 
 - **Formato:** Kindle Edition, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416709122 / 9788416709120
-- **Publicación original:** 2016-09-08
+- **Publicación original:** 2016-02-04
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Paternidad](/tags/paternidad/), [Sociología](/tags/sociologia/), [Psicología](/tags/psicologia/), [Mujeres](/tags/mujeres/), [Autoayuda](/tags/autoayuda/), [Género](/tags/genero/)
 - **Ficha en Goodreads:** [Madres arrepentidas: Una mirada radical a la maternidad y sus falacias sociales](https://www.goodreads.com/book/show/31847321-madres-arrepentidas)
 

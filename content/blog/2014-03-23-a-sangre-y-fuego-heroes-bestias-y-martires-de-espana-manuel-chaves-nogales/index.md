@@ -44,7 +44,7 @@ Los relatos que componen este libro están considerados por muchos como lo mejor
 - **Formato:** Paperback, 316 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841562557X / 9788415625575
-- **Publicación original:** 2013-07-13
+- **Publicación original:** 1937
 - **Géneros:** [Historia](/tags/historia/), [No Ficción](/tags/no-ficcion/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Guerra](/tags/guerra/), [Histórico](/tags/historico/), [Relatos](/tags/relatos/), [Periodismo](/tags/periodismo/), [Guerra civil española](/tags/guerra-civil-espanola/), [Política](/tags/politica/)
 - **Ficha en Goodreads:** [A sangre y fuego: Héroes, bestias y mártires de España](https://www.goodreads.com/book/show/33852769-a-sangre-y-fuego)
 

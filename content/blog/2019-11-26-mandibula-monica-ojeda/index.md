@@ -45,7 +45,7 @@ Una adolescente fanática del horror y de las "creepypastas" (historias de terro
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415934491 / 9788415934493
-- **Publicación original:** 2018-03-12
+- **Publicación original:** 2018-01-31
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Contemporaneo](/tags/contemporaneo/), [Dark Academia](/tags/dark-academia/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/)
 - **Lugares:** Guayaquil (Ecuador), Ecuador
 - **Premios ganados:** National Book Award Finalist (2022)

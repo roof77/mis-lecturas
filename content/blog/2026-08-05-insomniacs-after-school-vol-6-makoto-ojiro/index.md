@@ -48,7 +48,7 @@ Ahora que Isaki y Ganta se han quedado solos, el tiempo parece remansarse en est
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418788976 / 9788418788970
-- **Publicación original:** 2022-02-24
+- **Publicación original:** 2021-04-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Coming of age](/tags/coming-of-age/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 6](https://www.goodreads.com/book/show/60421347-insomniacs-after-school-vol-6)
 

@@ -51,7 +51,7 @@ Obra maestra de la «madre de la novela de detectives», Anna Katharine Green, c
 - **Formato:** Hardcover, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493897299 / 9788493897291
-- **Publicación original:** 2014-10-01
+- **Publicación original:** 1897
 - **Géneros:** [Misterio](/tags/misterio/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Siglo XIX](/tags/siglo-xix/), [Detectives](/tags/detectives/)
 - **Personajes:** Ebenezer Gryce, Amelia Butterworth, Silas Van Burnam, Franklin Van Burnam, Howard Van Burnam, Caroline Van Burnam, Isabella Van Burnam, Mrs. Boppert, Louise Van Burnam
 - **Lugares:** New York City, New York (United States)

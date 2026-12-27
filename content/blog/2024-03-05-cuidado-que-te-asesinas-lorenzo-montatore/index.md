@@ -47,7 +47,7 @@ Una movida considerable.
 - **Formato:** Paperback, 104 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416400946 / 9788416400942
-- **Publicación original:** 2018-02-22
+- **Publicación original:** 2018
 - **Géneros:** [Comics](/tags/comics/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [¡Cuidado, que te asesinas!](https://www.goodreads.com/book/show/38937406-cuidado-que-te-asesinas)
 

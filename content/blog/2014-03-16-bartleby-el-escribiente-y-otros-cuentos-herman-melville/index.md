@@ -43,6 +43,7 @@ The tale is one of the final works of fiction published by Melville before, slip
 - **Formato:** Paperback
 - **Idioma:** Spanish
 - **ISBN:** 8477022844 / 9788477022848
+- **Publicación original:** 1853-12-01
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Siglo XIX](/tags/siglo-xix/), [Colegio](/tags/colegio/), [Novella](/tags/novella/)
 - **Personajes:** Bartleby, Ginger Nut, Turkey, Nippers
 - **Lugares:** New York City, New York (United States)

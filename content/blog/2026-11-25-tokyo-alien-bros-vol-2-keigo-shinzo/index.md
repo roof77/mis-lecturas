@@ -45,7 +45,7 @@ Sin embargo, para que el plan dé comienzo, Natsutarô, el torpe hermano mayor, 
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Castillian; Spanish
 - **ISBN:** 9791387831233
-- **Publicación original:** 2026-06-25
+- **Publicación original:** 2016-07-07
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Ciencia ficción](/tags/ciencia-ficcion/), [Slice of life](/tags/slice-of-life/), [Seinen manga](/tags/seinen-manga/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Tokyo Alien Bros., Vol. 2](https://www.goodreads.com/book/show/214151567-tokyo-alien-bros-vol-2)
 

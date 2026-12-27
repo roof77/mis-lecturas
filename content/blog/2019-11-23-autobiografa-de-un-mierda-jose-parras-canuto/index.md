@@ -34,7 +34,7 @@ Todas las experiencias que llevaron al protagonista, un amante de la cultura und
 - **Formato:** Paperback, 282 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1074342860 / 9781074342869
-- **Publicación original:** 2019-07-20
+- **Publicación de esta edición:** 2019-07-20
 - **Ficha en Goodreads:** [Autobiograf�a de un mierda](https://www.goodreads.com/book/show/52529097-autobiograf-a-de-un-mierda)
 
 ## Mi lectura

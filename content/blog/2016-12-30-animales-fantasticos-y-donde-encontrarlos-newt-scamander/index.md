@@ -48,7 +48,7 @@ Lo que se origine de la venta de este libro se destinará a Comic Relief, lo que
 - **Formato:** Paperback, 90 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478887245 / 9788478887248
-- **Publicación original:** 2001-10-01
+- **Publicación original:** 2001-03-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Harry Potter](/tags/harry-potter/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Relatos](/tags/relatos/), [Dragones](/tags/dragones/)
 - **Personajes:** Ron Weasley, Newt Scamander, Albus Dumbledore, Harry Potter, Hermione Granger
 - **Ficha en Goodreads:** [Animales fantásticos y dónde encontrarlos](https://www.goodreads.com/book/show/2490849.Animales_fant_sticos_y_d_nde_encontrarlos)

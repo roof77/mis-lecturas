@@ -49,7 +49,7 @@ Daryl Gregory entrega una ambiciosa, memorable y divertidísima historia familia
 - **Formato:** Hardcover, 552 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417059520 / 9788417059521
-- **Publicación original:** 2018-03-07
+- **Publicación original:** 2017-06-27
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Paranormal](/tags/paranormal/), [Realismo mágico](/tags/realismo-magico/), [Adultos](/tags/adultos/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** Nebula Award (2017), Locus Award (2018), World Fantasy Award (2018)
 - **Ficha en Goodreads:** [La extraordinaria familia Telemacus](https://www.goodreads.com/book/show/39084706-la-extraordinaria-familia-telemacus)

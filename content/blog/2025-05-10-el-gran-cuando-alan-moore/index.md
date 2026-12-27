@@ -46,7 +46,7 @@ El esperado retorno de Alan Moore a la novela, una oda a Londres y un tour de fo
 - **Formato:** Kindle Edition, 387 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791387690014
-- **Publicación original:** 2025-02-27
+- **Publicación original:** 2024-10-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía urbana](/tags/fantasia-urbana/), [Londres](/tags/londres/), [Libros sobre libros](/tags/libros-sobre-libros/), [Histórico](/tags/historico/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Ficha en Goodreads:** [El Gran Cuando](https://www.goodreads.com/book/show/228564741-el-gran-cuando)
 

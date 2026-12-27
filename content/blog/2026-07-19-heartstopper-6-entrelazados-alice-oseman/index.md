@@ -51,7 +51,7 @@ Todo el mundo en el colegio conoce a Nick y Charlie. Todo el mundo sabe que esta
 - **Formato:** Paperback, 448 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408323075 / 9788408323075
-- **Publicación original:** 2026-07-15
+- **Publicación original:** 2026-07-02
 - **Géneros:** [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Gay](/tags/gay/), [Salud mentál](/tags/salud-mental/)
 - **Ficha en Goodreads:** [Heartstopper 6. Entrelazados](https://www.goodreads.com/book/show/251710663-heartstopper-6-entrelazados)
 

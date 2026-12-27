@@ -50,7 +50,7 @@ Collects Marvel Knights Spider-Man #1-12
 - **Formato:** Hardcover, 312 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491670076 / 9788491670070
-- **Publicación original:** 2017-06-21
+- **Publicación original:** 2004
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Spiderman](/tags/spiderman/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Jovenes adultos](/tags/jovenes-adultos/)
 - **Ficha en Goodreads:** [Spiderman: Entre los muertos](https://www.goodreads.com/book/show/38730536-spiderman)
 

@@ -46,7 +46,7 @@ Una tarde de primavera, el Diablo sale de las sombras hacia Moscú arrastrando e
 - **Formato:** Paperback, 560 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419311057 / 9788419311054
-- **Publicación original:** 2022-05-16
+- **Publicación original:** 1967
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Rusia](/tags/rusia/), [Literatura rusa](/tags/literatura-rusa/), [Realismo mágico](/tags/realismo-magico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Ficción histórica](/tags/ficcion-historica/)
 - **Personajes:** Lucifer, Pontius Pilate, Behemot, Master, Margarita Nicolaevna, Ivan Nikolayevich Ponyryov, Yeshua Ha-Nozri, Mikhail Alexandrovich Berlioz, Hella (The Master and Margarita), Stephan Bogdanovich Likhodeyev
 - **Lugares:** Moscow (Russian Federation), Russia, Jerusalem (Israel)

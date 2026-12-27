@@ -54,7 +54,7 @@ Esta edición cuenta con un posfacio a cargo de Cristina Jurado y varios detalle
 - **Formato:** Paperback, 165 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412319664 / 9788412319668
-- **Publicación original:** 2021-06-01
+- **Publicación original:** 2019-02-19
 - **Géneros:** [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Steampunk](/tags/steampunk/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Fantasía urbana](/tags/fantasia-urbana/), [Ucronía](/tags/ucronia/)
 - **Nominaciones:** Hugo Award (2020), Nebula Award (2019), Locus Award (2020), Mythopoeic Fantasy Award (2020), Ignyte Award (2020)
 - **Ficha en Goodreads:** [La maldición del tranvía 015](https://www.goodreads.com/book/show/58111092-la-maldici-n-del-tranv-a-015)

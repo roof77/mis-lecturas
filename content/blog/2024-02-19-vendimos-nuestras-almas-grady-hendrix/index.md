@@ -49,7 +49,7 @@ Kris se lanza a la carretera con la esperanza de reunir a Dürt Würk y enfrenta
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445014897 / 9788445014899
-- **Publicación original:** 2024-01-17
+- **Publicación original:** 2018-09-18
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Música](/tags/musica/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/), [Sobrenatural](/tags/sobrenatural/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** Locus Award (2019), Shirley Jackson Award (2018), Goodreads Choice Award (2018), Dragon Award (2019), Readers' Favorite Horror (2018)
 - **Ficha en Goodreads:** [Vendimos nuestras almas](https://www.goodreads.com/book/show/123509137-vendimos-nuestras-almas)

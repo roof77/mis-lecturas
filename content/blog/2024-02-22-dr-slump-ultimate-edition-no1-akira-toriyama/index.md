@@ -40,7 +40,7 @@ Sin embargo, su imprudencia y su increíble ingenuidad desencadenarán, rápidam
 - **Formato:** Paperback, 250 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467483083 / 9788467483086
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 1980
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Humor](/tags/humor/), [Clásico](/tags/clasico/)
 - **Ficha en Goodreads:** [Dr. Slump Ultimate Edition Nº1](https://www.goodreads.com/book/show/7811348-dr-slump-ultimate-edition-n-1)
 

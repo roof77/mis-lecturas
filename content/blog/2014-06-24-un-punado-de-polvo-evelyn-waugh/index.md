@@ -45,7 +45,7 @@ El clima habitual de sus relatos es la alta sociedad británica de los años vei
 - **Formato:** Paperback, 262 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498675278 / 9788498675276
-- **Publicación original:** 2009-01-01
+- **Publicación original:** 1934-09-04
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Humor](/tags/humor/), [Ficción histórica](/tags/ficcion-historica/), [Ficción Literaria](/tags/ficcion-literaria/), [Sátira](/tags/satira/)
 - **Personajes:** Tony Last, Brenda Last, John Beaver, Polly Cockpurse, Missis Beaver, John Grant-Menzies, Doctor Messinger, Mister Todd
 - **Lugares:** England

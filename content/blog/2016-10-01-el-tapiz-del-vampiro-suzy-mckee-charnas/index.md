@@ -54,7 +54,7 @@ Suzy McKee Charnas ha conseguido con El tapiz del vampiro un clásico moderno, t
 - **Formato:** Paperback, 248 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498890217 / 9788498890211
-- **Publicación original:** 2009-03-01
+- **Publicación original:** 1980
 - **Géneros:** [Terror](/tags/terror/), [Vampiros](/tags/vampiros/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Paranormal](/tags/paranormal/), [Ciencia ficción](/tags/ciencia-ficcion/), [Gótico](/tags/gotico/), [Fantasía urbana](/tags/fantasia-urbana/), [Sobrenatural](/tags/sobrenatural/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Nominaciones:** Nebula Award (1981), Locus Award (1981), Balrog Award (1981)
 - **Ficha en Goodreads:** [El tapiz del vampiro](https://www.goodreads.com/book/show/6465034-el-tapiz-del-vampiro)

@@ -45,7 +45,7 @@ Tras la pandemia que casi aniquila a toda la humanidad, Hig sobrevive en un hang
 - **Editorial:** Blackie Books
 - **Formato:** Hardcover, 311 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2014-11-01
+- **Publicación original:** 2012-08-07
 - **Géneros:** [Ficción](/tags/ficcion/), [Postapocalíptico](/tags/postapocaliptico/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Apocalipsis](/tags/apocalipsis/), [Supervivencia](/tags/supervivencia/), [Ficción Literaria](/tags/ficcion-literaria/), [Aventuras](/tags/aventuras/)
 - **Lugares:** Colorado (United States)
 - **Premios ganados:** Prix Une autre Terre (2014)

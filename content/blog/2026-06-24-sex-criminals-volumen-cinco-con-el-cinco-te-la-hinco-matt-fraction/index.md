@@ -41,7 +41,7 @@ Suzie and Jon have that special something—when they have sex, they freeze time
 - **Editorial:** Astiberr
 - **Formato:** Hardcover, 128 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2020-07-01
+- **Publicación original:** 2018-08-14
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Humor](/tags/humor/), [Romance](/tags/romance/), [Ciencia ficción](/tags/ciencia-ficcion/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Sex Criminals, Volumen Cinco: Con el cinco te la hinco](https://www.goodreads.com/book/show/54496841-sex-criminals-volumen-cinco)
 

@@ -48,7 +48,7 @@ La simulación de su madre sorprende a Paula, que ahora está rodeada de mentira
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791387563080
-- **Publicación original:** 2025-03-10
+- **Publicación original:** 2022-08-16
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Familia](/tags/familia/), [Coming of age](/tags/coming-of-age/)
 - **Nominaciones:** Brageprisen (2022)
 - **Ficha en Goodreads:** [Quince años](https://www.goodreads.com/book/show/227931868-quince-a-os)

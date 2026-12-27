@@ -50,7 +50,7 @@ A partir de cualquier anécdota, la autora es capaz de trazar unas brillantes ob
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419089052 / 9788419089052
-- **Publicación original:** 2022-06-06
+- **Publicación original:** 2010
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Humor](/tags/humor/), [Ensayo](/tags/ensayo/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Autobiografía](/tags/autobiografia/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [No me acuerdo de nada](https://www.goodreads.com/book/show/59747182-no-me-acuerdo-de-nada)
 

@@ -60,7 +60,7 @@ The Guardian
 - **Formato:** Paperback, 464 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417347240 / 9788417347246
-- **Publicación original:** 2019-07-04
+- **Publicación original:** 2019-03-19
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Space Opera](/tags/space-opera/), [Espacio](/tags/espacio/), [Queer](/tags/queer/), [Ficción especulativa](/tags/ficcion-especulativa/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Novela](/tags/novela/)
 - **Lugares:** The Moon
 - **Nominaciones:** Locus Award (2020), Prometheus Award (2020)

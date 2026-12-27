@@ -46,7 +46,7 @@ Separated from her husband, Ellen finds herself living alone in a city she disli
 - **Formato:** Paperback, 184 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 842640619X / 9788426406194
-- **Publicación original:** 2025-02-13
+- **Publicación original:** 1965
 - **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Francia](/tags/francia/), [Verano](/tags/verano/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Mujeres](/tags/mujeres/)
 - **Lugares:** Cannes (France)
 - **Ficha en Goodreads:** [Agosto es un mes diabólico](https://www.goodreads.com/book/show/221374151-agosto-es-un-mes-diab-lico)

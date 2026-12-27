@@ -45,7 +45,7 @@ Recopilando los números 9-12 de esta serie aclamada por la crítica, Giant Days
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 841705815X / 9788417058159
-- **Publicación original:** 2018-01-01
+- **Publicación original:** 2016-10-11
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/), [Amistad](/tags/amistad/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw
 - **Lugares:** Sheffield, Yorkshire, England

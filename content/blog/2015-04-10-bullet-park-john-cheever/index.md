@@ -42,7 +42,7 @@ Bienvenidos a Bullet Park, un universo en donde hasta sus habitantes más intach
 - **Formato:** Paperback, 243 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9500427451 / 9789500427456
-- **Publicación original:** 2006-02-28
+- **Publicación original:** 1967
 - **Géneros:** [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Clásico](/tags/clasico/), [Siglo XX](/tags/siglo-xx/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Eliot Nailles, Tony Nailles
 - **Ficha en Goodreads:** [Bullet Park](https://www.goodreads.com/book/show/11889.Bullet_Park)

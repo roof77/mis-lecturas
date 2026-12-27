@@ -39,7 +39,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 52 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478337474 / 9788478337477
-- **Publicación original:** 2006-12-01
+- **Publicación original:** 2006-12-23
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio 14, Hombre de familia](https://www.goodreads.com/book/show/2751012-odio-14-hombre-de-familia-novela-grafica-odio)
 

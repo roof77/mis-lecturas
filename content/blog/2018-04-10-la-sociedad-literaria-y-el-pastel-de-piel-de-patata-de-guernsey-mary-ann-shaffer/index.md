@@ -49,7 +49,7 @@ Esta novela ostenta una galería de personajes profundamente peculiares, todos a
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849867395X / 9788498673951
-- **Publicación original:** 2009-01-01
+- **Publicación original:** 2008-07-29
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Romance](/tags/romance/), [Histórico](/tags/historico/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/), [Guerra](/tags/guerra/), [Libros sobre libros](/tags/libros-sobre-libros/), [Adultos](/tags/adultos/)
 - **Personajes:** Sophie Kintock, Juliet Ashton, Dawsey Adams, Susan Scott, Sidney Stark, Elizabeth McKenna, Isola Pribby, Markham V. Reynolds, Jr., Kit McKenna, Adelaide Addison
 - **Lugares:** United Kingdom, Guernsey

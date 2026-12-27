@@ -44,7 +44,7 @@ Cuando Louise se entera de que sus padres han muerto, teme volver a casa. No qui
 - **Formato:** Paperback, 440 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445015583 / 9788445015582
-- **Publicación original:** 2023-10-18
+- **Publicación original:** 2023-01-17
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Louise Joyner, Mark Joyner
 - **Lugares:** Charleston, South Carolina (United States), South Carolina (United States)

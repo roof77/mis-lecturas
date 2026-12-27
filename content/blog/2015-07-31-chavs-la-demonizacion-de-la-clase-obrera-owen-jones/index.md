@@ -47,7 +47,7 @@ En este aclamado estudio, Owen Jones analiza cómo la clase trabajadora ha pasad
 - **Formato:** Paperback, 360 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494027972 / 9788494027970
-- **Publicación original:** 2012-10-01
+- **Publicación original:** 2011-07-15
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Política](/tags/politica/), [Sociología](/tags/sociologia/), [Historia](/tags/historia/), [Sociedad](/tags/sociedad/), [Economía](/tags/economia/), [Clase social](/tags/clase-social/), [Literatura británica](/tags/literatura-britanica/), [Actualidad](/tags/actualidad/)
 - **Nominaciones:** Guardian First Book Award (2011), Bread and Roses Award (2012)
 - **Ficha en Goodreads:** [Chavs: La demonización de la clase obrera](https://www.goodreads.com/book/show/17229088-chavs)

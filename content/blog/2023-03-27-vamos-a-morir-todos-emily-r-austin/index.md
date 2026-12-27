@@ -45,7 +45,7 @@ Gilda teme a la muerte, lo normal. Solo que también le da miedo seguir viva, y 
 - **Formato:** Hardcover, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419172960 / 9788419172969
-- **Publicación original:** 2023-03-08
+- **Publicación original:** 2021-07-06
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Salud mentál](/tags/salud-mental/), [Lesbianismo](/tags/lesbianismo/), [Ficción Literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** St. Thomas, Ontario (Canada), Ontario (Canada)
 - **Nominaciones:** Stephen Leacock Memorial Medal (2022), Ottawa Book Award (2022), Amazon Canada First Novel Award (2022)

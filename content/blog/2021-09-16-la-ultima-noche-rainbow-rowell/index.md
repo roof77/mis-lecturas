@@ -44,7 +44,7 @@ Cada otoño, Deja y Josiah trabajan juntos en la Feria de la Calabaza más aluci
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420453382 / 9788420453385
-- **Publicación original:** 2019-11-21
+- **Publicación original:** 2019-08-27
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Halloween](/tags/halloween/), [Queer](/tags/queer/)
 - **Personajes:** Josiah, Deja
 - **Lugares:** Omaha, Nebraska (United States)

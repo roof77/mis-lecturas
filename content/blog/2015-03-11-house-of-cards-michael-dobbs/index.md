@@ -52,7 +52,7 @@ House of Cards se publicó en 1989 y pronto se convirtió en una famosa serie de
 - **Formato:** Kindle Edition, 439 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490650586 / 9788490650585
-- **Publicación original:** 2014-11-19
+- **Publicación original:** 1989
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Política](/tags/politica/), [Misterio](/tags/misterio/), [Thriller político](/tags/thriller-politico/), [Crimen](/tags/crimen/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Literatura británica](/tags/literatura-britanica/)
 - **Ficha en Goodreads:** [House of Cards](https://www.goodreads.com/book/show/24295815-house-of-cards)
 

@@ -45,7 +45,7 @@ Las tediosas vacaciones en casa de sus tíos todavía no han acabado y Harry Pot
 - **Formato:** Hardcover, 896 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478888845 / 9788478888849
-- **Publicación original:** 2004-02-01
+- **Publicación original:** 2003-06-21
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Aventuras](/tags/aventuras/), [Clásico](/tags/clasico/)
 - **Personajes:** Sirius Black, Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Rubeus Hagrid, Lord Voldemort, Minerva McGonagall, Neville Longbottom
 - **Lugares:** Hogwarts School of Witchcraft and Wizardry (United Kingdom), London, England

@@ -46,7 +46,7 @@ Yaichi es un padre divorciado japonés muy tradicional y conservador que vive ju
 - **Formato:** Paperback, 360 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8413342031 / 9788413342030
-- **Publicación original:** 2019-10-24
+- **Publicación original:** 2015
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Adultos](/tags/adultos/), [Familia](/tags/familia/)
 - **Lugares:** Tokyo (Japan)
 - **Premios ganados:** Will Eisner Comic Industry Awards (2018), VLA Graphic Novel Diversity Award (2017)

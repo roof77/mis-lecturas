@@ -44,7 +44,7 @@ Contiene Spider-Gwen #1-6 y Gwenpool Special 1 USA
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490946361 / 9788490946367
-- **Publicación original:** 2016-07-14
+- **Publicación de esta edición:** 2016-07-14
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Superheroes](/tags/superheroes/), [Colecciones](/tags/colecciones/), [Acción](/tags/accion/)
 - **Ficha en Goodreads:** [Spider-Gwen, Vol. 1: Un Gran Poder](https://www.goodreads.com/book/show/30166509-spider-gwen-vol-1)
 

@@ -43,7 +43,7 @@ Tras otro abominable verano con los Dursley, Harry se dispone a iniciar el cuart
 - **Formato:** Hardcover, 672 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478886451 / 9788478886456
-- **Publicación original:** 2001-03-01
+- **Publicación original:** 2000-07-08
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Aventuras](/tags/aventuras/), [Clásico](/tags/clasico/)
 - **Personajes:** Sirius Black, Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Rubeus Hagrid, Lord Voldemort, Minerva McGonagall, Neville Longbottom
 - **Lugares:** Hogwarts School of Witchcraft and Wizardry (United Kingdom), Scotland, United Kingdom

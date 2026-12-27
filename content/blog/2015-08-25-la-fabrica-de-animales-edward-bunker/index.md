@@ -44,7 +44,7 @@ Ron Decker, joven de buena familia, acaba con sus huesos en la temible prisión 
 - **Formato:** Paperback, 315 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493805173 / 9788493805173
-- **Publicación original:** 2011-01-01
+- **Publicación original:** 1977-09-27
 - **Géneros:** [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Noir](/tags/noir/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Canon](/tags/canon/), [Contemporaneo](/tags/contemporaneo/), [Siglo XX](/tags/siglo-xx/)
 - **Ficha en Goodreads:** [La fábrica de animales](https://www.goodreads.com/book/show/28637008-la-f-brica-de-animales)
 

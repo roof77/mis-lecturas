@@ -46,7 +46,7 @@ All of horror legend Bernie Wrightson's Creepy and Eerie short stories, color il
 - **Formato:** Hardcover, 152 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415821778 / 9788415821779
-- **Publicación original:** 2013-11-01
+- **Publicación original:** 2011-09-07
 - **Géneros:** [Comics](/tags/comics/), [Terror](/tags/terror/), [Novela gráfica](/tags/novela-grafica/), [Arte](/tags/arte/), [Ficción](/tags/ficcion/), [Manga](/tags/manga/), [Relatos](/tags/relatos/), [Antología](/tags/antologia/)
 - **Ficha en Goodreads:** [Creepy Presenta: Bernie Wrightson](https://www.goodreads.com/book/show/22403824-creepy-presenta)
 

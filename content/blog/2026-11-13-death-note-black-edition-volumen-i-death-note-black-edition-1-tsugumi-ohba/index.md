@@ -47,7 +47,7 @@ Death Note supuso toda una revolución en el manga: el protagonista, tras encont
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 846791209X / 9788467912098
-- **Publicación original:** 2013-04-11
+- **Publicación original:** 2003
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Jovenes adultos](/tags/jovenes-adultos/), [Crimen](/tags/crimen/)
 - **Ficha en Goodreads:** [Death Note: Black Edition, Volumen I (Death Note: Black Edition, #1)](https://www.goodreads.com/book/show/18462874-death-note)
 

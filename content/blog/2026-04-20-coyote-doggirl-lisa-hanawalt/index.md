@@ -44,7 +44,7 @@ Coyote Doggirl, primera obra publicada en castellano de la autora, es a la vez, 
 - **Formato:** Hardcover, 152 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417575367 / 9788417575366
-- **Publicación original:** 2019-01-01
+- **Publicación original:** 2018-08-21
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Oeste](/tags/oeste/), [Humor](/tags/humor/), [Fantasía](/tags/fantasia/), [Animales](/tags/animales/), [Adultos](/tags/adultos/), [Feminismo](/tags/feminismo/)
 - **Ficha en Goodreads:** [Coyote Doggirl](https://www.goodreads.com/book/show/51081995-coyote-doggirl)
 

@@ -47,7 +47,7 @@ Y es que las protagonistas de Perras de reserva comparten las dificultades y pel
 - **Formato:** Paperback, 144 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6078619659 / 9786078619658
-- **Publicación original:** 2022-01-01
+- **Publicación original:** 2019
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/)
 - **Lugares:** Mexico, Guadalajara, Jalisco (Mexico), Jalisco (Mexico)
 - **Premios ganados:** Premio Nacional de Cuento Joven Comala (2019)

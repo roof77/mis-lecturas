@@ -48,7 +48,7 @@ Es el inicio de una vida en una casita que, sin duda, ayudará a reparar las ans
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419536598 / 9788419536594
-- **Publicación original:** 2023-03-29
+- **Publicación original:** 2021-09-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Seinen manga](/tags/seinen-manga/)
 - **Premios ganados:** Shogakukan Manga Award (2025)
 - **Nominaciones:** Manga Taisho Award (2022)

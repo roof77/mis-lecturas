@@ -47,7 +47,7 @@ Quinto, un joven y apacible conejo, sufre unas visiones aterradoras sobre el fut
 - **Formato:** Paperback, 451 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8432228540 / 9788432228544
-- **Publicación original:** 2009-11-11
+- **Publicación original:** 1972-11-01
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Animales](/tags/animales/), [Aventuras](/tags/aventuras/), [Niños](/tags/ninos/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
 - **Personajes:** Bigwig, Fiver, El-Ahrairah, Hazel, Pipkin, Blackberry, Dandelion, Hyzenthlay, Frith, Silver (Watership Down)
 - **Lugares:** Watership Down, Hampshire (United Kingdom), Hampshire, England, England, United Kingdom

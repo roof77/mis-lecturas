@@ -48,7 +48,7 @@ Un equipo de científicos lleva a cabo pruebas en la superficie de un planeta le
 - **Formato:** Paperback, 150 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788491644903
-- **Publicación original:** 2019-02-06
+- **Publicación original:** 2017-05-02
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Espacio](/tags/espacio/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Robots](/tags/robots/)
 - **Personajes:** Murderbot, Dr. Ayda Mensah, Dr. Ratthi, Dr. Pin-Lee, Dr. Gurathin, Dr. Bharadwaj, Overse, Dr. Arada, Dr. Volescu
 - **Premios ganados:** Hugo Award (2018), Nebula Award (2017), Locus Award (2018), ALA Alex Award (2018), Premio Ignotus (2020), Blogistanian Globalia (2023)

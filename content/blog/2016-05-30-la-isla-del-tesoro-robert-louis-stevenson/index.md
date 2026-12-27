@@ -47,7 +47,7 @@ Esta edición, que recupera la buena labor traductora de Jordi Beltrán, se abre
 - **Formato:** Mass Market Paperback, 360 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491050884 / 9788491050889
-- **Publicación original:** 2015-11-17
+- **Publicación original:** 1882-01-28
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Aventuras](/tags/aventuras/), [Ficción histórica](/tags/ficcion-historica/), [Jovenes adultos](/tags/jovenes-adultos/), [Niños](/tags/ninos/), [Piratas](/tags/piratas/), [Fantasía](/tags/fantasia/), [Literatura](/tags/literatura/)
 - **Personajes:** Jim Hawkins, Billy Bones, Doctor Livesey, Captain Alexander Smollet, Squire John Trelawney, Ben Gunn, Long John Silver, Israel Hands, Abraham Gray
 - **Lugares:** Bristol, England (United Kingdom), Atlantic Ocean, Skeleton Island, England, United Kingdom

@@ -49,7 +49,7 @@ Ciudad en llamas, novela debut de Garth Risk Hallberg, ha sido seleccionado como
 - **Formato:** Paperback, 984 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439731167 / 9788439731160
-- **Publicación original:** 2016-03-10
+- **Publicación original:** 1997
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Nueva York](/tags/nueva-york/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Histórico](/tags/historico/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/)
 - **Personajes:** William Hamilton-Sweeney III, Regan Lamplighter, Mercer Goodman, Keith Lamplighter, Charlie Weisbarger, Samantha Cicciaro, William Lamplighter, Cate Lamplighter, Felicia Hamilton-Sweeney, Amory Gould
 - **Lugares:** New York City, New York (United States)

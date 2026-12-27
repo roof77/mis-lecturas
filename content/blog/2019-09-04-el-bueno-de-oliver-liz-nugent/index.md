@@ -48,7 +48,7 @@ Todos piensan que conocen a Oliver Ryan. A partir de esa noche descubrirán que 
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483657740 / 9788483657744
-- **Publicación original:** 2014-12-01
+- **Publicación original:** 2014-03-06
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Thriller psicológico](/tags/thriller-psicologico/), [Suspense](/tags/suspense/), [Irlanda](/tags/irlanda/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** Europe
 - **Ficha en Goodreads:** [El bueno de Oliver](https://www.goodreads.com/book/show/24525748-el-bueno-de-oliver)

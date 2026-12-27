@@ -34,7 +34,7 @@ Edición de David Bizarro y Servando Rocha ¡La cara b de la historia oficial de
 - **Formato:** Paperback, 376 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9791399162400
-- **Publicación original:** 2026-02-09
+- **Publicación de esta edición:** 2026-02-09
 - **Ficha en Goodreads:** [Brutalismos: Enciclopedia De Músicas Secretas y Vandalismo Pop](https://www.goodreads.com/book/show/247095885-brutalismos)
 
 ## Mi lectura

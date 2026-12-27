@@ -45,7 +45,7 @@ Una novela divertida y entrañable que no te dejará indiferente.
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483432110 / 9788483432112
-- **Publicación original:** 2013-11-01
+- **Publicación original:** 2011-09-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasmas](/tags/fantasmas/), [Irlanda](/tags/irlanda/), [Niños](/tags/ninos/), [Familia](/tags/familia/), [Muerte](/tags/muerte/), [Paranormal](/tags/paranormal/)
 - **Lugares:** Ireland
 - **Nominaciones:** Carnegie Medal (2013)

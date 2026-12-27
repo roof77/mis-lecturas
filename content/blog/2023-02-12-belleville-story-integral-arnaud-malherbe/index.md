@@ -38,7 +38,7 @@ Arnaud Malherbe y Vincent Perriot retratan la parte más oscura y siniestra de u
 - **Formato:** Hardcover, 168 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467914696 / 9788467914696
-- **Publicación original:** 2014-04-01
+- **Publicación original:** 2012
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Belleville Story. Integral](https://www.goodreads.com/book/show/22033238-belleville-story)
 

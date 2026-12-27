@@ -46,7 +46,7 @@ Harry Potter se ha quedado huérfano y vive en casa de sus abominables tíos y e
 - **Formato:** Hardcover, 264 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478886540 / 9788478886548
-- **Publicación original:** 1999-08-01
+- **Publicación original:** 1997-06-26
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Clásico](/tags/clasico/), [Aventuras](/tags/aventuras/)
 - **Personajes:** Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Quirinus Quirrell, Rubeus Hagrid, Lord Voldemort, Minerva McGonagall, Neville Longbottom
 - **Lugares:** London, England, Hogwarts School of Witchcraft and Wizardry (United Kingdom), England

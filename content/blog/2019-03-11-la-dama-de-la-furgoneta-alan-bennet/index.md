@@ -50,7 +50,7 @@ Aunque, afirma el escritor, él jamás se engañó pensando que su impulso obede
 - **Formato:** Paperback, 93 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433974939 / 9788433974938
-- **Publicación original:** 2009-02-01
+- **Publicación original:** 1989
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Relatos](/tags/relatos/), [Humor](/tags/humor/), [Teatro](/tags/teatro/), [Club de lectura](/tags/club-de-lectura/), [Literatura británica](/tags/literatura-britanica/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [La dama de la furgoneta](https://www.goodreads.com/book/show/10553712-la-dama-de-la-furgoneta)
 

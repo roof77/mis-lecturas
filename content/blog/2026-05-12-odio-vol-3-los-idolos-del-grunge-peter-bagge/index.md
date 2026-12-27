@@ -40,7 +40,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 68 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1594971307 / 9781594971303
-- **Publicación original:** 2005-08-30
+- **Publicación original:** 2005-08-25
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio Vol. 3: Los Idolos del Grunge!](https://www.goodreads.com/book/show/2751013-odio-vol-3)
 

@@ -43,7 +43,7 @@ En busca de una respuesta, Christopher MacDougall se encuentra con la tribu de l
 - **Formato:** Kindle Edition, 370 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8499920470
-- **Publicación original:** 2011-04-01
+- **Publicación original:** 2009-04-23
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Deportes](/tags/deportes/), [Salud](/tags/salud/), [Fitness](/tags/fitness/), [Ciencia](/tags/ciencia/), [Aventuras](/tags/aventuras/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** Mexico, Colorado (United States)
 - **Nominaciones:** Goodreads Choice Award (2009)

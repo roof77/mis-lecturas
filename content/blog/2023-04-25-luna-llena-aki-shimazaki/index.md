@@ -46,7 +46,7 @@ En una pequeña localidad japonesa, el matrimonio compuesto por Tetsuo y Fujiko 
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8411070719 / 9788411070713
-- **Publicación original:** 2022-02-02
+- **Publicación original:** 2021-03-05
 - **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Ásia](/tags/asia/), [Drama](/tags/drama/), [Romance](/tags/romance/), [Literatura asiática](/tags/literatura-asiatica/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Francia](/tags/francia/)
 - **Ficha en Goodreads:** [Luna llena](https://www.goodreads.com/book/show/59732097-luna-llena)
 

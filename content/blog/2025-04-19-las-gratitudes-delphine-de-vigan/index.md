@@ -50,7 +50,7 @@ Escrita con un estilo contenido, casi austero, esta narración a dos voces nos h
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433980831 / 9788433980830
-- **Publicación original:** 2021-02-10
+- **Publicación original:** 2019-03-06
 - **Géneros:** [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Literatura francesa](/tags/literatura-francesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Mujeres](/tags/mujeres/)
 - **Premios ganados:** Premio Euskadi de Plata (2022)
 - **Ficha en Goodreads:** [Las gratitudes](https://www.goodreads.com/book/show/56591408-las-gratitudes)

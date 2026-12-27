@@ -65,7 +65,7 @@ Proyecto Hail Mary, una aventura interestelar irresistible como solo Andy Weir p
 - **Formato:** Paperback, 543 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418037016 / 9788418037016
-- **Publicación original:** 2021-05-13
+- **Publicación original:** 2021-05-04
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Ryland Grace, Rocky, Eva Stratt
 - **Lugares:** Tau Ceti System, Outer Space

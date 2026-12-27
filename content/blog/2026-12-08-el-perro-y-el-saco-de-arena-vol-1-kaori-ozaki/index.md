@@ -42,7 +42,7 @@ El mar está resplandeciente. Y zarpa el amor.
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410223449 / 9788410223448
-- **Publicación original:** 2024-06-26
+- **Publicación de esta edición:** 2024-06-26
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Seinen manga](/tags/seinen-manga/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [El perro y el saco de arena, vol. 1](https://www.goodreads.com/book/show/214890278-el-perro-y-el-saco-de-arena-vol-1)
 

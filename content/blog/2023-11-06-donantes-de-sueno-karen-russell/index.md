@@ -51,7 +51,7 @@ Clarividente y perturbadora, Donantes de sueño indaga en valores como la empat�
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419261475 / 9788419261472
-- **Publicación original:** 2023-05-08
+- **Publicación original:** 2014-03-25
 - **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Novella](/tags/novella/), [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Donantes de sueño](https://www.goodreads.com/book/show/127620938-donantes-de-sue-o)
 

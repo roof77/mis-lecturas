@@ -46,7 +46,7 @@ Con los textos incluidos en este volumen, inéditos en castellano, la autora ocu
 - **Formato:** Paperback, 324 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412447964 / 9788412447965
-- **Publicación original:** 2024-03-04
+- **Publicación original:** 1990-12-01
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Relatos](/tags/relatos/), [Ensayo](/tags/ensayo/), [Queer](/tags/queer/), [Biografía](/tags/biografia/), [LGTBIQ+](/tags/lgtbiq/), [Arte](/tags/arte/), [Nueva York](/tags/nueva-york/)
 - **Ficha en Goodreads:** [Caminar por aguas cristalinas en una piscina pintada de negro](https://www.goodreads.com/book/show/209302470-caminar-por-aguas-cristalinas-en-una-piscina-pintada-de-negro)
 

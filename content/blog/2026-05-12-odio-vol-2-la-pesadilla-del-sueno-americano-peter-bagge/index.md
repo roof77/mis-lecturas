@@ -37,6 +37,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 68 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1594971293 / 9781594971297
+- **Publicación original:** 2005-03-30
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio Vol. 2: La pesadilla del sueno Americano!](https://www.goodreads.com/book/show/1098703.Odio_Vol_2)
 

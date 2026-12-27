@@ -39,7 +39,7 @@ Una reunión de viejos compañeros de instituto sirve de excusa y telón de fond
 - **Editorial:** Sins Entido 
 - **Formato:** Paperback, 180 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2011-03-11
+- **Publicación original:** 2009
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Arte](/tags/arte/), [Contemporaneo](/tags/contemporaneo/), [Siglo XXI](/tags/siglo-xxi/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Un lugar equivocado](https://www.goodreads.com/book/show/41416510-un-lugar-equivocado)
 

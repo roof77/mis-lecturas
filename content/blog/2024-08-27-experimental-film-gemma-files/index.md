@@ -46,7 +46,7 @@ Lois Cairns, una exprofesora de cine, desempleada y al borde de la depresión, d
 - **Formato:** Paperback, 354 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494668226 / 9788494668227
-- **Publicación original:** 2017-06-01
+- **Publicación original:** 2015-12-03
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [Fantasmas](/tags/fantasmas/), [Sobrenatural](/tags/sobrenatural/), [Canada](/tags/canada/), [Ficción extraña](/tags/ficcion-extrana/), [Películas](/tags/peliculas/)
 - **Premios ganados:** Sunburst Award (2016), Shirley Jackson Award (2015)
 - **Ficha en Goodreads:** [Experimental film](https://www.goodreads.com/book/show/35504947-experimental-film)

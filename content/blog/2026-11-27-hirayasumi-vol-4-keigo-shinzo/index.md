@@ -50,7 +50,7 @@ Pequeños detalles rutinarios que entroncan con profunda felicidad. ¡Es un cál
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419914436 / 9788419914439
-- **Publicación original:** 2023-09-28
+- **Publicación original:** 2022-09-23
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Japón](/tags/japon/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** American Manga Award (2025)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 4](https://www.goodreads.com/book/show/201122219-hirayasumi-vol-4)

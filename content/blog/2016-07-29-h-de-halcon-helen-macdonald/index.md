@@ -48,7 +48,7 @@ A raíz de la inesperada muerte de su padre, Helen Macdonald decide comprar y ad
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416222096 / 9788416222094
-- **Publicación original:** 2015-10-07
+- **Publicación original:** 2014-07-31
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Naturaleza](/tags/naturaleza/), [Biografía](/tags/biografia/), [Animales](/tags/animales/), [Club de lectura](/tags/club-de-lectura/), [Pájaros](/tags/pajaros/), [Aflicción](/tags/afliccion/)
 - **Personajes:** T.H. White
 - **Premios ganados:** Costa Book Award (2014), Prix du Meilleur Livre Étranger (2016), Costa Book of the Year (2014), The Baillie Gifford Prize for Non-Fiction (2014), Premio Merck Serono (2016)

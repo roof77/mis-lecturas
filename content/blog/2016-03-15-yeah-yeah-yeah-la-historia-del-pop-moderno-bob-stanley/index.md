@@ -44,7 +44,7 @@ Tan divertido de criticar como de citar, Yeah! explora las raíces de la música
 - **Formato:** Paperback, 748 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841614222X / 9788416142224
-- **Publicación original:** 2015-12-01
+- **Publicación original:** 2013-09-13
 - **Géneros:** [Música](/tags/musica/), [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Cultura Pop](/tags/cultura-pop/), [Estudios culturales](/tags/estudios-culturales/), [Biografía](/tags/biografia/), [Sociología](/tags/sociologia/), [Crítica](/tags/critica/), [Siglo XXI](/tags/siglo-xxi/)
 - **Personajes:** Bob Dylan, Stevie Nicks, David Bowie, Mick Jagger, Patti Smith, Michael Jackson, Beyoncé Knowles, James Hetfield, Aretha Franklin, Bill Haley
 - **Nominaciones:** Penderyn Music Book Prize (2015)

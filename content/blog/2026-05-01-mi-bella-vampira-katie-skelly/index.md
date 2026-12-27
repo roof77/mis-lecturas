@@ -44,7 +44,7 @@ La preciosa y rubia Clover -a medio camino entre Barbarella y Brigitte Bardot- s
 - **Formato:** Kindle Edition, 106 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412417755 / 9788412417753
-- **Publicación original:** 2022-03-17
+- **Publicación original:** 2017-08-08
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Vampiros](/tags/vampiros/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Mujeres](/tags/mujeres/)
 - **Ficha en Goodreads:** [Mi bella vampira](https://www.goodreads.com/book/show/199436926-mi-bella-vampira)
 

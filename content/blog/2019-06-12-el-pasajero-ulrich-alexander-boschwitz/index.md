@@ -44,7 +44,7 @@ Alemania, 1938. El comerciante Otto Silbermann es un miembro respetado de la soc
 - **Formato:** Kindle Edition, 255 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417517278 / 9788417517274
-- **Publicación original:** 2019-04-04
+- **Publicación original:** 1939
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Alemania](/tags/alemania/), [Literatura alemana](/tags/literatura-alemana/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/), [Holocausto](/tags/holocausto/), [Histórico](/tags/historico/), [Clásico](/tags/clasico/), [Judaismo](/tags/judaismo/), [Guerra](/tags/guerra/)
 - **Lugares:** Berlin (Germany), Hamburg (Germany)
 - **Nominaciones:** British Book Award (2022)

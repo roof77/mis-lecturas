@@ -44,7 +44,7 @@ nota: Muy bien
 - **Formato:** Hardcover
 - **Idioma:** Spanish
 - **ISBN:** 842399659X / 9788423996599
-- **Publicación original:** 1998-01-01
+- **Publicación original:** 1993
 - **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Paddy Clarke
 - **Lugares:** Barrytown (Ireland)

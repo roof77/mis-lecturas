@@ -50,7 +50,7 @@ Carol es una novela de amor entre mujeres –de ahí la decisión de Patricia Hi
 - **Formato:** Hardcover, 328 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433911465 / 9788433911469
-- **Publicación original:** 2016-04-28
+- **Publicación original:** 1952
 - **Géneros:** [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Romance](/tags/romance/), [Queer](/tags/queer/), [Clásico](/tags/clasico/), [Lesbianismo](/tags/lesbianismo/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/)
 - **Personajes:** Therese Belivet, Carol Aird, Harge Aird, Abby Gerhard, Richard Semco
 - **Lugares:** Manhattan, New York City, New York (United States), New York City, New York (United States), New York (State) (United States)

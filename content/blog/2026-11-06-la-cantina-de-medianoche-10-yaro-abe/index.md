@@ -44,7 +44,7 @@ Torna, con un volume sorprendente, il manga gourmet di Abe Yaro. Le generazioni 
 - **Formato:** Paperback, 296 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387927103
-- **Publicación original:** 2026-07-02
+- **Publicación de esta edición:** 2026-07-02
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Comida](/tags/comida/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [La cantina de medianoche 10](https://www.goodreads.com/book/show/253614195-la-cantina-de-medianoche-10)
 

@@ -58,7 +58,7 @@ El lugar es la Quietud, un continente acostumbrado a la catástrofe en el que la
 - **Formato:** Paperback, 448 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788466661690
-- **Publicación original:** 2017-05-01
+- **Publicación original:** 2015-08-04
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Adultos](/tags/adultos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Alta fantasía](/tags/alta-fantasia/), [LGTBIQ+](/tags/lgtbiq/)
 - **Personajes:** Essun, Nassun, Damaya, Syenite, Alabaster, Schaffa, Jija
 - **Premios ganados:** Hugo Award (2016)

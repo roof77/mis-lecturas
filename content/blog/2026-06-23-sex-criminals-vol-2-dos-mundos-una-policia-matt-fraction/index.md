@@ -47,7 +47,7 @@ En el segundo volumen de Sex Criminals, los elementos de thriller cobran un peso
 - **Formato:** Hardcover, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416880468 / 9788416880461
-- **Publicación original:** 2018-01-01
+- **Publicación original:** 2015-02-25
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Adultos](/tags/adultos/), [Humor](/tags/humor/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Nominaciones:** Goodreads Choice Award (2015), Readers' Favorite Graphic Novels & Comics (2015)
 - **Ficha en Goodreads:** [Sex Criminals, Vol. 2: Dos mundos, una policía](https://www.goodreads.com/book/show/38737360-sex-criminals-vol-2)

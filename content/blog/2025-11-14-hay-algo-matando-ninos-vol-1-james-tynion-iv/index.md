@@ -54,7 +54,7 @@ Editorial original: Boom!
 - **Formato:** Hardcover, 152 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8413416442 / 9788413416441
-- **Publicación original:** 2021-05-05
+- **Publicación original:** 2020-05-20
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/), [Sobrenatural](/tags/sobrenatural/)
 - **Ficha en Goodreads:** [Hay algo matando niños, vol. 1](https://www.goodreads.com/book/show/57421145-hay-algo-matando-ni-os-vol-1)
 

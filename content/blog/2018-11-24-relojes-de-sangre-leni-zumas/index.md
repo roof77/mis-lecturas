@@ -47,7 +47,7 @@ Relojes de sangre es a la vez un drama cuyo misterio se desenvuelve con una ener
 - **Formato:** Paperback, 412 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423354245 / 9788423354245
-- **Publicación original:** 2018-09-06
+- **Publicación original:** 2018-01-16
 - **Géneros:** [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Lugares:** Oregon (United States)
 - **Premios ganados:** Oregon Book Award (2019)

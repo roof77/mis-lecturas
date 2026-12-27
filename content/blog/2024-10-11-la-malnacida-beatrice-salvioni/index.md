@@ -52,7 +52,7 @@ Duygu Muas, editora de Penguin Verlag (Alemania)
 - **Formato:** Kindle Edition, 242 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8426418139 / 9788426418135
-- **Publicación original:** 2023-03-23
+- **Publicación original:** 2023-03-21
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Literatura italiana](/tags/literatura-italiana/), [Italia](/tags/italia/), [Histórico](/tags/historico/), [Coming of age](/tags/coming-of-age/), [Drama](/tags/drama/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [La malnacida](https://www.goodreads.com/book/show/123364621-la-malnacida)
 

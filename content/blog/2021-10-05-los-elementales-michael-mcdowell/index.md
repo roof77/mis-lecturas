@@ -49,7 +49,7 @@ Admirada como joya del terror, Los Elementales es también considerada una obra 
 - **Formato:** Perfect Paperback, 312 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9509749257 / 9789509749252
-- **Publicación original:** 2017-11-01
+- **Publicación original:** 1981-10-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Paranormal](/tags/paranormal/), [Gótico sureño](/tags/gotico-sureno/), [Fantasía](/tags/fantasia/), [Sobrenatural](/tags/sobrenatural/), [Fantasmas](/tags/fantasmas/), [Thriller](/tags/thriller/)
 - **Lugares:** Alabama (United States)
 - **Ficha en Goodreads:** [Los elementales](https://www.goodreads.com/book/show/36607375-los-elementales)

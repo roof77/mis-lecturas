@@ -54,7 +54,7 @@ Amal El-Mohtar nos deslumbra con un trágico cuento de hadas en el que las palab
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412990633 / 9788412990638
-- **Publicación original:** 2025-07-02
+- **Publicación original:** 2025-03-04
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Romance](/tags/romance/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Adultos](/tags/adultos/), [Hadas](/tags/hadas/), [Mágia](/tags/magia/)
 - **Personajes:** Esther Hawthorn, Ysabel Hawthorn, Rin Hawthorn, Samuel Pollard, Agnes Crow, Rowan Crow, Eileen Hawthorn, Hugh Hawthorn
 - **Premios ganados:** Audie Award (2026)

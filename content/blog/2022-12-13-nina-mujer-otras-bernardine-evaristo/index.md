@@ -49,7 +49,7 @@ De Newcastle a Cornualles, desde principio del siglo veinte hasta las adolescent
 - **Formato:** Paperback, 496 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491818138 / 9788491818137
-- **Publicación original:** 2020-03-26
+- **Publicación original:** 2019-05-02
 - **Géneros:** [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [LGTBIQ+](/tags/lgtbiq/), [Ficción Literaria](/tags/ficcion-literaria/), [Queer](/tags/queer/), [Relatos](/tags/relatos/), [Raza](/tags/raza/)
 - **Lugares:** London, England, Barbados, Newcastle, England (United Kingdom)
 - **Premios ganados:** Booker Prize (2019), Reading Women Award (2020), Blogistanian Globalia (2022)

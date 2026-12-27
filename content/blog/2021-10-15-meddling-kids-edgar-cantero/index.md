@@ -57,7 +57,7 @@ El autor, Edgar Cantero, es un escritor y dibujante nacido en Barcelona en 1981.
 - **Formato:** Paperback, 407 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412104366 / 9788412104363
-- **Publicación original:** 2021-01-18
+- **Publicación original:** 2017-07-11
 - **Géneros:** [Terror](/tags/terror/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Paranormal](/tags/paranormal/), [Humor](/tags/humor/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/), [LGTBIQ+](/tags/lgtbiq/)
 - **Personajes:** Andy Rodriguez, Kerri Hollis, Nate Rogers, Peter Manner, Tim (Meddling Kids), Sean (Meddling Kids), A. Z. Kimrean
 - **Nominaciones:** Goodreads Choice Award (2017), Readers' Favorite Horror (2017)

@@ -49,7 +49,7 @@ Sarah Andersen es una ilustradora de Brooklyn. Este libro NO es autobiográfico.
 - **Formato:** Hardcover, 109 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416670064 / 9788416670062
-- **Publicación original:** 2016-10-19
+- **Publicación original:** 2016-03-08
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Humor](/tags/humor/), [No Ficción](/tags/no-ficcion/), [Adultos](/tags/adultos/), [Comedia](/tags/comedia/), [Contemporaneo](/tags/contemporaneo/)
 - **Premios ganados:** Goodreads Choice Award (2016)
 - **Nominaciones:** Readers' Favorite Graphic Novels & Comics (2016)

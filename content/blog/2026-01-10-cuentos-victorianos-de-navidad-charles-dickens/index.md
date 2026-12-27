@@ -49,7 +49,7 @@ El extenso periodo victoriano fue, por diversas y variadas circunstancias, quien
 - **Formato:** Hardcover, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8413625149 / 9788413625140
-- **Publicación original:** 2021-11-04
+- **Publicación de esta edición:** 2021-11-04
 - **Géneros:** [Navidad](/tags/navidad/), [Relatos](/tags/relatos/), [Clásico](/tags/clasico/)
 - **Ficha en Goodreads:** [Cuentos victorianos de Navidad](https://www.goodreads.com/book/show/59404134-cuentos-victorianos-de-navidad)
 

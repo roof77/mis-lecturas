@@ -46,7 +46,7 @@ En una habitación de hospital en pleno centro de Manhattan, delante del ilumina
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416261911 / 9788416261918
-- **Publicación original:** 2016-08-31
+- **Publicación original:** 2016-01-12
 - **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Familia](/tags/familia/), [Ficción adulta](/tags/ficcion-adulta/), [Novela](/tags/novela/), [Adultos](/tags/adultos/), [EEUU](/tags/eeuu/)
 - **Lugares:** Illinois (United States), New York City, New York (United States)
 - **Premios ganados:** NAIBA Book of the Year (2016), Blogistanian Globalia (2018)

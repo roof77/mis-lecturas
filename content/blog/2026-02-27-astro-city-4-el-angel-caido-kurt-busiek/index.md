@@ -48,7 +48,7 @@ Carl Donewizc es también conocido como Acero . Acaba de salir de la cárcel y a
 - **Formato:** Hardcover, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467902418 / 9788467902419
-- **Publicación original:** 2010-08-27
+- **Publicación original:** 2000-05-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Astro City #4: El ángel caído](https://www.goodreads.com/book/show/8817266-astro-city-4)
 

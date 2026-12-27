@@ -46,7 +46,7 @@ Esta serie está dedicada a todos los terrícolas del planeta. ¡Empieza la expe
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387506926
-- **Publicación original:** 2025-04-30
+- **Publicación original:** 2016-02-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Ciencia ficción](/tags/ciencia-ficcion/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [Tokyo Alien Bros, vol. 1](https://www.goodreads.com/book/show/231550821-tokyo-alien-bros-vol-1)
 

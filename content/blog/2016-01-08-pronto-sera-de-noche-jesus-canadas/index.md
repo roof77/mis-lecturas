@@ -44,7 +44,7 @@ Así que vamos, vuélvete a tu coche. Acurrúcate en el asiento. Cierra por dent
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 847702801X / 9788477028017
-- **Publicación original:** 2015-05-27
+- **Publicación de esta edición:** 2015-05-27
 - **Géneros:** [Terror](/tags/terror/), [Literatura hispana](/tags/literatura-hispana/)
 - **Ficha en Goodreads:** [Pronto será de noche](https://www.goodreads.com/book/show/25479309-pronto-ser-de-noche)
 

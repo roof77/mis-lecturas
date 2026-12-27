@@ -34,7 +34,7 @@ Marta Elisa de León fue al infierno y volvió. El infierno era la mentira, la a
 - **Formato:** Kindle Edition, 255 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841542745X / 9788415427452
-- **Publicación original:** 2012-03-12
+- **Publicación original:** 2012
 - **Ficha en Goodreads:** [Las ocultas. Una experiencia de la prostitución](https://www.goodreads.com/book/show/29434242-las-ocultas-una-experiencia-de-la-prostituci-n)
 
 ## Mi lectura

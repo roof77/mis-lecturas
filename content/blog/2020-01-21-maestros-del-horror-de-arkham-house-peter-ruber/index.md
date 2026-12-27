@@ -84,7 +84,7 @@ nota: '3'
 - **Formato:** Hardcover, 608 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477024480 / 9788477024484
-- **Publicación original:** 2003-11-01
+- **Publicación original:** 2000-05-01
 - **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Antología](/tags/antologia/), [Pulp](/tags/pulp/), [Fantasía](/tags/fantasia/), [Ficción extraña](/tags/ficcion-extrana/), [Lovecraftiano](/tags/lovecraftiano/)
 - **Ficha en Goodreads:** [Maestros del horror de Arkham House](https://www.goodreads.com/book/show/17440145-maestros-del-horror-de-arkham-house)
 

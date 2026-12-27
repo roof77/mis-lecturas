@@ -48,7 +48,7 @@ En la mansión, Atticus descubre a su padre encerrado, prisionero de una socieda
 - **Formato:** Kindle Edition, 448 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423355306 / 9788423355303
-- **Publicación original:** 2019-03-12
+- **Publicación original:** 2016-02-16
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Histórico](/tags/historico/), [Lovecraftiano](/tags/lovecraftiano/), [Club de lectura](/tags/club-de-lectura/), [Sobrenatural](/tags/sobrenatural/)
 - **Personajes:** Atticus Turner, George Berry, Montrose Turner, Letitia Dandridge
 - **Lugares:** The United States of America, Chicago, Illinois (United States), Ardham, Massachusetts (United States)

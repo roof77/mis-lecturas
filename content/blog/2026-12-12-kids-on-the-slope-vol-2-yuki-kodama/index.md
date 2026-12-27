@@ -46,7 +46,7 @@ Año 1966, Kyûshû, Japón. Kaoru, recién llegado a un nuevo instituto, conoce
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494456652 / 9788494456657
-- **Publicación original:** 2015-11-27
+- **Publicación original:** 2008-10-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Josei](/tags/josei/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/), [Slice of life](/tags/slice-of-life/)
 - **Ficha en Goodreads:** [Kids on the Slope, vol. 2](https://www.goodreads.com/book/show/28480398-kids-on-the-slope-vol-2)
 

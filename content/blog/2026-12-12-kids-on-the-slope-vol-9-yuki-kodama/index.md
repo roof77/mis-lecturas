@@ -46,7 +46,7 @@ Segunda mitad de los años sesenta. Kaoru, recién llegado a un nuevo instituto,
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494565745 / 9788494565748
-- **Publicación original:** 2016-06-28
+- **Publicación original:** 2012-04-26
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Josei](/tags/josei/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Novela gráfica](/tags/novela-grafica/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/)
 - **Ficha en Goodreads:** [Kids on the Slope, vol. 9](https://www.goodreads.com/book/show/30988110-kids-on-the-slope-vol-9)
 

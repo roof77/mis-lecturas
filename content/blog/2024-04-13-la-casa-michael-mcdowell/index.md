@@ -46,7 +46,7 @@ El clan Caskey se desmorona con la cruenta guerra personal entre Mary-Love y Eli
 - **Formato:** Mass Market Paperback, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419654930 / 9788419654939
-- **Publicación original:** 2024-03-06
+- **Publicación original:** 1983-03-01
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Gótico sureño](/tags/gotico-sureno/)
 - **Lugares:** Perdido, Alabama (United States)
 - **Ficha en Goodreads:** [La casa](https://www.goodreads.com/book/show/202794989-la-casa)

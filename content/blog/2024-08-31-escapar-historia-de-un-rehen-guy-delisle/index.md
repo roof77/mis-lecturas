@@ -44,7 +44,7 @@ Tras numerosos encuentros con él, Guy Delisle decide contar su historia. Un tes
 - **Formato:** Hardcover, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416251754 / 9788416251759
-- **Publicación original:** 2016-01-01
+- **Publicación original:** 2016-09-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/), [Adultos](/tags/adultos/), [Historia](/tags/historia/), [Francia](/tags/francia/)
 - **Nominaciones:** Harvey Awards (2018)
 - **Ficha en Goodreads:** [Escapar. Historia de un rehén](https://www.goodreads.com/book/show/33234122-escapar-historia-de-un-reh-n)

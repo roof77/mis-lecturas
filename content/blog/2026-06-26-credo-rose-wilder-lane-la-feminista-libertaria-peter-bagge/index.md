@@ -43,7 +43,7 @@ Credo es una inmersión profundamente documentada en una figura histórica cuyas
 - **Formato:** Paperback, 116 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417442588 / 9788417442583
-- **Publicación original:** 2020-01-01
+- **Publicación original:** 2019-04-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Biografía](/tags/biografia/), [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Política](/tags/politica/), [Memorias](/tags/memorias/), [Feminismo](/tags/feminismo/)
 - **Personajes:** Rose Wilder Lane
 - **Ficha en Goodreads:** [Credo. Rose Wilder Lane, la feminista libertaria](https://www.goodreads.com/book/show/50689969-credo-rose-wilder-lane-la-feminista-libertaria)

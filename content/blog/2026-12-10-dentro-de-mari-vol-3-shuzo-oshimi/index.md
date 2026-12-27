@@ -44,7 +44,7 @@ Un buen día me desperté convertido en Mari, una estudiante de instituto. Como 
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410223856 / 9788410223851
-- **Publicación original:** 2024-09-25
+- **Publicación original:** 2014-06-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Drama](/tags/drama/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Queer](/tags/queer/), [Japón](/tags/japon/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 3](https://www.goodreads.com/book/show/219275396-dentro-de-mari-vol-3)
 

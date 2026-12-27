@@ -40,7 +40,7 @@ Los recuerdos del primer amor de Toki están guardados en el móvil de Tôno. Si
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494354000 / 9788494354007
-- **Publicación original:** 2015-01-30
+- **Publicación original:** 2010-09-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Cibercafé a la deriva, vol. 5](https://www.goodreads.com/book/show/25061035-cibercaf-a-la-deriva-vol-5)
 

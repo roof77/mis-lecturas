@@ -47,7 +47,7 @@ Una travesía frenética en el corazón de un continente hostil y devastado, don
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9875662100 / 9789875662100
-- **Publicación original:** 2006-10-01
+- **Publicación original:** 1899
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [África](/tags/africa/), [Colegio](/tags/colegio/), [Novela](/tags/novela/), [Aventuras](/tags/aventuras/)
 - **Personajes:** Charles Marlow, Kurtz
 - **Lugares:** Africa, Brussels (Belgium), Belgium, Congo (Congo, the Democratic Republic of the), Central Africa

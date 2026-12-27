@@ -43,7 +43,7 @@ Cuando Jennifer Paige y su hermana adolescente Lisa regresan a Snowfield, donde 
 - **Formato:** Paperback, 374 páginas
 - **Idioma:** Spanish
 - **ISBN:** 842701242X / 9788427012424
-- **Publicación original:** 1988-01-01
+- **Publicación original:** 1983
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Suspense](/tags/suspense/), [Misterio](/tags/misterio/), [Ciencia ficción](/tags/ciencia-ficcion/), [Paranormal](/tags/paranormal/), [Sobrenatural](/tags/sobrenatural/), [Fantasía](/tags/fantasia/)
 - **Lugares:** Snowfieldin (fictive), California (United States)
 - **Ficha en Goodreads:** [Fantasmas](https://www.goodreads.com/book/show/2206684.Fantasmas)

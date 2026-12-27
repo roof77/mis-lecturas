@@ -41,7 +41,7 @@ Advertencias de contenido: pederastia, violación, maltrato psicológico, serofo
 - **Formato:** 246 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412373634 / 9788412373639
-- **Publicación original:** 2021-06-25
+- **Publicación de esta edición:** 2021-06-25
 - **Géneros:** [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [El asesinato de Leah Phar](https://www.goodreads.com/book/show/58562667-el-asesinato-de-leah-phar)
 

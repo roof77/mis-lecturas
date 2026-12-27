@@ -40,7 +40,7 @@ En la línea de su narrativa vital, visceral y sexual, Pedro Juan Gutiérrez nos
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433998811 / 9788433998811
-- **Publicación original:** 2019-08-31
+- **Publicación original:** 2019-06-05
 - **Ficha en Goodreads:** [Estoico y frugal](https://www.goodreads.com/book/show/45479302-estoico-y-frugal)
 
 ## Mi lectura

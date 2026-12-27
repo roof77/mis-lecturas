@@ -44,7 +44,7 @@ After their hair-raising river journey, the Lumberjanes must faces a series of r
 - **Editorial:** BOOM!Box
 - **Formato:** Kindle Edition, 27 páginas
 - **Idioma:** English
-- **Publicación original:** 2019-10-23
+- **Publicación original:** 2014
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Aventuras](/tags/aventuras/), [Queer](/tags/queer/)
 - **Ficha en Goodreads:** [Lumberjanes: Everything Under the Sum](https://www.goodreads.com/book/show/25229189-lumberjanes)
 

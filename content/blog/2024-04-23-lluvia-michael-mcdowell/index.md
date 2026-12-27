@@ -45,7 +45,7 @@ nota: Muy recomendable
 - **Formato:** Mass Market Paperback, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841965499X / 9788419654991
-- **Publicación original:** 2024-04-17
+- **Publicación original:** 1983-06-01
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Gótico sureño](/tags/gotico-sureno/), [Thriller](/tags/thriller/)
 - **Ficha en Goodreads:** [Lluvia](https://www.goodreads.com/book/show/202794928-lluvia)
 

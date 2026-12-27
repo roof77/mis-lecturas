@@ -68,7 +68,7 @@ Ofrecemos, por primera vez en español, una antología de relatos de diferentes 
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788494518164
-- **Publicación original:** 2017-03-01
+- **Publicación de esta edición:** 2017-03-01
 - **Géneros:** [Bizarro](/tags/bizarro/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [Bienvenidos al bizarro](https://www.goodreads.com/book/show/34400061-bienvenidos-al-bizarro)
 

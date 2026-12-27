@@ -34,7 +34,7 @@ Un espectacular recorrido ilustrado por nuestros mundos más oscuros y «deprava
 - **Formato:** Paperback, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412693612 / 9788412693614
-- **Publicación original:** 2023-05-25
+- **Publicación de esta edición:** 2023-05-25
 - **Ficha en Goodreads:** [Suburbia. El libro ilustrado del erotismo, lo prohibido y la molicie en España](https://www.goodreads.com/book/show/148791985-suburbia-el-libro-ilustrado-del-erotismo-lo-prohibido-y-la-molicie-en)
 
 ## Mi lectura

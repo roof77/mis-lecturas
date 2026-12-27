@@ -45,7 +45,7 @@ El funcionario desnudo, primer volumen de sus memorias, es una crónica autobiog
 - **Formato:** Paperback, 268 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477023611 / 9788477023616
-- **Publicación original:** 2001-09-01
+- **Publicación original:** 1968
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [LGTBIQ+](/tags/lgtbiq/), [Memorias](/tags/memorias/), [Queer](/tags/queer/), [Clásico](/tags/clasico/), [Gay](/tags/gay/), [Autobiografía](/tags/autobiografia/), [Humor](/tags/humor/)
 - **Ficha en Goodreads:** [El funcionario desnudo](https://www.goodreads.com/book/show/40513699-el-funcionario-desnudo)
 

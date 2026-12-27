@@ -45,7 +45,7 @@ Ese hecho podría pasar desapercibido en mitad de la fiebre del oro que recorre 
 - **Formato:** Paperback, 808 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416208328 / 9788416208326
-- **Publicación original:** 2014-11-01
+- **Publicación original:** 2013-08-24
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
 - **Lugares:** New Zealand
 - **Premios ganados:** Booker Prize (2013), Governor General's Literary Awards / Prix littéraires du Gouverneur général (2013), Australian Book Industry Award (ABIA) (2014), Ockham New Zealand Book Awards (2014)

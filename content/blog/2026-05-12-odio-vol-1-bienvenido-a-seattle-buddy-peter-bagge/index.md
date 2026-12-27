@@ -37,7 +37,7 @@ Odio sigue la vida de Buddy Bradley, en una continuación de los eventos de la t
 - **Formato:** Paperback, 64 páginas
 - **Idioma:** Spanish
 - **ISBN:** 1594971242 / 9781594971242
-- **Publicación original:** 2005-06-01
+- **Publicación original:** 2005
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio vol. 1: Bienvenido a Seattle, Buddy!](https://www.goodreads.com/book/show/514826.Odio_vol_1)
 

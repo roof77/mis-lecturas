@@ -47,7 +47,7 @@ En la noche del 17 de junio de 1816, después de una velada en compañía de Lor
 - **Formato:** Paperback, 317 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477027390 / 9788477027393
-- **Publicación original:** 2013-01-10
+- **Publicación original:** 1818
 - **Géneros:** [Clásico](/tags/clasico/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Gótico](/tags/gotico/), [Fantasía](/tags/fantasia/), [Colegio](/tags/colegio/), [Literatura](/tags/literatura/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Elizabeth Lavenza, Robert Walton, Henry Clerval, Alphonse Frankenstein, Justine Moritz, Victor Frankenstein, The Monster (Frankenstein)
 - **Lugares:** Geneva (Switzerland), Ingolstadt (Germany), Switzerland, Germany, Arctic Circle

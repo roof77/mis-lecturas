@@ -51,7 +51,7 @@ Emma Cline, que con su éxito mundial Las chicas se reveló como una de las voce
 - **Formato:** Paperback, 296 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433927221 / 9788433927224
-- **Publicación original:** 2024-09-12
+- **Publicación original:** 2023-05-16
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Misterio](/tags/misterio/), [Verano](/tags/verano/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Lugares:** Long Island, New York (United States), New York (State) (United States), Hamptons, New York (United States)
 - **Nominaciones:** PEN/Faulkner Award for Fiction (2024), The Rooster -- The Morning News Tournament of Books (2024), Joyce Carol Oates Prize (2024)

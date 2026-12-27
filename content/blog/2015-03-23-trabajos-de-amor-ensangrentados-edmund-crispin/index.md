@@ -46,7 +46,7 @@ La escuela Castrevenford está inmersa en los preparativos para celebrar el fin 
 - **Formato:** Hardcover, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415578962 / 9788415578963
-- **Publicación original:** 2014-02-01
+- **Publicación original:** 1948
 - **Géneros:** [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Detectives](/tags/detectives/), [Edad de oro](/tags/edad-de-oro/), [Literatura británica](/tags/literatura-britanica/), [Asesinato](/tags/asesinato/), [Thriller](/tags/thriller/)
 - **Personajes:** Gervase Fen, Brenda Boyce, Mr. Merrythought, Michael Somers, Mrs. Bly, Dr. Stanford, Miss Parry, Wells, Mr. Etherege, Mr. Philpotts
 - **Lugares:** Warwickshire, England (United Kingdom), England

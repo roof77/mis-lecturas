@@ -40,7 +40,7 @@ Después de triunfar en los cabarets de media Europa, el bailarín flamenco Juan
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493501867 / 9788493501860
-- **Publicación original:** 2007-02-01
+- **Publicación original:** 1934
 - **Géneros:** [Ficción](/tags/ficcion/), [Rusia](/tags/rusia/), [España](/tags/espana/), [Ficción histórica](/tags/ficcion-historica/)
 - **Ficha en Goodreads:** [El maestro Juan Martínez que estaba allí](https://www.goodreads.com/book/show/2788920-el-maestro-juan-mart-nez-que-estaba-all)
 

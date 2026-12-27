@@ -40,7 +40,7 @@ Makoto es un niño tímido, patoso y debilucho, que se pasa todo el año resfria
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419670588 / 9788419670588
-- **Publicación original:** 2024-02-01
+- **Publicación de esta edición:** 2024-02-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Biografía](/tags/biografia/)
 - **Ficha en Goodreads:** [Torpe de nacimiento](https://www.goodreads.com/book/show/205503244-torpe-de-nacimiento)
 

@@ -36,7 +36,7 @@ Canción de Rachel cuenta la azarosa existencia de una vedette durante los rutil
 - **Formato:** Paperback, 148 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492663510 / 9788492663514
-- **Publicación original:** 2012-10-01
+- **Publicación original:** 1991
 - **Personajes:** Rachel Honeybourne (Beauty)
 - **Ficha en Goodreads:** [Canción de Rachel](https://www.goodreads.com/book/show/13595302-canci-n-de-rachel)
 

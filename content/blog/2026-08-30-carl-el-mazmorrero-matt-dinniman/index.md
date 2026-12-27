@@ -54,7 +54,7 @@ Llega la saga más adictiva y meteórica: de autoeditado a superventas con 1 MIL
 - **Formato:** Paperback, 462 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410466139 / 9788410466135
-- **Publicación original:** 2025-07-10
+- **Publicación original:** 2020-09-21
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Litrpg](/tags/litrpg/), [Humor](/tags/humor/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Aventuras](/tags/aventuras/), [Comedia](/tags/comedia/)
 - **Nominaciones:** Arthur C. Clarke Award (2026), Washington State Book Award (2026), Prix Babelio (2025)
 - **Ficha en Goodreads:** [Carl el mazmorrero](https://www.goodreads.com/book/show/231280059-carl-el-mazmorrero)

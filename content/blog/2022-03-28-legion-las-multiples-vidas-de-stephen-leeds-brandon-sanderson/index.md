@@ -53,7 +53,7 @@ Incluye Legion (ya publicado por Fantascy en 2014), Legión: A flor de piel, nun
 - **Formato:** Paperback, 349 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417347321 / 9788417347321
-- **Publicación original:** 2019-11-14
+- **Publicación original:** 2018-09-18
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Relatos](/tags/relatos/), [Fantasía urbana](/tags/fantasia-urbana/), [Thriller](/tags/thriller/), [Novella](/tags/novella/)
 - **Ficha en Goodreads:** [Legión: Las múltiples vidas de Stephen Leeds](https://www.goodreads.com/book/show/51098395-legi-n)
 

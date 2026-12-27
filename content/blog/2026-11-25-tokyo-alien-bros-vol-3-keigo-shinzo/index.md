@@ -45,7 +45,7 @@ Dada la situación, los hermanos deberán decidir si se quedan en el planeta o r
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Castillian; Spanish
 - **ISBN:** 9791387831509
-- **Publicación original:** 2025-08-28
+- **Publicación original:** 2017-03-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Ciencia ficción](/tags/ciencia-ficcion/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Japón](/tags/japon/)
 - **Ficha en Goodreads:** [Tokyo Alien Bros., Vol. 3](https://www.goodreads.com/book/show/220161060-tokyo-alien-bros-vol-3)
 

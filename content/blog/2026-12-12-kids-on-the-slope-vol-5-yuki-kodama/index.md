@@ -46,7 +46,7 @@ Segunda mitad de los años sesenta, Kyûshû, Japón. Kaoru, recién llegado a u
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494511017 / 9788494511011
-- **Publicación original:** 2016-02-26
+- **Publicación original:** 2010-01-08
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Josei](/tags/josei/), [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Jovenes adultos](/tags/jovenes-adultos/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Coming of age](/tags/coming-of-age/)
 - **Ficha en Goodreads:** [Kids on the Slope, vol. 5](https://www.goodreads.com/book/show/29467619-kids-on-the-slope-vol-5)
 

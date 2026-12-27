@@ -46,7 +46,7 @@ Tras las pulsiones asesinas, tras los desdoblamientos de personalidad, la sed de
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788493836382
-- **Publicación original:** 2011-09-12
+- **Publicación original:** 1994-12-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Kawashima Masayuki
 - **Lugares:** Tokyo (Japan), Japan

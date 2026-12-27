@@ -45,7 +45,7 @@ El nadador en el mar secreto es la historia del arduo nacimiento de un niño con
 - **Formato:** Hardcover, 90 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416259003 / 9788416259007
-- **Publicación original:** 2014-11-01
+- **Publicación original:** 1975
 - **Géneros:** [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Relatos](/tags/relatos/), [Drama](/tags/drama/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Colecciones](/tags/colecciones/), [Literatura hispana](/tags/literatura-hispana/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [El nadador en el mar secreto](https://www.goodreads.com/book/show/23572099-el-nadador-en-el-mar-secreto)
 

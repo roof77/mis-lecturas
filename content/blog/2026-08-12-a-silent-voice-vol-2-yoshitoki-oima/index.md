@@ -44,7 +44,7 @@ Cinco años más tarde, justo antes de quitarse la vida, Shôya Ishida decide bu
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849435406X / 9788494354069
-- **Publicación original:** 2015-04-24
+- **Publicación original:** 2014-01-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Ficción realista](/tags/ficcion-realista/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 2](https://www.goodreads.com/book/show/25449089-a-silent-voice-vol-2)
 

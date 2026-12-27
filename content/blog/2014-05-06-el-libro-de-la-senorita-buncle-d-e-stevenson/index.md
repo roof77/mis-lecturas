@@ -48,7 +48,7 @@ Quien lo ha escrito no es "John Smith" sino Barbara Buncle, una "cuarentona flac
 - **Formato:** Paperback, 378 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484287246 / 9788484287247
-- **Publicación original:** 2012-05-01
+- **Publicación original:** 1934
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Humor](/tags/humor/), [Romance](/tags/romance/), [Literatura británica](/tags/literatura-britanica/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Libros sobre libros](/tags/libros-sobre-libros/)
 - **Personajes:** Barbara Buncle, Augusta Featherstone Hogg, Vivian Greensleeves, Colonel Weatherhead, Arthur Abbott, Sally Carter, Mrs. Carter, Ernest Hathaway, Sarah Walker
 - **Ficha en Goodreads:** [El libro de la señorita Buncle](https://www.goodreads.com/book/show/14061416-el-libro-de-la-se-orita-buncle)

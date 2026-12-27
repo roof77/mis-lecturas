@@ -45,7 +45,7 @@ No vienen como conquistadores, sencillamente, su interés es molestar. Pueden ve
 - **Formato:** Paperback, 158 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8427007035 / 9788427007031
-- **Publicación original:** 1985-01-01
+- **Publicación original:** 1954-09-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Comedia](/tags/comedia/), [Extraterrestres](/tags/extraterrestres/), [Ficción especulativa](/tags/ficcion-especulativa/), [Novela](/tags/novela/), [Clásico](/tags/clasico/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Marciano, vete a casa](https://www.goodreads.com/book/show/12134591-marciano-vete-a-casa)
 

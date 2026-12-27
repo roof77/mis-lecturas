@@ -57,7 +57,7 @@ Traducción de Hugo Camacho.
 - **Formato:** Paperback, 300 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788494318160
-- **Publicación original:** 2015-06-09
+- **Publicación original:** 2011-09-22
 - **Géneros:** [Terror](/tags/terror/), [Bizarro](/tags/bizarro/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Paranormal](/tags/paranormal/), [EEUU](/tags/eeuu/), [Mujeres](/tags/mujeres/)
 - **Premios ganados:** Wonderland Book Award (2011)
 - **Ficha en Goodreads:** [Fantasma](https://www.goodreads.com/book/show/25630619-fantasma)

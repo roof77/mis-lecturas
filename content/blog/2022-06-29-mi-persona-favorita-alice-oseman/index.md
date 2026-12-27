@@ -45,7 +45,7 @@ Después de lanzarse a besar a Nick, Charlie cree que todo se ha acabado, pero..
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408229788 / 9788408229780
-- **Publicación original:** 2020-07-07
+- **Publicación original:** 2019-07-11
 - **Géneros:** [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Gay](/tags/gay/)
 - **Personajes:** Charlie Spring, Nick  Nelson
 - **Lugares:** Kent, England (United Kingdom)

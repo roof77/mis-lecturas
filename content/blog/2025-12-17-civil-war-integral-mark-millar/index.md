@@ -39,7 +39,7 @@ Rare book
 - **Formato:** Hardcover, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490944946 / 9788490944943
-- **Publicación original:** 2016-03-01
+- **Publicación de esta edición:** 2016-03-01
 - **Géneros:** [Marvel](/tags/marvel/), [Comics](/tags/comics/), [Superheroes](/tags/superheroes/)
 - **Ficha en Goodreads:** [Civil War: Integral](https://www.goodreads.com/book/show/27800660-civil-war)
 

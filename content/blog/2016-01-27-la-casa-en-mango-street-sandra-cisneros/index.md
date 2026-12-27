@@ -42,7 +42,7 @@ DISPONIBLE POR PRIMERA VEZ EN EBOOKElogiado por la crítica, admirado por lector
 - **Editorial:** VINTAGE ESPAÑOL
 - **Formato:** Kindle Edition, 146 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2013-04-28
+- **Publicación original:** 1984
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Jovenes adultos](/tags/jovenes-adultos/), [Colegio](/tags/colegio/), [Relatos](/tags/relatos/), [Coming of age](/tags/coming-of-age/), [Contemporaneo](/tags/contemporaneo/), [Poesía](/tags/poesia/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Esperanza, Nenny
 - **Lugares:** Chicago, Illinois (United States)

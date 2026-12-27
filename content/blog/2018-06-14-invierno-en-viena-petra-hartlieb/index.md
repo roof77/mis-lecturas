@@ -47,7 +47,7 @@ Viena, primeros años del siglo XX. Marie trabaja como niñera para la respetabl
 - **Formato:** Paperback, 152 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417151230 / 9788417151232
-- **Publicación original:** 2017-01-01
+- **Publicación original:** 2016-09-21
 - **Géneros:** [Romance](/tags/romance/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Histórico](/tags/historico/), [Literatura alemana](/tags/literatura-alemana/), [Libros sobre libros](/tags/libros-sobre-libros/), [Adultos](/tags/adultos/), [Autoras](/tags/autoras/), [Comfortable](/tags/comfortable/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Invierno en Viena](https://www.goodreads.com/book/show/36243131-invierno-en-viena)
 

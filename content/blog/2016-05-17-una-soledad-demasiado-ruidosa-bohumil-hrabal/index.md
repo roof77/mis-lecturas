@@ -48,7 +48,7 @@ En Una soledad demasiado ruidosa se entrecruzan reflexiones sobre el sentido de 
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8423318540 / 9788423318544
-- **Publicación original:** 1995-05-01
+- **Publicación original:** 1976
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura checa](/tags/literatura-checa/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Libros sobre libros](/tags/libros-sobre-libros/), [Novella](/tags/novella/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Filosofía](/tags/filosofia/)
 - **Personajes:** Haňťa
 - **Lugares:** Prague (Praha) (Czech Republic)

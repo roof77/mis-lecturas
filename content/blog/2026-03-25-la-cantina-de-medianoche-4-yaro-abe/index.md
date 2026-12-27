@@ -45,7 +45,7 @@ Esa minúscula taberna situada en una callejuela del barrio de Shinjuku acoge a 
 - **Formato:** Paperback, 296 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418215534 / 9788418215537
-- **Publicación original:** 2021-07-01
+- **Publicación original:** 2009-08-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/), [Comida](/tags/comida/), [Relatos](/tags/relatos/), [Slice of life](/tags/slice-of-life/), [Cocina](/tags/cocina/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [La cantina de medianoche 4](https://www.goodreads.com/book/show/58655129-la-cantina-de-medianoche-4)
 

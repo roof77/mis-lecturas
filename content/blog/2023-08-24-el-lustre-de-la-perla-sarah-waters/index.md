@@ -46,7 +46,7 @@ La joven Nancy Astley vendía ostras en una pequeña ciudad portuaria en la cost
 - **Formato:** Hardcover, 504 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433970216 / 9788433970213
-- **Publicación original:** 2004-01-01
+- **Publicación original:** 1998-02-05
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Romance](/tags/romance/), [Histórico](/tags/historico/), [Lesbianismo](/tags/lesbianismo/), [Adultos](/tags/adultos/), [Gay](/tags/gay/), [Victoriano](/tags/victoriano/)
 - **Lugares:** London, England, Whitstable, England (United Kingdom)
 - **Premios ganados:** Lambda Literary Award (2000), Betty Trask Award (1999)

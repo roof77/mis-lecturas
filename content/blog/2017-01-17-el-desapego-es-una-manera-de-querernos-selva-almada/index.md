@@ -36,7 +36,7 @@ Las siestas y los arroyos, los cardos y las máquinas, los caminos del litoral a
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6073146132 / 9786073146135
-- **Publicación original:** 2016-11-29
+- **Publicación original:** 2015
 - **Géneros:** [Relatos](/tags/relatos/)
 - **Ficha en Goodreads:** [El desapego es una manera de querernos](https://www.goodreads.com/book/show/31374678-el-desapego-es-una-manera-de-querernos)
 

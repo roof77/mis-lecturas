@@ -46,7 +46,7 @@ Año 1938. Arnold Porritt, un próspero fontanero londinense, ya no sabe qué ha
 - **Editorial:** Hoja de Lata
 - **Formato:** Paperback, 280 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2020-11-01
+- **Publicación original:** 1944
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Humor](/tags/humor/), [Literatura británica](/tags/literatura-britanica/), [Romance](/tags/romance/), [Histórico](/tags/historico/), [Novela](/tags/novela/), [Coming of age](/tags/coming-of-age/)
 - **Lugares:** Devon, England
 - **Ficha en Goodreads:** [Cluny Brown](https://www.goodreads.com/book/show/55219495-cluny-brown)

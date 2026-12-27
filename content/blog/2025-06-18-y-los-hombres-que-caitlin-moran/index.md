@@ -51,7 +51,7 @@ Con la misma perspicacia, lucidez y desvergüenza con las que ha venido abordand
 - **Formato:** Kindle Edition, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433947397 / 9788433947390
-- **Publicación original:** 2025-05-28
+- **Publicación de esta edición:** 2025-05-28
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Humor](/tags/humor/), [Género](/tags/genero/), [Política](/tags/politica/), [Club de lectura](/tags/club-de-lectura/), [Sociología](/tags/sociologia/), [Salud mentál](/tags/salud-mental/), [Estudios de género](/tags/estudios-de-genero/)
 - **Ficha en Goodreads:** [¿Y los hombres qué?](https://www.goodreads.com/book/show/229262898-y-los-hombres-qu)
 

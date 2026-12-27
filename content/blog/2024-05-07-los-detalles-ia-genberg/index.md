@@ -46,7 +46,7 @@ Ganadora del Premio August, el galardón literario más importante de Suecia, y 
 - **Editorial:** Gatopardo Ediciones
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2023-02-20
+- **Publicación original:** 2022-01-07
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Queer](/tags/queer/), [Suecia](/tags/suecia/), [LGTBIQ+](/tags/lgtbiq/), [Literatura sueca](/tags/literatura-sueca/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/)
 - **Lugares:** Sweden
 - **Premios ganados:** Augustpriset (2022), Aftonbladets litteraturpris (2022)

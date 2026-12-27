@@ -38,7 +38,7 @@ En un futuro de sexo, drogas y violencia, un loco sheriff se ha propuesto lelvar
 - **Formato:** Paperback, 121 páginas
 - **Idioma:** Spanish
 - **ISBN:** 848431779X / 9788484317791
-- **Publicación original:** 2004-01-01
+- **Publicación de esta edición:** 2004-01-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [El Asco: El mundo de Ander Klimakks](https://www.goodreads.com/book/show/13484026-el-asco)
 

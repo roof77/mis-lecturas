@@ -63,7 +63,7 @@ Ian McDonald nació en Manchester en 1960, hijo de madre irlandesa y padre escoc
 - **Formato:** Paperback, 432 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8466659331 / 9788466659338
-- **Publicación original:** 2016-06-22
+- **Publicación original:** 2015-09-17
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Espacio](/tags/espacio/), [Space Opera](/tags/space-opera/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
 - **Lugares:** The Moon
 - **Nominaciones:** British Science Fiction Association Award (2015), John W. Campbell Memorial Award (2016), Grand Prix de l'Imaginaire (2019)

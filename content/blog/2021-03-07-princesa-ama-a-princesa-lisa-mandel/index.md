@@ -41,7 +41,7 @@ Lisa Mandel (Marsella, 1977) nos propone una historia singular y divertida, mezc
 - **Formato:** Hardcover, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492534206 / 9788492534203
-- **Publicación original:** 2010-09-10
+- **Publicación original:** 2008-03-20
 - **Géneros:** [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Lesbianismo](/tags/lesbianismo/), [Queer](/tags/queer/), [Novela gráfica](/tags/novela-grafica/), [Francia](/tags/francia/)
 - **Ficha en Goodreads:** [Princesa ama a Princesa](https://www.goodreads.com/book/show/36536635-princesa-ama-a-princesa)
 

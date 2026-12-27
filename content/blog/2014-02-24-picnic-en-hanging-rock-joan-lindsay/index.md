@@ -48,7 +48,7 @@ Febrero de 1900. Un grupo de alumnas del selecto colegio Appleyard para señorit
 - **Formato:** Paperback, 307 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415130031 / 9788415130031
-- **Publicación original:** 2010-11-01
+- **Publicación original:** 1967
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Ficción histórica](/tags/ficcion-historica/), [Australia](/tags/australia/), [Terror](/tags/terror/), [Gótico](/tags/gotico/), [Histórico](/tags/historico/), [Dark Academia](/tags/dark-academia/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** Australia, Australian Outback (Australia)
 - **Ficha en Goodreads:** [Picnic en Hanging Rock](https://www.goodreads.com/book/show/9738320-picnic-en-hanging-rock)

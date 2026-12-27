@@ -44,7 +44,7 @@ Cobertizo es un huérfano sin origen que sólo puede entender las palabras reci�
 - **Formato:** Paperback, 453 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8495971410 / 9788495971418
-- **Publicación original:** 2003-04-01
+- **Publicación original:** 1991
 - **Géneros:** [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Ficción histórica](/tags/ficcion-historica/), [Queer](/tags/queer/), [Gay](/tags/gay/), [Realismo mágico](/tags/realismo-magico/), [Histórico](/tags/historico/), [Club de lectura](/tags/club-de-lectura/), [Nativo americano](/tags/nativo-americano/), [Oeste](/tags/oeste/)
 - **Lugares:** Idaho (United States)
 - **Nominaciones:** Stonewall Book Award (1992), Oregon Book Award (1992)

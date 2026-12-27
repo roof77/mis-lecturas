@@ -42,7 +42,7 @@ LOCAL HEROES kicks off with three stand- alone stories that reintroduce the hero
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467903236 / 9788467903232
-- **Publicación original:** 2010-12-01
+- **Publicación original:** 2004-12-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [Crimen](/tags/crimen/)
 - **Ficha en Goodreads:** [Astro City #5: Héroes locales](https://www.goodreads.com/book/show/13457470-astro-city-5)
 

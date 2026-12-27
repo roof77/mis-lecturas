@@ -44,7 +44,7 @@ The first Nestor Burma mystery. Translated from the French. Cover photo by Rober
 - **Formato:** Paperback, 248 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492663146 / 9788492663149
-- **Publicación original:** 2009-02-01
+- **Publicación de esta edición:** 2009-02-01
 - **Géneros:** [Noir](/tags/noir/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Thriller](/tags/thriller/), [Internacional](/tags/internacional/), [Literatura francesa](/tags/literatura-francesa/), [Detectives](/tags/detectives/)
 - **Ficha en Goodreads:** [Calle de la Estación, 120](https://www.goodreads.com/book/show/9396226-calle-de-la-estaci-n-120)
 

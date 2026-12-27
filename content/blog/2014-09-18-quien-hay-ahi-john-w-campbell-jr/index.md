@@ -40,6 +40,7 @@ Esta novela corta, seguramente la más conocida y trascendente de su producción
 - **Editorial:** Editor digital: Titivillus
 - **Formato:** EPUB, 145 páginas
 - **Idioma:** Spanish
+- **Publicación original:** 1938-08-01
 - **Géneros:** [Terror](/tags/terror/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Novella](/tags/novella/), [Extraterrestres](/tags/extraterrestres/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/)
 - **Premios ganados:** Retro Hugo Award (2014)
 - **Ficha en Goodreads:** [¿Quién hay ahí?](https://www.goodreads.com/book/show/41216167-qui-n-hay-ah)

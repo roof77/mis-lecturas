@@ -47,7 +47,7 @@ La verdadera historia de esta misteriosa ave será revelada en la Cabalgata del 
 - **Formato:** Hardcover, 44 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415208537 / 9788415208532
-- **Publicación original:** 2014-01-01
+- **Publicación original:** 2012
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Niños](/tags/ninos/), [Ficción](/tags/ficcion/), [Aventuras](/tags/aventuras/), [Juvenil](/tags/juvenil/), [Animales](/tags/animales/)
 - **Ficha en Goodreads:** [Hilda y la cabalgata del pájaro](https://www.goodreads.com/book/show/22386038-hilda-y-la-cabalgata-del-p-jaro)
 

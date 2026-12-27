@@ -48,7 +48,7 @@ Brutha es un muchacho sencillo y analfabeto que se enfrenta a terribles problema
 - **Formato:** Mass Market Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8497592247 / 9788497592246
-- **Publicación original:** 2003-01-17
+- **Publicación original:** 1992
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Religión](/tags/religion/), [Sátira](/tags/satira/), [Ciencia ficción](/tags/ciencia-ficcion/), [Novela](/tags/novela/)
 - **Personajes:** The Librarian, Great God Om, Brutha, Exquisitor Vorbis, Didactylos, Simony, Urn
 - **Premios ganados:** Premi Ictineu (2022)

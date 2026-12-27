@@ -47,7 +47,7 @@ En los primeros años del régimen muchos alemanes se burlaron de Hitler y otros
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849422137X / 9788494221378
-- **Publicación original:** 2014-06-02
+- **Publicación original:** 2006
 - **Géneros:** [Historia](/tags/historia/), [No Ficción](/tags/no-ficcion/), [Humor](/tags/humor/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/), [Alemania](/tags/alemania/), [Política](/tags/politica/), [Literatura alemana](/tags/literatura-alemana/), [Holocausto](/tags/holocausto/), [Historia militar](/tags/historia-militar/)
 - **Ficha en Goodreads:** [Heil Hitler, el cerdo está muerto](https://www.goodreads.com/book/show/22517674-heil-hitler-el-cerdo-est-muerto)
 

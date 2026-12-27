@@ -50,7 +50,7 @@ Una investigación sobre varios casos de violación en Estados Unidos que muestr
 - **Formato:** Kindle Edition, 344 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417678174 / 9788417678173
-- **Publicación original:** 2019-06-06
+- **Publicación original:** 2018-02-06
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Crime real](/tags/crime-real/), [Feminismo](/tags/feminismo/), [Crimen](/tags/crimen/), [Adultos](/tags/adultos/), [Justicia social](/tags/justicia-social/), [Misterio](/tags/misterio/), [Sociología](/tags/sociologia/), [Periodismo](/tags/periodismo/)
 - **Nominaciones:** Washington State Book Award (2019), ALCS Dagger for Non-fiction (2018)
 - **Ficha en Goodreads:** [Creedme](https://www.goodreads.com/book/show/51817538-creedme)

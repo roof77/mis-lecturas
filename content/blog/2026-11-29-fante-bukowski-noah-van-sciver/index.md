@@ -40,7 +40,7 @@ Decía Nabokov que cuando la naturaleza te entrega un don te ofrece también un 
 - **Formato:** Paperback, 92 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417442235 / 9788417442231
-- **Publicación original:** 2019-01-01
+- **Publicación original:** 2015-07-22
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Manga](/tags/manga/), [EEUU](/tags/eeuu/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2016)
 - **Ficha en Goodreads:** [Fante Bukowski](https://www.goodreads.com/book/show/43624796-fante-bukowski)

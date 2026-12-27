@@ -44,7 +44,7 @@ La plaza del Diamante ha sido reconocida como una de las mejores novelas catalan
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843501536X / 9788435015363
-- **Publicación original:** 1982-01-01
+- **Publicación original:** 1962
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [España](/tags/espana/), [Ficción histórica](/tags/ficcion-historica/), [Literatura hispana](/tags/literatura-hispana/), [Guerra](/tags/guerra/), [Histórico](/tags/historico/), [Novela](/tags/novela/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/)
 - **Lugares:** Plaça del Diamant, Vila de Gràcia, Barcelona, Catalonia (Spain), Spain
 - **Ficha en Goodreads:** [La plaza del diamante](https://www.goodreads.com/book/show/908350.La_plaza_del_diamante)

@@ -33,7 +33,7 @@ Rare book
 - **Formato:** Paperback
 - **Idioma:** Spanish
 - **ISBN:** 8493406813 / 9788493406813
-- **Publicación original:** 2004-01-01
+- **Publicación de esta edición:** 2004-01-01
 - **Ficha en Goodreads:** [La señorita Stark](https://www.goodreads.com/book/show/107636876-la-se-orita-stark)
 
 ## Mi lectura

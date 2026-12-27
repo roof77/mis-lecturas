@@ -45,7 +45,7 @@ Petra Hartlieb tiene ahora una gran familia, un perro y una librería. Diez año
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416291217 / 9788416291212
-- **Publicación original:** 2015-10-21
+- **Publicación original:** 2014-09-10
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Libros sobre libros](/tags/libros-sobre-libros/), [Biografía](/tags/biografia/), [Literatura alemana](/tags/literatura-alemana/), [Contemporaneo](/tags/contemporaneo/), [Memorias](/tags/memorias/), [Club de lectura](/tags/club-de-lectura/), [Humor](/tags/humor/)
 - **Lugares:** Vienna (Austria)
 - **Ficha en Goodreads:** [Mi maravillosa librería](https://www.goodreads.com/book/show/27272970-mi-maravillosa-librer-a)

@@ -50,7 +50,7 @@ La divertida traducción corre a cargo de Inma S. Andreu, quien ha trabajado has
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8418419709 / 9788418419706
-- **Publicación original:** 2022-10-06
+- **Publicación original:** 2020-06-16
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Dean Thompson, Nina Archer
 - **Ficha en Goodreads:** [Giant Days Vol 13](https://www.goodreads.com/book/show/62909803-giant-days-vol-13)

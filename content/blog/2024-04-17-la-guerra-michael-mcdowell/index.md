@@ -46,7 +46,7 @@ Comienza una nueva era para el clan Caskey: la persistencia y el trabajo duro de
 - **Formato:** Mass Market Paperback, 263 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419654957 / 9788419654953
-- **Publicación original:** 2024-03-20
+- **Publicación original:** 1983-04-01
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Gótico sureño](/tags/gotico-sureno/), [Thriller](/tags/thriller/), [Histórico](/tags/historico/)
 - **Ficha en Goodreads:** [La guerra](https://www.goodreads.com/book/show/202795194-la-guerra)
 

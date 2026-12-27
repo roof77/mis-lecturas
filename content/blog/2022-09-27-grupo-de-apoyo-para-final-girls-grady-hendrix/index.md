@@ -52,7 +52,7 @@ La cuestión con las Final Girls es que da igual lo bajas que sean las probabili
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445013122 / 9788445013120
-- **Publicación original:** 2022-08-31
+- **Publicación original:** 2021-07-13
 - **Géneros:** [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Suspense](/tags/suspense/)
 - **Personajes:** Russell Thorn, Carol Elliott, Garrett Cannon, Stephanie Fugate, Chrissy Mercer, Skye Elliott, Lynnette Tarkington
 - **Lugares:** Los Angeles, California (United States)

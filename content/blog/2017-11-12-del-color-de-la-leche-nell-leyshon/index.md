@@ -46,7 +46,7 @@ En Del color de la leche, Nell Leyshon ha recreado con una belleza trágica un m
 - **Editorial:** Sexto Piso
 - **Formato:** Paperback, 174 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 2012-05-31
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Histórico](/tags/historico/), [Club de lectura](/tags/club-de-lectura/), [Drama](/tags/drama/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Ficción Literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/)
 - **Premios ganados:** Jerwood Fiction Uncovered Prize (2013)
 - **Ficha en Goodreads:** [Del color de la leche](https://www.goodreads.com/book/show/18510721-del-color-de-la-leche)

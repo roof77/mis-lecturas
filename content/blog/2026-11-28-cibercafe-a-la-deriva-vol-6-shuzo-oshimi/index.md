@@ -41,7 +41,7 @@ Kaho Tôno y Kôichi Toki han sido separados a la fuerza. ¡¿Quién es esa niñ
 - **Formato:** Paperback, 200 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494354035 / 9788494354038
-- **Publicación original:** 2015-03-27
+- **Publicación original:** 2011-01-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Terror](/tags/terror/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Cibercafé a la deriva, vol. 6](https://www.goodreads.com/book/show/25280761-cibercaf-a-la-deriva-vol-6)
 

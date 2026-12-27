@@ -35,7 +35,7 @@ Retrato vivo, emotivo y directo (la obra fue escrita casi en el mismo momento en
 - **Formato:** Kindle Edition, 111 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415414390 / 9788415414391
-- **Publicación original:** 2012-07-15
+- **Publicación original:** 2012-06-16
 - **Ficha en Goodreads:** [Música moderna](https://www.goodreads.com/book/show/21654488-m-sica-moderna)
 
 ## Mi lectura

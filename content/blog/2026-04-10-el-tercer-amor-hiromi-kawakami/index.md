@@ -46,7 +46,7 @@ Después de casarse con su amor de infancia, Riko se encuentra atrapada en una r
 - **Editorial:** Alfaguara
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2025-02-13
+- **Publicación original:** 2020-09-23
 - **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción histórica](/tags/ficcion-historica/), [Romance](/tags/romance/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/)
 - **Ficha en Goodreads:** [El tercer amor](https://www.goodreads.com/book/show/223333748-el-tercer-amor)
 

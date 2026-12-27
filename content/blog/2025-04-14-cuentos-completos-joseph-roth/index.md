@@ -34,7 +34,7 @@ En apenas dos décadas, Joseph Roth (1894-1939), uno de los escritores en lengua
 - **Formato:** Hardcover, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483933551 / 9788483933558
-- **Publicación original:** 2024-10-02
+- **Publicación de esta edición:** 2024-10-02
 - **Ficha en Goodreads:** [Cuentos completos](https://www.goodreads.com/book/show/216572664-cuentos-completos)
 
 ## Mi lectura

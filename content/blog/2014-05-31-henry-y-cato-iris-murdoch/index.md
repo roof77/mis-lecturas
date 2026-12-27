@@ -46,7 +46,7 @@ Cuando Henry Marshalson y Cato Forbes se encuentran en Inglaterra después de va
 - **Formato:** Kindle Edition, 415 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415578784 / 9788415578789
-- **Publicación original:** 2013-03-07
+- **Publicación original:** 1976
 - **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Clásico](/tags/clasico/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Autoras](/tags/autoras/), [LGTBIQ+](/tags/lgtbiq/), [Literatura irlandesa](/tags/literatura-irlandesa/)
 - **Ficha en Goodreads:** [Henry y Cato](https://www.goodreads.com/book/show/20750606-henry-y-cato)
 

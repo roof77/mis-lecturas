@@ -45,7 +45,7 @@ Neo-Tokio yace en ruinas. De los escombros ha surgido un imperio poblado por fan
 - **Formato:** Paperback, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498144191 / 9788498144192
-- **Publicación original:** 2006-11-01
+- **Publicación original:** 1990-12-11
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Cyberpunk](/tags/cyberpunk/), [Japón](/tags/japon/), [Distopía](/tags/distopia/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Akira, No. 5](https://www.goodreads.com/book/show/15780676-akira-no-5)
 

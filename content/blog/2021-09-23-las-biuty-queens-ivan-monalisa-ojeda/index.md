@@ -50,7 +50,7 @@ On every page, Iván Monalisa's unique narrative talent is on display as he artf
 - **Formato:** Hardcover, 176 páginas
 - **Idioma:** English
 - **ISBN:** 1662600305 / 9781662600302
-- **Publicación original:** 2021-06-01
+- **Publicación original:** 2019
 - **Géneros:** [Relatos](/tags/relatos/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [Latinos](/tags/latinos/), [Transgenero](/tags/transgenero/), [Contemporaneo](/tags/contemporaneo/), [Adultos](/tags/adultos/), [Nueva York](/tags/nueva-york/)
 - **Ficha en Goodreads:** [Las Biuty Queens](https://www.goodreads.com/book/show/54224000-las-biuty-queens)
 

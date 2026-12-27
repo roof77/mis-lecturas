@@ -45,7 +45,7 @@ Keiko Furukura tiene 36 años y está soltera. De hecho, nunca ha tenido pareja.
 - **Formato:** Kindle Edition, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417761195 / 9788417761196
-- **Publicación original:** 2019-01-28
+- **Publicación original:** 2016-07-27
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Lugares:** Japan
 - **Premios ganados:** Akutagawa Prize 芥川龍之介賞 (2016)

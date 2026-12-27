@@ -50,7 +50,7 @@ Ni tampoco que deberá ganarse uno a uno a todos los granjeros de la comarca.
 - **Formato:** Hardcover, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419654388 / 9788419654380
-- **Publicación original:** 2023-11-02
+- **Publicación original:** 1972
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Animales](/tags/animales/), [Clásico](/tags/clasico/), [Biografía](/tags/biografia/), [Humor](/tags/humor/), [Autobiografía](/tags/autobiografia/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** James Herriot, Siegfried Farnon, Tristan Farnon, Helen Alderson, Mrs. Hall, Mrs. Pumphrey, Tricky Woo, Granville Bennet, Diana Brompton, Herbert Jarvis
 - **Lugares:** Yorkshire, England

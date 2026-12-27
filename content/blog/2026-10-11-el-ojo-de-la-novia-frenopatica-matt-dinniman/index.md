@@ -56,7 +56,7 @@ Bienvenidos, mazmorreros. Bienvenidos al octavo piso de la mazmorra.
 - **Formato:** Paperback, 840 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410466473 / 9788410466470
-- **Publicación original:** 2026-10-01
+- **Publicación original:** 2023-07-02
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Litrpg](/tags/litrpg/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Distopía](/tags/distopia/), [Aventuras](/tags/aventuras/), [Comedia](/tags/comedia/), [Mágia](/tags/magia/)
 - **Ficha en Goodreads:** [El ojo de la novia frenopática](https://www.goodreads.com/book/show/254125747-el-ojo-de-la-novia-frenop-tica)
 

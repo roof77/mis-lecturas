@@ -48,7 +48,7 @@ Pero el amor obra de formas inesperadas, y Nick está más interesado en Charlie
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6078712063 / 9786078712069
-- **Publicación original:** 2020-02-01
+- **Publicación original:** 2018
 - **Géneros:** [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Gay](/tags/gay/)
 - **Personajes:** Charlie  Spring, Nick  Nelson
 - **Lugares:** Kent, England (United Kingdom)

@@ -49,7 +49,7 @@ Mariko Tamaki y Rosemary Valero O’Conell fraguan una historia de amor efervesc
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417442456 / 9788417442453
-- **Publicación original:** 2020-03-19
+- **Publicación original:** 2019-05-07
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Lesbianismo](/tags/lesbianismo/)
 - **Personajes:** Freddy Riley, Laura Dean
 - **Lugares:** Berkeley, California (United States), California (United States)

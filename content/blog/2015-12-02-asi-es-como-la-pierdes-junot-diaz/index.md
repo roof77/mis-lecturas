@@ -50,7 +50,7 @@ Así es como la pierdes, de Junot Díaz, que ha escrito otras obras como La mara
 - **Formato:** ebook, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439726791 / 9788439726791
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 2010-03-22
 - **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [Romance](/tags/romance/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción adulta](/tags/ficcion-adulta/), [Adultos](/tags/adultos/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
 - **Personajes:** Yunior de Las Casas
 - **Lugares:** Dominican Republic, The United States of America, New York City, New York (United States), New Jersey (United States)

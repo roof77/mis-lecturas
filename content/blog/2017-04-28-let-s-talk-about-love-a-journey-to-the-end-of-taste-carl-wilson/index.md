@@ -44,7 +44,7 @@ Non-fans regard Céline Dion as ersatz and plastic, yet to those who love her, n
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** English
 - **ISBN:** 082642788X / 9780826427885
-- **Publicación original:** 2007-12-15
+- **Publicación original:** 2007-11-23
 - **Géneros:** [Música](/tags/musica/), [No Ficción](/tags/no-ficcion/), [Ensayo](/tags/ensayo/), [Crítica](/tags/critica/), [Cultura Pop](/tags/cultura-pop/), [Arte](/tags/arte/), [Filosofía](/tags/filosofia/), [Canada](/tags/canada/), [Biografía](/tags/biografia/)
 - **Ficha en Goodreads:** [Let's Talk About Love: A Journey to the End of Taste](https://www.goodreads.com/book/show/383300.Let_s_Talk_About_Love)
 

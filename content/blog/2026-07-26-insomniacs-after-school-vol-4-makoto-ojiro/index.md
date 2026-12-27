@@ -47,7 +47,7 @@ Ganta e Isaki intentarán salvar el club de astronomía, por un lado organizando
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418788631 / 9788418788635
-- **Publicación original:** 2021-10-29
+- **Publicación original:** 2020-08-07
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Seinen manga](/tags/seinen-manga/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 4](https://www.goodreads.com/book/show/59554434-insomniacs-after-school-vol-4)
 

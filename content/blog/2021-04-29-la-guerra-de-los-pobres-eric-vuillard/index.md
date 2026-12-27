@@ -47,7 +47,7 @@ El espíritu que animó a aquellos valientes interpela incisivamente la realidad
 - **Formato:** Kindle Edition, 96 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849066868X / 9788490668689
-- **Publicación original:** 2020-09-01
+- **Publicación original:** 2019-01-04
 - **Géneros:** [Historia](/tags/historia/), [No Ficción](/tags/no-ficcion/), [Francia](/tags/francia/), [Histórico](/tags/historico/), [Religión](/tags/religion/), [Literatura francesa](/tags/literatura-francesa/), [Novella](/tags/novella/), [Política](/tags/politica/), [Literatura](/tags/literatura/)
 - **Personajes:** Thomas Müntzer
 - **Nominaciones:** International Booker Prize (2021)

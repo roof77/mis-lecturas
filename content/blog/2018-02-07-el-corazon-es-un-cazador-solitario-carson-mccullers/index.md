@@ -50,7 +50,7 @@ Leyendo El corazón es un cazador solitario el lector no puede evitar implicarse
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8432219576 / 9788432219573
-- **Publicación original:** 2001-01-01
+- **Publicación original:** 1940-06-04
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Gótico sureño](/tags/gotico-sureno/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Sureño](/tags/sureno/)
 - **Personajes:** John Singer, Spiros Antonapoulos, Biff Brannon, Jake Blount, Mick Kelly, Benedict Copeland
 - **Ficha en Goodreads:** [El corazón es un cazador solitario](https://www.goodreads.com/book/show/2774939-el-coraz-n-es-un-cazador-solitario)

@@ -47,7 +47,7 @@ Como la pasión y poderío olfativos del protagonista de El perfume, el instrume
 - **Formato:** Paperback, 92 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8432205516 / 9788432205514
-- **Publicación original:** 1984-09-01
+- **Publicación original:** 1981-09-22
 - **Géneros:** [Ficción](/tags/ficcion/), [Teatro](/tags/teatro/), [Literatura alemana](/tags/literatura-alemana/), [Música](/tags/musica/), [Alemania](/tags/alemania/), [Clásico](/tags/clasico/), [Drama](/tags/drama/), [Contemporaneo](/tags/contemporaneo/), [Siglo XX](/tags/siglo-xx/)
 - **Premios ganados:** Schlegel-Tieck Prize (1988)
 - **Ficha en Goodreads:** [El contrabajo](https://www.goodreads.com/book/show/241418.El_contrabajo)

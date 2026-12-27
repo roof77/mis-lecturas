@@ -48,7 +48,7 @@ Sin embargo, su necesidad de obtener ingresos, sus propias contradicciones, y ta
 - **Formato:** Paperback, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419940860 / 9788419940865
-- **Publicación original:** 2025-10-18
+- **Publicación original:** 2025-05-20
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Lesbianismo](/tags/lesbianismo/), [Política](/tags/politica/), [Feminismo](/tags/feminismo/)
 - **Nominaciones:** Libby Award (2026)
 - **Ficha en Goodreads:** [Consumida](https://www.goodreads.com/book/show/236081997-consumida)

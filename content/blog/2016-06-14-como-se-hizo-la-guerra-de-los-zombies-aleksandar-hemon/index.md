@@ -46,7 +46,7 @@ Ambientada en unos Estados Unidos todavía traumatizados por los atentados del 1
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416213690 / 9788416213696
-- **Publicación original:** 2016-05-01
+- **Publicación original:** 2015-05-05
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Zombies](/tags/zombies/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [Cómo se hizo La guerra de los zombies](https://www.goodreads.com/book/show/30337730-c-mo-se-hizo-la-guerra-de-los-zombies)
 

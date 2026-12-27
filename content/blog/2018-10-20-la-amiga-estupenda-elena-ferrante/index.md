@@ -52,7 +52,7 @@ Por primera vez Ferrante aborda una narración muy amplia, poniendo en escena un
 - **Formato:** Paperback, 392 páginas
 - **Idioma:** Spanish
 - **ISBN:** 842642144X / 9788426421449
-- **Publicación original:** 2020-12-31
+- **Publicación original:** 2011-10-19
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Italia](/tags/italia/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura italiana](/tags/literatura-italiana/), [Contemporaneo](/tags/contemporaneo/), [Histórico](/tags/historico/), [Novela](/tags/novela/)
 - **Personajes:** Raffaella Cerullo (Lila), Elena Greco (Lenuccia), Stefano Carracci, Pasquale Peluso, Carmela Peluso, Ada Cappuccio, Antonio Cappuccio, Nino Sarratore, Enzo Scanno, Marcello Solara
 - **Lugares:** Italy, Naples (Italy), Campania (Italy)

@@ -38,7 +38,7 @@ Aunque, a principios de los años 70, firmara algunos de los artículos más res
 - **Formato:** Hardcover, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419234095 / 9788419234094
-- **Publicación original:** 2023-02-14
+- **Publicación de esta edición:** 2023-02-14
 - **Ficha en Goodreads:** [La Única Chica: De redactora en Rolling Stone a guionista en Los Soprano](https://www.goodreads.com/book/show/205147538-la-nica-chica)
 
 ## Mi lectura

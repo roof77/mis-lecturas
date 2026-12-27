@@ -36,7 +36,7 @@ Franny Fox y Bicho se han escapado. La policía les está buscando, pero no son 
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841967074X / 9788419670748
-- **Publicación original:** 2024-04-11
+- **Publicación de esta edición:** 2024-04-11
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Las efímeras. Tomo 1](https://www.goodreads.com/book/show/211172597-las-ef-meras-tomo-1)
 

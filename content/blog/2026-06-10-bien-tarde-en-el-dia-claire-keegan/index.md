@@ -43,7 +43,7 @@ Un cajón exclusivo en el armario. La copia de una llave. Un te amo dicho a tiem
 - **Formato:** Kindle Edition, 38 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9877123282 / 9789877123289
-- **Publicación original:** 2024-04-01
+- **Publicación original:** 2022-02-22
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Novella](/tags/novella/), [Feminismo](/tags/feminismo/), [Adultos](/tags/adultos/)
 - **Lugares:** Ireland, Dublin (Ireland)
 - **Nominaciones:** British Book Award (2024)

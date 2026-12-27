@@ -48,7 +48,7 @@ Light Yagami se ha topado con la horma de su zapato mientras implementa su plan 
 - **Formato:** Paperback, 392 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8467912103 / 9788467912104
-- **Publicación original:** 2013-05-24
+- **Publicación original:** 2003
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Jovenes adultos](/tags/jovenes-adultos/), [Crimen](/tags/crimen/)
 - **Personajes:** Light Yagami, Ryuk
 - **Ficha en Goodreads:** [Death Note: Black Edition, Volumen II (Death Note: Black Edition, #2)](https://www.goodreads.com/book/show/18522381-death-note)

@@ -42,7 +42,7 @@ Estado policial, guerra con armas químicas, urgencia medioambiental... En una s
 - **Formato:** Hardcover, 152 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841821516X / 9788418215162
-- **Publicación original:** 2020-09-10
+- **Publicación original:** 2019-10-08
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Política](/tags/politica/), [Adultos](/tags/adultos/), [Distopía](/tags/distopia/), [Queer](/tags/queer/)
 - **Premios ganados:** Los Angeles Times Book Prize (2019)
 - **Ficha en Goodreads:** [El difícil mañana](https://www.goodreads.com/book/show/55293267-el-dif-cil-ma-ana)

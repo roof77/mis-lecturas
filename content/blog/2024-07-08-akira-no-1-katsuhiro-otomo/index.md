@@ -44,7 +44,7 @@ En la hostil y caótica megalópolis de Neo Tokyo, Tetsuo y sus compañeros debe
 - **Formato:** Paperback, 362 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498143594 / 9788498143591
-- **Publicación original:** 2005-11-01
+- **Publicación original:** 1984-09-21
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Cyberpunk](/tags/cyberpunk/), [Japón](/tags/japon/), [Distopía](/tags/distopia/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Lugares:** Japan
 - **Premios ganados:** Kodansha Manga Award (1984)

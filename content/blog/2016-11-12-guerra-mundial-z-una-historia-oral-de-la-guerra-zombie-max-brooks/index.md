@@ -49,7 +49,7 @@ Un relato insólito y realista, lleno de interrogantes sobre cómo se comportó 
 - **Formato:** Paperback, 464 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8496968812 / 9788496968813
-- **Publicación original:** 2008-05-30
+- **Publicación original:** 2006-09-12
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Zombies](/tags/zombies/), [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Postapocalíptico](/tags/postapocaliptico/), [Distopía](/tags/distopia/), [Apocalipsis](/tags/apocalipsis/), [Guerra](/tags/guerra/)
 - **Personajes:** Zombies, Kwang Jing-shu, Nury Televaldi, Stanley MacDonald, Todd Wainio, Maria Zhuganova, Jesika Hendricks, Joe Muhammad
 - **Premios ganados:** Audie Award (2014)

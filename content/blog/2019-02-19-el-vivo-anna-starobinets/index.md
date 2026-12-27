@@ -49,7 +49,7 @@ Ya no hay individuos, cada ser humano no es más que un elemento en una concienc
 - **Formato:** Paperback, 382 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493935867 / 9788493935863
-- **Publicación original:** 2012-11-19
+- **Publicación original:** 2011
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Rusia](/tags/rusia/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Literatura rusa](/tags/literatura-rusa/), [Cyberpunk](/tags/cyberpunk/), [Terror](/tags/terror/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Premios ganados:** Prix européen Utopiales des pays de la Loire (2016)
 - **Ficha en Goodreads:** [El vivo](https://www.goodreads.com/book/show/16158844-el-vivo)

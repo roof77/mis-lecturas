@@ -42,7 +42,7 @@ Hay lugar para lo improbable en el día a día de estos espléndidos personajes 
 - **Formato:** Kindle Edition, 132 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8426404227 / 9788426404220
-- **Publicación original:** 2017-04-06
+- **Publicación original:** 2023
 - **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Anatomía de las distancias cortas](https://www.goodreads.com/book/show/35378867-anatom-a-de-las-distancias-cortas)
 

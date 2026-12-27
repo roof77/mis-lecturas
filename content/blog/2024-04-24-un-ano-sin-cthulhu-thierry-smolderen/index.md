@@ -41,7 +41,7 @@ Todos recuerdan la tragedia de Auln-sur-D’Arcq. A mediados de los años 80, un
 - **Formato:** Hardcover, 174 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467951141 / 9788467951141
-- **Publicación original:** 2022-03-01
+- **Publicación original:** 2019-10-04
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [Un año sin Cthulhu](https://www.goodreads.com/book/show/60698598-un-a-o-sin-cthulhu)
 

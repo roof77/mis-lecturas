@@ -47,7 +47,7 @@ Una de las mejores novelas rusas de todos los tiempos. La historia de un amor ap
 - **Formato:** Paperback, 136 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416440182 / 9788416440184
-- **Publicación original:** 2015-09-07
+- **Publicación original:** 1865
 - **Géneros:** [Clásico](/tags/clasico/), [Rusia](/tags/rusia/), [Ficción](/tags/ficcion/), [Literatura rusa](/tags/literatura-rusa/), [Relatos](/tags/relatos/), [Siglo XIX](/tags/siglo-xix/), [Literatura](/tags/literatura/), [Romance](/tags/romance/), [Novella](/tags/novella/), [Crimen](/tags/crimen/)
 - **Lugares:** Mtsensk (Russian Federation)
 - **Ficha en Goodreads:** [Lady Macbeth de Mtsensk](https://www.goodreads.com/book/show/28053317-lady-macbeth-de-mtsensk)

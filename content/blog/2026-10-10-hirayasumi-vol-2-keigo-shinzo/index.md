@@ -46,7 +46,7 @@ Hideki es el amigo del alma de Hiroto y pronto será padre. Yomogi es una ocupad
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419536873 / 9788419536877
-- **Publicación original:** 2023-05-31
+- **Publicación original:** 2021-12-10
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Seinen manga](/tags/seinen-manga/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 2](https://www.goodreads.com/book/show/157542570-hirayasumi-vol-2)
 

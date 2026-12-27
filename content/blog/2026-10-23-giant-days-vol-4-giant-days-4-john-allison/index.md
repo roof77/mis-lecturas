@@ -46,7 +46,7 @@ Es primavera en la universidad de Sheffield; las flores florecen, los pájaros c
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8417058303 / 9788417058302
-- **Publicación original:** 2018-12-27
+- **Publicación original:** 2017-02-14
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/), [Ficción realista](/tags/ficcion-realista/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw
 - **Lugares:** Sheffield, Yorkshire, England

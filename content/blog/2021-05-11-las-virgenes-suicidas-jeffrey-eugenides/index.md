@@ -48,7 +48,7 @@ Los jovencitos del barrio habían estado siempre fascinados por esas inalcanzabl
 - **Formato:** Mass Market Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433966820 / 9788433966827
-- **Publicación original:** 2022-07-01
+- **Publicación original:** 1993
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/), [Salud mentál](/tags/salud-mental/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Cecilia Lisbon, Lux Lisbon, Mary Lisbon, Therese Lisbon, Bonnie Lisbon
 - **Lugares:** Michigan (United States), Midwest (United States), Grosse Pointe, Michigan (United States)

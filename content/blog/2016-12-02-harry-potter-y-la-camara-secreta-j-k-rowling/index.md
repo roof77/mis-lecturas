@@ -45,7 +45,7 @@ Tras derrotar una vez más a lord Voldemort, su siniestro enemigo en Harry Potte
 - **Editorial:** Salamandra
 - **Formato:** Hardcover, 286 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 1999-10-01
+- **Publicación original:** 1998-07-02
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Aventuras](/tags/aventuras/), [Clásico](/tags/clasico/)
 - **Personajes:** Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Rubeus Hagrid, Lord Voldemort, Minerva McGonagall, Neville Longbottom, Fred Weasley
 - **Lugares:** Hogwarts School of Witchcraft and Wizardry (United Kingdom)

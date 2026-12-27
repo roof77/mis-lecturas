@@ -46,7 +46,7 @@ Lo que nadie sabe es que Phil es un prisionero, y que hasta hace unas semanas y 
 - **Formato:** Paperback, 146 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412621794 / 9788412621792
-- **Publicación original:** 2023-05-01
+- **Publicación original:** 2015-11-13
 - **Géneros:** [Terror](/tags/terror/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Caramelo ácido](https://www.goodreads.com/book/show/194947181-caramelo-cido)
 

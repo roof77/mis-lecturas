@@ -46,7 +46,7 @@ Alfa Ndiaye es senegalés y ha acabado combatiendo con el ejército francés en 
 - **Formato:** Paperback, 156 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433980521 / 9788433980526
-- **Publicación original:** 2019-11-13
+- **Publicación original:** 2018-08-16
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [África](/tags/africa/), [Guerra](/tags/guerra/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Senegal](/tags/senegal/), [Francia](/tags/francia/), [Terror](/tags/terror/), [Primera guerra mundial](/tags/primera-guerra-mundial/)
 - **Personajes:** Alfa Ndiaye, Mademba Diop, Fary Thiam, Jean-Baptiste, Penndo Ba, Captain Armand, Mademoiselle François, Doctor François, Ibrahima Seck, Yoro Ba
 - **Lugares:** Senegal, France

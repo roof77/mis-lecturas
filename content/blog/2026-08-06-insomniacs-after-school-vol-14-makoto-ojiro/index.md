@@ -48,7 +48,7 @@ Aquí concluye esta gran historia juvenil, que cuenta con una adaptación animad
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841022335X / 9788410223356
-- **Publicación original:** 2024-05-28
+- **Publicación original:** 2023-10-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Slice of life](/tags/slice-of-life/), [Jovenes adultos](/tags/jovenes-adultos/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Adolescencia](/tags/adolescencia/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 14](https://www.goodreads.com/book/show/213603068-insomniacs-after-school-vol-14)
 

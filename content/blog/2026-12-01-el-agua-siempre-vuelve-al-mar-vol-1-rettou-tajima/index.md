@@ -42,7 +42,7 @@ Rettou Tajima vuelve a la carga, dibujando con naturalidad una historia familiar
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 9791387506827
-- **Publicación original:** 2025-04-30
+- **Publicación original:** 2019-05-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)
 - **Premios ganados:** Tezuka Osamu Cultural Prize (2020)
 - **Nominaciones:** Manga Taisho Award (2020)

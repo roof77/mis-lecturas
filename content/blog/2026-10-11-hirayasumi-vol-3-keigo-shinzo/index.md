@@ -44,7 +44,7 @@ Hiroto Ikuta, de 29 años y sin empleo fijo, vive con su prima Natsumi, de 18, e
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419914169 / 9788419914163
-- **Publicación original:** 2023-07-27
+- **Publicación original:** 2022-04-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Seinen manga](/tags/seinen-manga/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** American Manga Award (2025)
 - **Ficha en Goodreads:** [Hirayasumi, vol. 3](https://www.goodreads.com/book/show/195105746-hirayasumi-vol-3)

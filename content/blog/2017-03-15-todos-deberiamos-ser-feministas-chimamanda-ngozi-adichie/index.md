@@ -45,7 +45,7 @@ Adaptado de su magnífica TEDx Talk del 2013, en tan solo 72 páginas Adichie no
 - **Formato:** Kindle Edition, 32 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439731043 / 9788439731047
-- **Publicación original:** 2015-09-03
+- **Publicación original:** 2012
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Ensayo](/tags/ensayo/), [Política](/tags/politica/), [Mujeres](/tags/mujeres/), [África](/tags/africa/), [Justicia social](/tags/justicia-social/), [Nigeria](/tags/nigeria/), [Género](/tags/genero/)
 - **Ficha en Goodreads:** [Todos deberíamos ser feministas](https://www.goodreads.com/book/show/26529549-todos-deber-amos-ser-feministas)
 

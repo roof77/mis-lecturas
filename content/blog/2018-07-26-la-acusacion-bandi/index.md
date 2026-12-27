@@ -48,7 +48,7 @@ Ambientados en la década de 1990, en los últimos años del liderazgo de Kim Il
 - **Formato:** Paperback, 242 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417007075 / 9788417007072
-- **Publicación original:** 2017-05-29
+- **Publicación original:** 2014-05-01
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Ásia](/tags/asia/), [Ficción histórica](/tags/ficcion-historica/), [Política](/tags/politica/), [Contemporaneo](/tags/contemporaneo/), [Literatura asiática](/tags/literatura-asiatica/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/)
 - **Lugares:** North Korea (Korea, Democratic People's Republic of)
 - **Nominaciones:** Aspen Words Literary Prize (2018)

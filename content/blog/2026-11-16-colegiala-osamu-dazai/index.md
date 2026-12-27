@@ -47,7 +47,7 @@ Una chica joven, de familia pobre, se ve obligada a cometer un robo por amor. Un
 - **Formato:** Paperback, 272 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8415578938 / 9788415578932
-- **Publicación original:** 2013-09-01
+- **Publicación original:** 1939-07-20
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Japón](/tags/japon/), [Relatos](/tags/relatos/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Novella](/tags/novella/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
 - **Lugares:** Japan
 - **Ficha en Goodreads:** [Colegiala](https://www.goodreads.com/book/show/18482000-colegiala)

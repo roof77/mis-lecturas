@@ -49,7 +49,7 @@ UN DELICIOSO CUENTO DE TERROR SOBRE LA IDENTIDAD Y EL OLVIDO
 - **Formato:** Paperback, 168 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418052678 / 9788418052675
-- **Publicación original:** 2022-03-03
+- **Publicación original:** 2021-05-28
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [LGTBIQ+](/tags/lgtbiq/), [Brujas](/tags/brujas/), [Terror](/tags/terror/), [Paranormal](/tags/paranormal/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Grito nocturno](https://www.goodreads.com/book/show/60538062-grito-nocturno)
 

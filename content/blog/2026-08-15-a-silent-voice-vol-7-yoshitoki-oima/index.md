@@ -46,7 +46,7 @@ Sumido en la desesperación, Shôya decide mirar al frente y esforzarse por subs
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494511033 / 9788494511035
-- **Publicación original:** 2016-02-26
+- **Publicación original:** 2014-12-17
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela gráfica](/tags/novela-grafica/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/), [Shonen](/tags/shonen/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 7](https://www.goodreads.com/book/show/29422515-a-silent-voice-vol-7)
 

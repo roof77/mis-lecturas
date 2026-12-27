@@ -46,7 +46,7 @@ En octubre de 1963, Annie Ernaux, la protagonista de esta historia, se encuentra
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483101645 / 9788483101643
-- **Publicación original:** 2001-03-01
+- **Publicación original:** 2000-03-14
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Feminismo](/tags/feminismo/), [Francia](/tags/francia/), [Premio Nobel](/tags/premio-nobel/), [Biografía](/tags/biografia/), [Literatura francesa](/tags/literatura-francesa/), [Mujeres](/tags/mujeres/), [Contemporaneo](/tags/contemporaneo/)
 - **Lugares:** France
 - **Nominaciones:** Independent Publisher Book Award (IPPY) (2002), Metų verstinė knyga (2023)

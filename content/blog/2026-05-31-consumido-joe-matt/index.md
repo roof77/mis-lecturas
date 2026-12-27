@@ -41,7 +41,7 @@ Continuación de la conocida serie «Peepshow» (Pobre cabrón, Buen tiempo), Co
 - **Formato:** Paperback, 128 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788493608132
-- **Publicación original:** 2011-03-01
+- **Publicación original:** 2007-07-10
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [Autobiografía](/tags/autobiografia/), [Biografía](/tags/biografia/), [Siglo XXI](/tags/siglo-xxi/)
 - **Ficha en Goodreads:** [Consumido](https://www.goodreads.com/book/show/12152073-consumido)
 

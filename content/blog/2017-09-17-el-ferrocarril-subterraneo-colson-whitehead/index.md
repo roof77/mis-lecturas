@@ -50,7 +50,7 @@ Whitehead nos brinda una historia universal, onírica y a la vez brutalmente rea
 - **Editorial:** Literatura Random House
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2017-09-01
+- **Publicación original:** 2016-08-02
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Raza](/tags/raza/), [Afroamericanos](/tags/afroamericanos/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Caesar (The Underground Railroad), Cora Randall, Mabel Randall, Arnold Ridgeway, Martin Wells, Ethel Wells, Royal (The Underground Railroad), Homer (The Underground Railroad), Boseman (The Underground Railroad), Ajarry (The Underground Railroad)
 - **Lugares:** Georgia (United States), South Carolina (United States), North Carolina (United States), Tennessee (United States), Indiana (United States), The United States of America

@@ -47,7 +47,7 @@ Con un estilo beligerante y directo, al tiempo que cuidadosamente elaborado, ref
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491810145 / 9788491810148
-- **Publicación original:** 2018-02-22
+- **Publicación original:** 2016-05-31
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Feminismo](/tags/feminismo/), [Ensayo](/tags/ensayo/), [Memorias](/tags/memorias/), [Política](/tags/politica/), [Escritura](/tags/escritura/), [Mujeres](/tags/mujeres/), [Género](/tags/genero/), [Justicia social](/tags/justicia-social/)
 - **Premios ganados:** Locus Award (2017), Audie Award (2017)
 - **Nominaciones:** Hugo Award (2017), Goodreads Choice Award (2016), Readers' Favorite Nonfiction (2016)

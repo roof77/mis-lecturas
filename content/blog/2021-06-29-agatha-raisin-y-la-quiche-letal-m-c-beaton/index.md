@@ -62,7 +62,7 @@ The Globe And Mail
 - **Formato:** Hardcover, 274 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467259817 / 9788467259810
-- **Publicación original:** 2014-01-01
+- **Publicación original:** 1992
 - **Géneros:** [Misterio](/tags/misterio/), [Cozy mystery](/tags/cozy-mystery/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Comfortable](/tags/comfortable/), [Thriller](/tags/thriller/), [Literatura británica](/tags/literatura-britanica/), [Humor](/tags/humor/), [Adultos](/tags/adultos/)
 - **Personajes:** Agatha Raisin, Bill Wong, James Lacey, Roy Silver
 - **Lugares:** Cotswolds, England, London, England

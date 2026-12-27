@@ -41,7 +41,7 @@ Una mujer pasa el día de su boda buscando frenéticamente a su futuro marido, o
 - **Formato:** Paperback, 163 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494353977 / 9788494353970
-- **Publicación original:** 2015-12-01
+- **Publicación de esta edición:** 2015-12-01
 - **Géneros:** [Relatos](/tags/relatos/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Thriller](/tags/thriller/)
 - **Ficha en Goodreads:** [Cuentos escogidos](https://www.goodreads.com/book/show/28160703-cuentos-escogidos)
 

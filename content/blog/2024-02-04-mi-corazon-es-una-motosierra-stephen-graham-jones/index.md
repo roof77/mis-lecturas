@@ -45,7 +45,7 @@ Jade Daniels es una adolescente fanática de los slashers que vive en Proofrock,
 - **Formato:** Paperback, 464 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788412564 / 9788412564051
-- **Publicación original:** 2023-10-30
+- **Publicación original:** 2021-08-31
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Índigenas](/tags/indigenas/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Jade Daniels, Letha Mondragon, Theo Mondragon
 - **Lugares:** Idaho (United States), Midwest (United States)

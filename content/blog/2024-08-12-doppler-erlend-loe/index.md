@@ -48,7 +48,7 @@ Esta satírica novela, que fue todo un éxito en Noruega, nos hace reflexionar s
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417651152 / 9788417651152
-- **Publicación original:** 2019-01-01
+- **Publicación original:** 2004
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Literatura escandinava](/tags/literatura-escandinava/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/), [Adultos](/tags/adultos/)
 - **Personajes:** Andreas Doppler
 - **Lugares:** Norway

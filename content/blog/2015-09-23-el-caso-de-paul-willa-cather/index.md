@@ -49,7 +49,7 @@ Considerada una de las mejores obras de literatura estadounidense, esta novela e
 - **Formato:** Paperback, 72 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8492683279 / 9788492683277
-- **Publicación original:** 2010-09-01
+- **Publicación original:** 1905-05-25
 - **Géneros:** [Relatos](/tags/relatos/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Colegio](/tags/colegio/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Universidad](/tags/universidad/)
 - **Ficha en Goodreads:** [El caso de Paul](https://www.goodreads.com/book/show/13199136-el-caso-de-paul)
 

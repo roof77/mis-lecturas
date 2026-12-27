@@ -44,7 +44,7 @@ Una de las mejores obras de una de las principales autoras de manga de todos los
 - **Formato:** Paperback, 348 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8484495272 / 9788484495277
-- **Publicación original:** 2005-06-30
+- **Publicación original:** 1993-05-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/), [Seinen manga](/tags/seinen-manga/), [Slice of life](/tags/slice-of-life/), [Literatura japanesa](/tags/literatura-japanesa/)
 - **Ficha en Goodreads:** [Maison Ikkoku 9](https://www.goodreads.com/book/show/345429.Maison_Ikkoku_9)
 

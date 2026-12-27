@@ -47,7 +47,7 @@ En este libro, Susana Moreira Marques se rebela contra una máxima que repetía 
 - **Formato:** Paperback, 118 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841600188X / 9788416001880
-- **Publicación original:** 2018-01-01
+- **Publicación original:** 2012-10-01
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Portugal](/tags/portugal/), [Literatura portuguesa](/tags/literatura-portuguesa/), [Muerte](/tags/muerte/), [Memorias](/tags/memorias/), [Aflicción](/tags/afliccion/), [Ensayo](/tags/ensayo/), [Contemporaneo](/tags/contemporaneo/), [Autoras](/tags/autoras/), [Salud](/tags/salud/)
 - **Ficha en Goodreads:** [Ahora y en la hora de nuestra muerte](https://www.goodreads.com/book/show/42188596-ahora-y-en-la-hora-de-nuestra-muerte)
 

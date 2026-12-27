@@ -42,7 +42,7 @@ Esa minúscula taberna no tiene nombre, su dueño tampoco. Sin embargo, en el ba
 - **Formato:** Paperback, 300 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417575243 / 9788417575243
-- **Publicación original:** 2019-05-01
+- **Publicación original:** 2007-12-26
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Japón](/tags/japon/), [Novela gráfica](/tags/novela-grafica/), [Comida](/tags/comida/), [Slice of life](/tags/slice-of-life/), [Francia](/tags/francia/), [Ásia](/tags/asia/)
 - **Premios ganados:** Prix Asie de la Critique (2017)
 - **Ficha en Goodreads:** [La cantina de medianoche 1](https://www.goodreads.com/book/show/45993418-la-cantina-de-medianoche-1)

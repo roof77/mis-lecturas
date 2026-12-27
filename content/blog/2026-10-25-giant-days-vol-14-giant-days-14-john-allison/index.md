@@ -48,7 +48,7 @@ Volvemos a Sheffield una última vez ahora que Daisy y Esther están a punto de 
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8418419806 / 9788418419805
-- **Publicación original:** 2023-02-01
+- **Publicación original:** 2020-10-21
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Susan Ptolemy, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Emilia Martinez, Dean Thompson, Nina Archer
 - **Ficha en Goodreads:** [Giant Days, Vol. 14 (Giant Days, #14)](https://www.goodreads.com/book/show/111375957-giant-days-vol-14)

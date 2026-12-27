@@ -39,7 +39,7 @@ Adolf es la historia de tres personas llamadas Adolf: un niño judío que viven 
 - **Formato:** Hardcover, 1200 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467496703 / 9788467496703
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 1984
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/)
 - **Ficha en Goodreads:** [Adolf Integral, volúmenes 1 y 2](https://www.goodreads.com/book/show/35833660-adolf-integral-vol-menes-1-y-2)
 

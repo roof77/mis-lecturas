@@ -47,7 +47,7 @@ El volumen que complementa a Marvel Integral. Civil War. Descubre el camino segu
 - **Formato:** Hardcover, 408 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8490945152 / 9788490945155
-- **Publicación original:** 2016-03-01
+- **Publicación original:** 2007-05-02
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Marvel](/tags/marvel/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Civil war](/tags/civil-war/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Doctor Victor von Doom, Sharon Carter (Marvel), Steve Rogers, The Vision, Sam Wilson, Kate Bishop, Maria Hill, Thomas Raymond, Johann Schmidt, Eli Bradley
 - **Ficha en Goodreads:** [Capitán América. Civil war](https://www.goodreads.com/book/show/36260005-capit-n-am-rica-civil-war)

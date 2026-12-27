@@ -46,7 +46,7 @@ La conoces perfectamente, la conoces tanto que puede que seas tú. Sheila es bas
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416213488 / 9788416213481
-- **Publicación original:** 2015-10-26
+- **Publicación original:** 1972
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Chick lit](/tags/chick-lit/), [Romance](/tags/romance/), [Judaismo](/tags/judaismo/), [Nueva York](/tags/nueva-york/), [Comedia](/tags/comedia/), [Novela](/tags/novela/), [EEUU](/tags/eeuu/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Sheila Levine está muerta y vive en Nueva York](https://www.goodreads.com/book/show/25975508-sheila-levine-est-muerta-y-vive-en-nueva-york)
 

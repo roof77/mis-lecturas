@@ -48,7 +48,7 @@ Nick y Charlie están muy enamorados. Por fin se han dicho esas dos palabras que
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408283537 / 9788408283539
-- **Publicación original:** 2024-02-14
+- **Publicación original:** 2023-12-07
 - **Géneros:** [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Gay](/tags/gay/), [Salud mentál](/tags/salud-mental/)
 - **Premios ganados:** Goodreads Choice Award (2024), She Reads Best of Award (2023)
 - **Nominaciones:** British Book Award (2024), Readers' Favorite Young Adult Fiction (2024)

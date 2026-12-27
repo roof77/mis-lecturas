@@ -44,7 +44,7 @@ Collects issues 16 through 20.
 - **Formato:** Paperback, 120 páginas
 - **Idioma:** English
 - **ISBN:** 1534306803 / 9781534306806
-- **Publicación original:** 2018-08-28
+- **Publicación original:** 2018-09-04
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Mágia](/tags/magia/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [I Hate Fairyland, Vol. 4: Sadly Never After](https://www.goodreads.com/book/show/37491878-i-hate-fairyland-vol-4)
 

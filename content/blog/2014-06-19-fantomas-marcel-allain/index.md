@@ -49,7 +49,7 @@ Recortado sobre los cielos de Paris, un hombre enmascarado y vestido de etiqueta
 - **Formato:** Paperback, 328 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8439701853 / 9788439701859
-- **Publicación original:** 2000-01-01
+- **Publicación original:** 1911
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Francia](/tags/francia/), [Literatura francesa](/tags/literatura-francesa/), [Siglo XX](/tags/siglo-xx/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Thriller](/tags/thriller/)
 - **Personajes:** Juve, Gurn, Fantômas, Lady Maud Beltham, Jérôme Fandor, Etienne Rambert, Charles Rambert, Marquise de Langrune, Alice Rambert, Therese Auvernois
 - **Lugares:** France, Paris (France)

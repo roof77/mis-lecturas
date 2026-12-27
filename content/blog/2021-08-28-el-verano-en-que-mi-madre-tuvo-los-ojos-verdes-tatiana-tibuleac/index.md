@@ -48,7 +48,7 @@ Aleksy aún recuerda el último verano que pasó con su madre. Han transcurrido 
 - **Editorial:** Impedimenta
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2019-02-28
+- **Publicación original:** 2017
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Drama](/tags/drama/), [Literatura rumana](/tags/literatura-rumana/), [Novela](/tags/novela/), [Rumanía](/tags/rumania/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Mujeres](/tags/mujeres/)
 - **Lugares:** France
 - **Premios ganados:** Premio Novela Europea Casino de Santiago (2020)

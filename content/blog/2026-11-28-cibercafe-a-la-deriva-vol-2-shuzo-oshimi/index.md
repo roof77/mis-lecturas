@@ -43,7 +43,7 @@ Kôichi Toki, un oficinista  del montón, fue transportado  a un mundo desconoci
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494231723 / 9788494231728
-- **Publicación original:** 2014-07-22
+- **Publicación original:** 2009-05-28
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Misterio](/tags/misterio/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Ficha en Goodreads:** [Cibercafé a la deriva, vol. 2](https://www.goodreads.com/book/show/25060870-cibercaf-a-la-deriva-vol-2)
 

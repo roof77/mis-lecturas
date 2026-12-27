@@ -44,7 +44,7 @@ El autor describe minuciosamente métodos y operaciones, revela la manera en que
 - **Formato:** Paperback, 325 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9875665606 / 9789875665606
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 2006-04-01
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Crimen](/tags/crimen/), [Italia](/tags/italia/), [Crime real](/tags/crime-real/), [Historia](/tags/historia/), [Literatura italiana](/tags/literatura-italiana/), [Política](/tags/politica/), [Periodismo](/tags/periodismo/), [Contemporaneo](/tags/contemporaneo/)
 - **Lugares:** Naples (Italy)
 - **Premios ganados:** Βραβείο Λογοτεχνικής Μετάφρασης ΕΚΕΜΕΛ (2009)

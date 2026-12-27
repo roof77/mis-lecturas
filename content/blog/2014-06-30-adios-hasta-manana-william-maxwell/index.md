@@ -46,7 +46,7 @@ William Maxwell sitúa su novela más famosa en un pequeño pueblo del estado de
 - **Formato:** Paperback, 172 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493591483 / 9788493591489
-- **Publicación original:** 2008-01-01
+- **Publicación original:** 1980
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Novella](/tags/novella/), [Coming of age](/tags/coming-of-age/)
 - **Lugares:** Lincoln, Illinois (United States), Illinois (United States)
 - **Premios ganados:** National Book Award (1982), William Dean Howells Medal (1980), National Book Award Finalist (1981), Society of Midland Authors Award (1980)

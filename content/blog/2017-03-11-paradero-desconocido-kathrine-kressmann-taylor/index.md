@@ -44,7 +44,7 @@ Publicado en 1938 y acogido como una obra maestra, ésta es la historia de dos a
 - **Formato:** Hardcover, 82 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8479016841 / 9788479016845
-- **Publicación original:** 2000-11-09
+- **Publicación original:** 1938-09-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Histórico](/tags/historico/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/), [Guerra](/tags/guerra/), [Holocausto](/tags/holocausto/), [Alemania](/tags/alemania/), [Colegio](/tags/colegio/)
 - **Personajes:** Martin Schulse, Max Eisenstein, Griselle Eisenstein
 - **Lugares:** Germany, San Francisco, California (United States), Munich (München) (Germany)

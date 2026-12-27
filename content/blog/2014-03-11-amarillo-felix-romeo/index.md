@@ -34,7 +34,7 @@ El 27 de febrero de 1992 Chusé Izuel se tira por el balcón. Años después, F�
 - **Formato:** Paperback, 155 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8486702844 / 9788486702847
-- **Publicación original:** 2008-01-01
+- **Publicación de esta edición:** 2008-01-01
 - **Ficha en Goodreads:** [Amarillo](https://www.goodreads.com/book/show/6845058-amarillo)
 
 ## Mi lectura

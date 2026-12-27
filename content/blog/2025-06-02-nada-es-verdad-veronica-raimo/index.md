@@ -43,7 +43,7 @@ Una novela desternillante y feroz sobre vínculos, pérdidas, desastres familiar
 - **Formato:** Paperback, 216 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841908963X / 9788419089632
-- **Publicación original:** 2023-09-25
+- **Publicación original:** 2022-02-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Italia](/tags/italia/), [Literatura italiana](/tags/literatura-italiana/), [Ficción Literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Humor](/tags/humor/), [Novela](/tags/novela/), [Familia](/tags/familia/)
 - **Lugares:** Italy
 - **Premios ganados:** Premio Strega Giovani (2022)

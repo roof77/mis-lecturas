@@ -39,7 +39,7 @@ Charlotte Anna Perkins , fue una intelectual norteamericana multidisciplinar, mu
 - **Autor:** [Charlotte Perkins Gilman](/autores/charlotte-perkins-gilman/)
 - **Formato:** Kindle Edition, 40 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2018-03-06
+- **Publicación original:** 1892
 - **Géneros:** [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Feminismo](/tags/feminismo/), [Gótico](/tags/gotico/), [Salud mentál](/tags/salud-mental/), [Colegio](/tags/colegio/), [Literatura](/tags/literatura/)
 - **Ficha en Goodreads:** [El tapiz amarillo](https://www.goodreads.com/book/show/39690043-el-tapiz-amarillo)
 

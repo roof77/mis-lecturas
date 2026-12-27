@@ -48,7 +48,7 @@ Es una novela ambientada en California y en la época de la Depresión. En este 
 - **Formato:** Paperback, 110 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843163412X / 9788431634124
-- **Publicación original:** 2014-11-24
+- **Publicación original:** 1937-02-25
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Colegio](/tags/colegio/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Instituto](/tags/instituto/), [EEUU](/tags/eeuu/), [Histórico](/tags/historico/)
 - **Personajes:** George Milton, Lennie Small, Candy, Curley, Curley's Wife, Slim, Crooks, Whit, Carlson
 - **Lugares:** Salinas Valley, California (United States), California (United States)

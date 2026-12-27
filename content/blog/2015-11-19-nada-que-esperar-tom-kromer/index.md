@@ -39,7 +39,7 @@ Publicada en 1935 e inédita hasta ahora en castellano, Nada que esperar es la �
 - **Editorial:** Sajalín Editores
 - **Formato:** Paperback, 214 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2015-05-01
+- **Publicación original:** 1935
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Noir](/tags/noir/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/)
 - **Lugares:** The United States of America
 - **Ficha en Goodreads:** [Nada que esperar](https://www.goodreads.com/book/show/25715003-nada-que-esperar)

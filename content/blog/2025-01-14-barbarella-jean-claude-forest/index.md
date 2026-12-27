@@ -41,7 +41,7 @@ Viene de otro lugar, de otro tiempo, y salta de un planeta a otro, de unos brazo
 - **Formato:** Hardcover, 184 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419740004 / 9788419740007
-- **Publicación original:** 2023-03-30
+- **Publicación original:** 1964
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Fantasía](/tags/fantasia/), [Romance](/tags/romance/)
 - **Ficha en Goodreads:** [Barbarella](https://www.goodreads.com/book/show/126285448-barbarella)
 

@@ -54,7 +54,7 @@ Las gélidas y oscuras aguas del río Blackwater inundan Perdido, un pequeño pu
 - **Formato:** Mass Market Paperback, 250 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419654892 / 9788419654892
-- **Publicación original:** 2024-02-07
+- **Publicación original:** 1983
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Gótico](/tags/gotico/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Gótico sureño](/tags/gotico-sureno/), [Histórico](/tags/historico/)
 - **Personajes:** Elinor Dammert, Mary-Love Caskey, Oscar Caskey, Sister Caskey, James Caskey, Grace Caskey, Genevieve Caskey, Bray Sugarwhite, Buster Sapp, Zaddie Sapp
 - **Lugares:** Perdido, Alabama (United States), Alabama (United States), The United States of America

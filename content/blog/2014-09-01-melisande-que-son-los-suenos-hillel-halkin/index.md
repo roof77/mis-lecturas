@@ -43,7 +43,7 @@ En ¡Melisande! ¿Qué son los sueños? la sabia mirada de un hombre maduro sobr
 - **Formato:** Paperback, 264 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415625731 / 9788415625735
-- **Publicación original:** 2016-08-01
+- **Publicación original:** 2012-03-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [EEUU](/tags/eeuu/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [¡Melisande! ¿Qué son los sueños?](https://www.goodreads.com/book/show/20898843-melisande-qu-son-los-sue-os)
 

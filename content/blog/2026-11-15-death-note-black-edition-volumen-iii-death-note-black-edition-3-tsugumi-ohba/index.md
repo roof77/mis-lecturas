@@ -48,7 +48,7 @@ El cerco de L se ha cerrado tanto que Light ha tenido que buscar una salida a su
 - **Formato:** Paperback, 408 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8467912111 / 9788467912111
-- **Publicación original:** 2013-06-28
+- **Publicación original:** 2003
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/)
 - **Personajes:** Light Yagami, Ryuk, Misa Amane, L Lawliet
 - **Ficha en Goodreads:** [Death Note: Black Edition, Volumen III (Death Note: Black Edition, #3)](https://www.goodreads.com/book/show/18633673-death-note)

@@ -46,7 +46,7 @@ Una mujer se niega a permitir que su marido le quite una misteriosa cinta verde 
 - **Formato:** Kindle Edition, 251 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433939858 / 9788433939852
-- **Publicación original:** 2018-10-10
+- **Publicación original:** 2017-10-03
 - **Géneros:** [Relatos](/tags/relatos/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Feminismo](/tags/feminismo/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Realismo mágico](/tags/realismo-magico/), [Contemporaneo](/tags/contemporaneo/), [Adultos](/tags/adultos/)
 - **Premios ganados:** Shirley Jackson Award (2017), Lambda Literary Award (2017), National Book Critics Circle Award (2017), NAIBA Book of the Year (2018), National Book Award Finalist (2017), The Bard Fiction Prize (2018), Brooklyn Public Library Literary Prize (2018)
 - **Nominaciones:** Nebula Award (2015), World Fantasy Award (2018), PEN/Robert W. Bingham Prize (2018), Los Angeles Times Book Prize (2017), James Tiptree Jr. Award (2017), Dylan Thomas Prize (2018), Kirkus Prize (2017), The Publishing Triangle Award (2018)

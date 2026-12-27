@@ -45,7 +45,7 @@ Cuando el joven abogado Arthur Kipps recibe el encargo de viajar a un purblo rem
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8435010589 / 9788435010580
-- **Publicación original:** 2012-02-01
+- **Publicación original:** 1983
 - **Géneros:** [Terror](/tags/terror/), [Gótico](/tags/gotico/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Misterio](/tags/misterio/), [Ficción histórica](/tags/ficcion-historica/), [Fantasmas](/tags/fantasmas/), [Paranormal](/tags/paranormal/), [Histórico](/tags/historico/)
 - **Personajes:** Arthur Kipps
 - **Ficha en Goodreads:** [La mujer de negro](https://www.goodreads.com/book/show/14041146-la-mujer-de-negro)

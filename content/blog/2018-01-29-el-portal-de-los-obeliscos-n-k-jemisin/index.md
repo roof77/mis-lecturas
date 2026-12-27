@@ -48,7 +48,7 @@ Toda era tiene que llegar a su fin. Ha dado comienzo una estación de desenlaces
 - **Formato:** Paperback, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788466662673
-- **Publicación original:** 2018-01-25
+- **Publicación original:** 2016-08-16
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/), [Postapocalíptico](/tags/postapocaliptico/), [Mágia](/tags/magia/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Alabaster, Essun, Hoa, Nassun, Schaffa, Ykka
 - **Premios ganados:** Hugo Award (2017)

@@ -68,7 +68,7 @@ El Premio Ripley de ciencia ficción y terror para escritoras es una iniciativa 
 - **Formato:** Paperback, 228 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494714147 / 9788494714146
-- **Publicación original:** 2017-10-01
+- **Publicación de esta edición:** 2017-10-01
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Terror](/tags/terror/), [Relatos](/tags/relatos/)
 - **Ficha en Goodreads:** [I Premio Ripley: Relatos de ciencia ficción y terror](https://www.goodreads.com/book/show/36387329-i-premio-ripley)
 

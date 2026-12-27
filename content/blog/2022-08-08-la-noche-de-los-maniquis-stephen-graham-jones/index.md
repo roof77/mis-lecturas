@@ -56,7 +56,7 @@ Night of the Mannequins  (2020)
 - **Formato:** Paperback, 156 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8412281381 / 9788412281385
-- **Publicación original:** 2022-07-18
+- **Publicación original:** 2020-09-01
 - **Géneros:** [Terror](/tags/terror/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Relatos](/tags/relatos/), [Jovenes adultos](/tags/jovenes-adultos/), [Índigenas](/tags/indigenas/)
 - **Premios ganados:** Bram Stoker Award (2020), Shirley Jackson Award (2020)
 - **Ficha en Goodreads:** [La noche de los maniquís](https://www.goodreads.com/book/show/61135970-la-noche-de-los-maniqu-s)

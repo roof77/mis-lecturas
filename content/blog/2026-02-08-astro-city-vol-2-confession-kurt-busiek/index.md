@@ -49,7 +49,7 @@ Brian Kinney struggles to become the sidekick to Astro City's vigilante, known a
 - **Formato:** Comic, 298 páginas
 - **Idioma:** English
 - **ISBN:** 1563895501 / 9781563895500
-- **Publicación original:** 1999-06-23
+- **Publicación original:** 1997
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Superheroes](/tags/superheroes/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Vampiros](/tags/vampiros/)
 - **Lugares:** The United States of America
 - **Premios ganados:** Will Eisner Comic Industry Awards (1998)

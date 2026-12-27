@@ -43,7 +43,7 @@ Estas páginas contienen filosofía auténtica, trascendencia de la buena y reve
 - **Formato:** Paperback, 260 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416400164 / 9788416400164
-- **Publicación original:** 2015-11-27
+- **Publicación original:** 1995-12-27
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Humor](/tags/humor/), [Arte](/tags/arte/), [Filosofía](/tags/filosofia/), [Ficción](/tags/ficcion/), [Manga](/tags/manga/)
 - **Ficha en Goodreads:** [El tochaco de Mr. Natural](https://www.goodreads.com/book/show/34428648-el-tochaco-de-mr-natural)
 

@@ -48,7 +48,7 @@ He aquí, en sus propias palabras, y con furtivos extractos de sus diarios, la h
 - **Editorial:** Libros del Kultrum
 - **Formato:** Paperback, 608 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2021-12-01
+- **Publicación original:** 2003
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Autobiografía](/tags/autobiografia/), [Historia](/tags/historia/), [Películas](/tags/peliculas/), [Memorias](/tags/memorias/), [TV](/tags/tv/)
 - **Personajes:** Terry Jones, John Cleese, Graham Chapman, Michael Palin, Terry Gilliam, Eric Idle
 - **Ficha en Goodreads:** [Monty Python. Autobiografía](https://www.goodreads.com/book/show/59834525-monty-python-autobiograf-a)

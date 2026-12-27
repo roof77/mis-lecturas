@@ -49,7 +49,7 @@ Además de mantenerse durante casi cincuenta semanas en las principales listas d
 - **Formato:** Paperback, 509 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498388988 / 9788498388985
-- **Publicación original:** 2018-10-01
+- **Publicación original:** 2016-09-06
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Rusia](/tags/rusia/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Adultos](/tags/adultos/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Count Alexander Rostov, Mikhail Fyodorovich Mindich, Anna Urbanova, Nina Kulikova, Sofia Kulikova
 - **Lugares:** Moscow (Russian Federation), Russian Federation, Russia

@@ -44,7 +44,7 @@ Berlín, 1936. Bernie Gunther creía estar curado de espanto, pero ahora que ha 
 - **Formato:** Paperback, 383 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8498676649 / 9788498676648
-- **Publicación original:** 2007-01-01
+- **Publicación original:** 1989-03-23
 - **Géneros:** [Misterio](/tags/misterio/), [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Thriller](/tags/thriller/), [Alemania](/tags/alemania/), [Noir](/tags/noir/), [Histórico](/tags/historico/), [Detectives](/tags/detectives/)
 - **Personajes:** Bernhard Gunther, Ilse Rudel, Hermann Six, Heinrich Himmler, Grete Six Pfarr, Paul Pfarr, Haupthändler, "Red" Dieter Helfferich, Marlene Sahm, Rienacker
 - **Lugares:** Berlin (Germany)

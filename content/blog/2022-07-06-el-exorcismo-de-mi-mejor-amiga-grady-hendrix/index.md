@@ -49,7 +49,7 @@ Un espeluznante cruce entre Eternamente amigas y El exorcista, combina las angus
 - **Formato:** Paperback, 351 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445012487 / 9788445012482
-- **Publicación original:** 2022-06-29
+- **Publicación original:** 2016-05-17
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Paranormal](/tags/paranormal/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/), [Sobrenatural](/tags/sobrenatural/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
 - **Personajes:** Abby Rivers, Gretchen Lang, Margaret Middleton, Glee Wanamaker
 - **Lugares:** Charleston, South Carolina (United States), The United States of America

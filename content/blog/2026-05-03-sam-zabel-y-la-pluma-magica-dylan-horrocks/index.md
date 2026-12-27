@@ -43,7 +43,7 @@ El autor Dylan Horrocks regresa con esta largamente esperada novela gráfica, la
 - **Formato:** Paperback, 228 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8415685785 / 9788415685784
-- **Publicación original:** 2014-12-01
+- **Publicación original:** 2014-10-29
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Arte](/tags/arte/), [Aventuras](/tags/aventuras/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2016)
 - **Ficha en Goodreads:** [Sam Zabel y la pluma mágica](https://www.goodreads.com/book/show/23821855-sam-zabel-y-la-pluma-m-gica)

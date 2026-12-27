@@ -45,7 +45,7 @@ El Hijo de Odín vuelve a la vida para protagonizar una fabulosa etapa con un eq
 - **Formato:** Hardcover, 488 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491671285 / 9788491671282
-- **Publicación original:** 2017-01-01
+- **Publicación de esta edición:** 2017-01-01
 - **Géneros:** [Comics](/tags/comics/), [Marvel](/tags/marvel/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Superheroes](/tags/superheroes/), [Colecciones](/tags/colecciones/), [Acción](/tags/accion/)
 - **Ficha en Goodreads:** [Thor Integral](https://www.goodreads.com/book/show/38330870-thor-integral)
 

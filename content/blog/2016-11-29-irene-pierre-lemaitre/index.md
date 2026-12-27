@@ -45,7 +45,7 @@ El comandante Camille Verhœven vive la vida perfecta: está casado con la marav
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8420418854 / 9788420418858
-- **Publicación original:** 2015-05-07
+- **Publicación original:** 2006-06-07
 - **Géneros:** [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Noir](/tags/noir/), [Suspense](/tags/suspense/), [Detectives](/tags/detectives/)
 - **Premios ganados:** Grand prix du roman noir (Festival du film policier de Cognac) (2006), Premio San Clemente (2017)
 - **Nominaciones:** CWA International Dagger (2014), Prix des prix littéraires (2013), Gullkulen/The Golden Bullet (2016)

@@ -46,7 +46,7 @@ El joven agente de la Policía Metropolitana de Londres Peter Grant era un agent
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416224463 / 9788416224463
-- **Publicación original:** 2017-10-11
+- **Publicación original:** 2011-01-10
 - **Géneros:** [Fantasía](/tags/fantasia/), [Fantasía urbana](/tags/fantasia-urbana/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Paranormal](/tags/paranormal/), [Mágia](/tags/magia/), [Londres](/tags/londres/), [Sobrenatural](/tags/sobrenatural/)
 - **Personajes:** Peter Grant, Beverley Brook, Thomas Nightingale, Dr Walid, Lesley May
 - **Lugares:** London, England

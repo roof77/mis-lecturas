@@ -45,7 +45,7 @@ Suzie y Jon han robado los archivos de la Policía del Sexo y, junto con Ana, la
 - **Formato:** Hardcover, 120 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416880581 / 9788416880584
-- **Publicación original:** 2018-07-03
+- **Publicación original:** 2016-06-15
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Ciencia ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Sex Criminals, Vol. 3: Tres son multitud](https://www.goodreads.com/book/show/40792206-sex-criminals-vol-3)
 

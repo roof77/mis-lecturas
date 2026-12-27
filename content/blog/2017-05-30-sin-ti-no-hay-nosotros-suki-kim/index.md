@@ -44,7 +44,7 @@ Pocos meses antes, Suki Kim, ciudadana estadounidense nacida en Corea del Sur, l
 - **Editorial:** Blackie Books
 - **Formato:** Paperback, 324 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2015-01-01
+- **Publicación original:** 2014
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Historia](/tags/historia/), [Política](/tags/politica/), [Ásia](/tags/asia/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Viajes](/tags/viajes/)
 - **Ficha en Goodreads:** [Sin ti no hay nosotros](https://www.goodreads.com/book/show/25001116-sin-ti-no-hay-nosotros)
 

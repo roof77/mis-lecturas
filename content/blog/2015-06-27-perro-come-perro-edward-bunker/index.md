@@ -53,7 +53,7 @@ Troy Cameron, criminal ampliamente respetado en los bajos fondos de Los Ángeles
 - **Formato:** Paperback, 339 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493805114 / 9788493805111
-- **Publicación original:** 2010-01-01
+- **Publicación original:** 1995
 - **Géneros:** [Crimen](/tags/crimen/), [Ficción](/tags/ficcion/), [Noir](/tags/noir/), [Thriller](/tags/thriller/), [Contemporaneo](/tags/contemporaneo/), [EEUU](/tags/eeuu/), [Misterio](/tags/misterio/), [Siglo XX](/tags/siglo-xx/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Perro come perro](https://www.goodreads.com/book/show/12534865-perro-come-perro)
 

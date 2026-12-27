@@ -44,7 +44,7 @@ A finales de 1960 y principios de los 70, si uno quería un libro de Iceberg Sli
 - **Formato:** Kindle Edition, 434 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494531158 / 9788494531156
-- **Publicación original:** 2018-09-03
+- **Publicación original:** 1967
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Memorias](/tags/memorias/), [Autobiografía](/tags/autobiografia/), [Crimen](/tags/crimen/), [Crime real](/tags/crime-real/), [Historia](/tags/historia/), [Afroamericanos](/tags/afroamericanos/)
 - **Lugares:** The United States of America
 - **Ficha en Goodreads:** [Pimp, memorias de un chulo](https://www.goodreads.com/book/show/41963345-pimp-memorias-de-un-chulo-colecci-n-ensayo)

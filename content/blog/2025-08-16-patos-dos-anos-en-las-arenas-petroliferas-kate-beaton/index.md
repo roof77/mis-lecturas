@@ -43,7 +43,7 @@ La habilidad natural de Beaton para dibujar se muestra con toda su fuerza cuando
 - **Formato:** Hardcover, 436 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8467960485 / 9788467960488
-- **Publicación original:** 2023-02-17
+- **Publicación original:** 2022-09-13
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [No Ficción](/tags/no-ficcion/), [Memorias](/tags/memorias/), [Canada](/tags/canada/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
 - **Lugares:** Cape Breton Island, Nova Scotia (Canada), Alberta (Canada), Victoria, British Columbia (Canada), Canada, Nova Scotia (Canada)
 - **Premios ganados:** Doug Wright Award (2023), Will Eisner Comic Industry Awards (2023), CBC Canada Reads (2023), OLA Evergreen Award (2023)

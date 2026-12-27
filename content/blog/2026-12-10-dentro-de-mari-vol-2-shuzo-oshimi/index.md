@@ -46,7 +46,7 @@ Un buen día me desperté convertido en Mari, una estudiante de instituto. El pr
 - **Formato:** Paperback, 194 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8410223562 / 9788410223561
-- **Publicación original:** 2024-07-30
+- **Publicación original:** 2013-09-08
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Misterio](/tags/misterio/), [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Seinen manga](/tags/seinen-manga/), [Novela gráfica](/tags/novela-grafica/), [Queer](/tags/queer/), [Terror](/tags/terror/), [Japón](/tags/japon/)
 - **Ficha en Goodreads:** [Dentro de Mari, vol. 2](https://www.goodreads.com/book/show/216992651-dentro-de-mari-vol-2)
 

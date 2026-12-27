@@ -47,7 +47,7 @@ Tardamos cierto tiempo en tomar conciencia de ello, pero finalmente descubrimos 
 - **Formato:** Hardcover, 369 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478337105 / 9788478337101
-- **Publicación original:** 2006-06-01
+- **Publicación original:** 2005-01-12
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/)
 - **Lugares:** Seattle, Washington (United States)
 - **Premios ganados:** Harvey Awards (2006), Ignatz Award (2006), Prix du Festival d'Angoulême (2007), Will Eisner Comic Industry Awards (2006)

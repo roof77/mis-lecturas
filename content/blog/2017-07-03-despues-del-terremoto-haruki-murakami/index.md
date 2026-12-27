@@ -45,7 +45,7 @@ La magnitud del terremoto que en 1995 asoló la ciudad japonesa de Kobe, y que s
 - **Formato:** Paperback, 190 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8483834499 / 9788483834497
-- **Publicación original:** 2013-02-05
+- **Publicación original:** 2000-02-25
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Realismo mágico](/tags/realismo-magico/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Literatura](/tags/literatura/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Después del terremoto](https://www.goodreads.com/book/show/17331723-despu-s-del-terremoto)
 

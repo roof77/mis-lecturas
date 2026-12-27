@@ -31,7 +31,7 @@ La obesidad crece imparable y sus efectos negativos sobre la salud también. Las
 - **Autor:** [Luis Jiménez](/autores/luis-jimenez/)
 - **Formato:** Kindle Edition, 257 páginas
 - **Idioma:** English
-- **Publicación original:** 2014-11-07
+- **Publicación original:** 2014-11-06
 - **Géneros:** [Salud](/tags/salud/)
 - **Ficha en Goodreads:** [El cerebro obeso: Las claves para combatir la obesidad están en el cerebro](https://www.goodreads.com/book/show/23960951-el-cerebro-obeso)
 

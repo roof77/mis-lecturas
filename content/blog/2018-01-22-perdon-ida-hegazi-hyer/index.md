@@ -43,7 +43,7 @@ PREMIO DE LITERATURA DE LA UNIÓN EUROPEA 2015Perdón es una intensa novela sobr
 - **Formato:** Kindle Edition, 204 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416830428 / 9788416830428
-- **Publicación original:** 2017-05-22
+- **Publicación original:** 2014
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Amor](/tags/amor/), [Literatura escandinava](/tags/literatura-escandinava/)
 - **Ficha en Goodreads:** [Perdón](https://www.goodreads.com/book/show/36110334-perd-n)
 

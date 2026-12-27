@@ -45,7 +45,7 @@ La casa de Piranesi no es un edificio cualquiera: sus habitaciones son monumenta
 - **Formato:** Paperback, 272 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418363282 / 9788418363283
-- **Publicación original:** 2021-09-16
+- **Publicación original:** 2020-09-15
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Realismo mágico](/tags/realismo-magico/), [Club de lectura](/tags/club-de-lectura/), [Mitología](/tags/mitologia/), [Dark Academia](/tags/dark-academia/), [Ficción Literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/)
 - **Personajes:** Piranesi, Other
 - **Lugares:** The House

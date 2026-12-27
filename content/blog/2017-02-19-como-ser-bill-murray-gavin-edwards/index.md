@@ -51,7 +51,7 @@ Todo apunta a que Bill Murray tiene una misión: quiere que seamos mejores perso
 - **Formato:** Hardcover, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416290717 / 9788416290710
-- **Publicación original:** 2016-11-30
+- **Publicación original:** 2016-09-08
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Memorias](/tags/memorias/), [Filosofía](/tags/filosofia/), [Cultura Pop](/tags/cultura-pop/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Cómo ser Bill Murray](https://www.goodreads.com/book/show/33152703-c-mo-ser-bill-murray)
 

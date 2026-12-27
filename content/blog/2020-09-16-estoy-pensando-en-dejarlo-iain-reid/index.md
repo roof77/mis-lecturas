@@ -51,7 +51,7 @@ LA NOVELA EN LA QUE SE BASA LA PELÍCULA DIRIGIDA POR CHARLIE KAUFMAN
 - **Formato:** Paperback, 208 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8491818111 / 9788491818113
-- **Publicación original:** 2020-09-04
+- **Publicación original:** 2016-06-14
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Contemporaneo](/tags/contemporaneo/), [Suspense](/tags/suspense/), [Club de lectura](/tags/club-de-lectura/)
 - **Nominaciones:** Barry Award (2017), Shirley Jackson Award (2016)
 - **Ficha en Goodreads:** [Estoy pensando en dejarlo](https://www.goodreads.com/book/show/55236706-estoy-pensando-en-dejarlo)

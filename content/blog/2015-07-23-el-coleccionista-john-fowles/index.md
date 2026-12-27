@@ -45,7 +45,7 @@ Frederick es un solitario burócrata municipal que colecciona mariposas. Miranda
 - **Formato:** Paperback, 389 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8437617499 / 9788437617497
-- **Publicación original:** 1999-09-21
+- **Publicación original:** 1963-05-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/)
 - **Personajes:** Frederick Clegg, Miranda Grey
 - **Lugares:** United Kingdom, London, England

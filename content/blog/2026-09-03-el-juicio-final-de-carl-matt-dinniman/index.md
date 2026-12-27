@@ -48,7 +48,7 @@ Un circo de muertos vivientes deambula por las ruinas de la Ciudad Epígea, una 
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8410466082 / 9788410466081
-- **Publicación original:** 2025-10-16
+- **Publicación original:** 2021-01-06
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Litrpg](/tags/litrpg/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Distopía](/tags/distopia/), [Aventuras](/tags/aventuras/), [Comedia](/tags/comedia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [El juicio final de Carl](https://www.goodreads.com/book/show/237911433-el-juicio-final-de-carl)
 

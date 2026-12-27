@@ -46,7 +46,7 @@ Un hombre tiene la capacidad de viajar en el tiempo y revisita su historia de am
 - **Editorial:** DeBolsillo
 - **Formato:** Paperback, 595 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2006-05-30
+- **Publicación original:** 2003-09-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Fantasía](/tags/fantasia/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Adultos](/tags/adultos/), [Realismo mágico](/tags/realismo-magico/), [Chick lit](/tags/chick-lit/)
 - **Personajes:** Henry DeTamble, Clare Abshire, Charisse (The Time Traveler's Wife), Richard DeTamble, Alicia Abshire, Mark Abshire, Philip Abshire, Lucille Abshire, Mrs. Kim, Alba DeTamble
 - **Lugares:** Chicago, Illinois (United States), Illinois (United States), The United States of America

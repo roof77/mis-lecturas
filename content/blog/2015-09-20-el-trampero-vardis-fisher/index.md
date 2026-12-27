@@ -49,10 +49,10 @@ El Trampero (Mountain Man, 1965) narra la vida y aventuras de Samson J. Minard, 
 - **Formato:** Hardcover, 400 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788477027287
-- **Publicación original:** 2012-01-01
+- **Publicación original:** 1965
 - **Géneros:** [Oeste](/tags/oeste/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Aventuras](/tags/aventuras/), [Histórico](/tags/historico/), [Supervivencia](/tags/supervivencia/), [Naturaleza](/tags/naturaleza/), [EEUU](/tags/eeuu/), [Nativos americanos](/tags/nativos-americanos/), [Novela](/tags/novela/)
 - **Personajes:** Sam Minnard, Lotus  and Kate
-- **Premios ganados:** Spur Award (-157737600000)
+- **Premios ganados:** Spur Award (1965)
 - **Ficha en Goodreads:** [El Trampero](https://www.goodreads.com/book/show/17792161-el-trampero)
 
 ## Mi lectura

@@ -52,7 +52,7 @@ Considerada uno de los antecedentes de la literatura fantástica de género, ant
 - **Formato:** Paperback, 267 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8445075497 / 9788445075494
-- **Publicación original:** 2005-01-01
+- **Publicación original:** 1926
 - **Géneros:** [Fantasía](/tags/fantasia/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Cuentos de hadas](/tags/cuentos-de-hadas/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Hadas](/tags/hadas/), [Alta fantasía](/tags/alta-fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Nathaniel Chanticleer, Endymion Leer, Ranulph Chanticleer
 - **Premios ganados:** Prix Elbakin.net (2016)

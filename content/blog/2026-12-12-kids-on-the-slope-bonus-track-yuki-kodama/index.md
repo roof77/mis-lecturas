@@ -45,7 +45,7 @@ Segunda mitad de los años sesenta. El estudioso Kaoru conoce al conflictivo Sen
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8494580620 / 9788494580628
-- **Publicación original:** 2016-07-26
+- **Publicación original:** 2012-11-09
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Josei](/tags/josei/), [Slice of life](/tags/slice-of-life/), [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/)
 - **Ficha en Goodreads:** [Kids on the Slope: Bonus Track](https://www.goodreads.com/book/show/31201621-kids-on-the-slope)
 

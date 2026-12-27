@@ -48,7 +48,7 @@ En las páginas de Grimscribe laten las obsesiones y paradojas filosóficas y ex
 - **Formato:** Hardcover, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8477027978 / 9788477027973
-- **Publicación original:** 2015-01-01
+- **Publicación original:** 1991
 - **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Ficción extraña](/tags/ficcion-extrana/), [Fantasía](/tags/fantasia/), [Lovecraftiano](/tags/lovecraftiano/), [Gótico](/tags/gotico/), [Colecciones](/tags/colecciones/), [Ficción especulativa](/tags/ficcion-especulativa/), [Antología](/tags/antologia/)
 - **Nominaciones:** World Fantasy Award (1992)
 - **Ficha en Goodreads:** [Grimscribe: Vidas y obras](https://www.goodreads.com/book/show/25463269-grimscribe)

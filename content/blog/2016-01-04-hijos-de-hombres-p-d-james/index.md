@@ -44,7 +44,7 @@ La capacidad reproductiva de la humanidad ha desaparecido súbitamente. Theo Far
 - **Formato:** Mass Market Paperback, 352 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849658190X / 9788496581906
-- **Publicación original:** 2006-10-18
+- **Publicación original:** 1992
 - **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Postapocalíptico](/tags/postapocaliptico/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ciencia Ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Theo Faron, Xan Lyppiatt
 - **Lugares:** England

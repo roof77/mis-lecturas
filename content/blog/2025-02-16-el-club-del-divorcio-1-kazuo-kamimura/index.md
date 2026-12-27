@@ -42,7 +42,7 @@ Kazuo Kamimura (Yokosuka, Japón, 1940-1986) fue conocido como “el pintor ukiy
 - **Formato:** Paperback, 504 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417206477 / 9788417206475
-- **Publicación original:** 2017-10-01
+- **Publicación original:** 1973
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Drama](/tags/drama/), [Seinen manga](/tags/seinen-manga/), [Japón](/tags/japon/)
 - **Ficha en Goodreads:** [El club del divorcio 1](https://www.goodreads.com/book/show/36436640-el-club-del-divorcio-1)
 

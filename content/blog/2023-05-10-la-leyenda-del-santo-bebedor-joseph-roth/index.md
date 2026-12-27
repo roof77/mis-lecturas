@@ -48,7 +48,7 @@ Asimismo, este texto –como señala Carlos Barral en su feliz prologo– es un 
 - **Formato:** Paperback, 96 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433930060 / 9788433930064
-- **Publicación original:** 1981-11-01
+- **Publicación original:** 1939
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura alemana](/tags/literatura-alemana/), [Relatos](/tags/relatos/), [Novela](/tags/novela/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Novella](/tags/novella/), [Alemania](/tags/alemania/)
 - **Personajes:** Andreas
 - **Lugares:** Paris (France)

@@ -43,7 +43,7 @@ Con dieciséis años cumplidos, Harry Potter inicia el sexto curso en Hogwarts e
 - **Formato:** Hardcover, 602 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8478889930 / 9788478889938
-- **Publicación original:** 2006-02-28
+- **Publicación original:** 2005-07-16
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Harry Potter](/tags/harry-potter/), [Mágia](/tags/magia/), [Niños](/tags/ninos/), [Aventuras](/tags/aventuras/), [Clásico](/tags/clasico/)
 - **Personajes:** Ron Weasley, Petunia Dursley, Vernon Dursley, Dudley Dursley, Severus Snape, Lord Voldemort, Neville Longbottom, Fred Weasley, George Weasley, Ginny Weasley
 - **Lugares:** Hogwarts School of Witchcraft and Wizardry (United Kingdom), England

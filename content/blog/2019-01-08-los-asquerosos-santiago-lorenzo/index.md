@@ -45,7 +45,7 @@ Manuel acuchilla a un policía antidisturbios que quería pegarle. Huye. Se esco
 - **Formato:** Hardcover, 221 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8417059997 / 9788417059996
-- **Publicación original:** 2018-10-01
+- **Publicación original:** 2018
 - **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Literatura hispana](/tags/literatura-hispana/), [Novela](/tags/novela/), [España](/tags/espana/), [Contemporaneo](/tags/contemporaneo/), [Drama](/tags/drama/), [Crimen](/tags/crimen/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Los asquerosos](https://www.goodreads.com/book/show/41587567-los-asquerosos)
 

@@ -48,7 +48,7 @@ Light Yagami sigue desarrollando su plan para dominar el mundo desde su postura 
 - **Formato:** Paperback, 376 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8467912138 / 9788467912135
-- **Publicación original:** 2013-08-23
+- **Publicación original:** 2003
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/)
 - **Ficha en Goodreads:** [Death Note: Black Edition, Volumen V (Death Note: Black Edition, #5)](https://www.goodreads.com/book/show/18633699-death-note)
 

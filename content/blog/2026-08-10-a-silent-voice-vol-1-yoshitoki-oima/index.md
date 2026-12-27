@@ -45,7 +45,7 @@ La diversión y la aventura son el lema de Shôya Ishida, un chico capaz de cual
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8494354019 / 9788494354014
-- **Publicación original:** 2015-02-27
+- **Publicación original:** 2013-11-15
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Jovenes adultos](/tags/jovenes-adultos/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Slice of life](/tags/slice-of-life/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [A Silent Voice, vol. 1](https://www.goodreads.com/book/show/25027833-a-silent-voice-vol-1)
 

@@ -45,7 +45,7 @@ Esta novela catapultada a la categoría de estandarte de una generación está p
 - **Formato:** Mass Market Paperback, 176 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433966901 / 9788433966902
-- **Publicación original:** 2006-04-18
+- **Publicación original:** 1994
 - **Géneros:** [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Literatura](/tags/literatura/), [Contemporaneo](/tags/contemporaneo/), [Literatura francesa](/tags/literatura-francesa/), [Novela](/tags/novela/), [Filosofía](/tags/filosofia/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/)
 - **Personajes:** Raphaël Tisserand, Le héros
 - **Lugares:** Paris (France)

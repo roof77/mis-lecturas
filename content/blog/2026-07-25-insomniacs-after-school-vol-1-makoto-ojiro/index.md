@@ -49,7 +49,7 @@ Uno de cada cinco japoneses sufre perturbaciones del sueño y, entre los adolesc
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418788003 / 9788418788000
-- **Publicación original:** 2021-04-29
+- **Publicación original:** 2019-09-12
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Jovenes adultos](/tags/jovenes-adultos/), [Slice of life](/tags/slice-of-life/), [Contemporaneo](/tags/contemporaneo/), [Seinen manga](/tags/seinen-manga/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 1](https://www.goodreads.com/book/show/57926337-insomniacs-after-school-vol-1)
 

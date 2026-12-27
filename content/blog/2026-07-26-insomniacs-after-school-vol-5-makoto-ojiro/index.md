@@ -47,7 +47,7 @@ Tras el fiasco de la actividad de observación de las pléyades, Isaki ofrece la
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418788852 / 9788418788857
-- **Publicación original:** 2021-12-21
+- **Publicación original:** 2020-12-11
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Romance](/tags/romance/), [Jovenes adultos](/tags/jovenes-adultos/), [Slice of life](/tags/slice-of-life/), [Novela gráfica](/tags/novela-grafica/), [Ficción](/tags/ficcion/), [Seinen manga](/tags/seinen-manga/), [Contemporaneo](/tags/contemporaneo/)
 - **Ficha en Goodreads:** [Insomniacs After School, vol. 5](https://www.goodreads.com/book/show/59975677-insomniacs-after-school-vol-5)
 

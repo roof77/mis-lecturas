@@ -31,7 +31,7 @@ Después de haber sido secuestrada con un autobús lleno de pasajeros y forzada 
 - **Autor:** [Barry Gifford](/autores/barry-gifford/)
 - **Formato:** Paperback, 192 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 1998-02-02
+- **Publicación original:** 1995
 - **Géneros:** [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Baby Cat-Face](https://www.goodreads.com/book/show/39722728-baby-cat-face)
 

@@ -37,7 +37,7 @@ NEW STORY! NEW ARC! SAME OLD MATT AND CHIP. Jon and Suzie have a gift: when they
 - **Editorial:** Image Comics
 - **Formato:** Unknown Binding, 22 páginas
 - **Idioma:** English
-- **Publicación original:** 2015-07-29
+- **Publicación original:** 2015-06-24
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/)
 - **Ficha en Goodreads:** [Sex Criminals #11: Manime](https://www.goodreads.com/book/show/25604437-sex-criminals-11)
 

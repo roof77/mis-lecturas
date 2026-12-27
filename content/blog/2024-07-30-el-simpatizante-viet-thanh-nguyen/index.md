@@ -47,7 +47,7 @@ Abril de 1975, Saigón está sumida en el caos. Desde su mansión, el general de
 - **Formato:** Paperback, 479 páginas
 - **Idioma:** Spanish
 - **ISBN:** 6070744098 / 9786070744099
-- **Publicación original:** 2018-03-01
+- **Publicación original:** 2015-04-02
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Guerra](/tags/guerra/), [Ásia](/tags/asia/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Política](/tags/politica/)
 - **Lugares:** Vietnam, Philippines, California (United States), Southeast Asia, Los Angeles, California (United States)
 - **Premios ganados:** Pulitzer Prize (2016), California Book Award (2015), Edgar Award (2016), Prix du Meilleur Livre Étranger (2017), Dayton Literary Peace Prize (2016), Deutscher Krimi Preis (2018), Andrew Carnegie Medal (2016), Asian/Pacific American Award for Literature (2015), The Center for Fiction First Novel Prize (2015)

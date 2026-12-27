@@ -43,7 +43,7 @@ Pero Paciencia es también una obra significativamente distinta de sus anteriore
 - **Formato:** Hardcover, 180 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416167303 / 9788416167302
-- **Publicación original:** 2016-02-01
+- **Publicación original:** 2016-03-02
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Romance](/tags/romance/)
 - **Nominaciones:** Will Eisner Comic Industry Awards (2017), Goodreads Choice Award (2016), Readers' Favorite Graphic Novels & Comics (2016)
 - **Ficha en Goodreads:** [Paciencia](https://www.goodreads.com/book/show/29243251-paciencia)

@@ -39,7 +39,7 @@ La muerte, en la cultura occidental, es objeto de comentarios avergonzados y com
 - **Formato:** Paperback, 328 páginas
 - **Idioma:** Spanish
 - **ISBN:** 843392544X / 9788433925442
-- **Publicación original:** 2012-03-01
+- **Publicación original:** 1998
 - **Géneros:** [Antropología](/tags/antropologia/), [No Ficción](/tags/no-ficcion/), [Muerte](/tags/muerte/)
 - **Ficha en Goodreads:** [Bailando sobre la tumba](https://www.goodreads.com/book/show/2368832.Bailando_sobre_la_tumba)
 

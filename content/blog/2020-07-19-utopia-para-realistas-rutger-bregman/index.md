@@ -48,7 +48,7 @@ This guide to a revolutionary yet achievable utopia offers three core ideas-a un
 - **Formato:** Paperback, 304 páginas
 - **Idioma:** Spanish
 - **ISBN:** 849838799X / 9788498387995
-- **Publicación original:** 2017-03-01
+- **Publicación original:** 2014-09-14
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Política](/tags/politica/), [Economía](/tags/economia/), [Filosofía](/tags/filosofia/), [Historia](/tags/historia/), [Sociología](/tags/sociologia/), [Sociedad](/tags/sociedad/), [Ciencia](/tags/ciencia/), [Negocios](/tags/negocios/)
 - **Ficha en Goodreads:** [Utopía para realistas](https://www.goodreads.com/book/show/34651610-utop-a-para-realistas)
 

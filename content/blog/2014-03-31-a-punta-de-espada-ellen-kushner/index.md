@@ -64,7 +64,7 @@ Guy Gavriel Kay
 - **Formato:** Paperback, 288 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8496173380 / 9788496173385
-- **Publicación original:** 2005-01-01
+- **Publicación original:** 1987-02-01
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Romance](/tags/romance/), [Gay](/tags/gay/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
 - **Personajes:** Alec (Ellen Kushner), Richard St Vier
 - **Premios ganados:** Audie Award (2013)

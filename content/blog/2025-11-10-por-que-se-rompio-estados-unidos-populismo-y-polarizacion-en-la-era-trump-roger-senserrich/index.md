@@ -42,7 +42,7 @@ Los partidos políticos y la sociedad americana están cambiando a marchas forza
 - **Formato:** Kindle Edition, 307 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8419642649 / 9788419642646
-- **Publicación original:** 2024-03-14
+- **Publicación de esta edición:** 2024-03-14
 - **Géneros:** [Política](/tags/politica/), [No Ficción](/tags/no-ficcion/)
 - **Ficha en Goodreads:** [Por qué se rompió Estados Unidos: Populismo y polarización en la era Trump](https://www.goodreads.com/book/show/205456506-por-qu-se-rompi-estados-unidos)
 

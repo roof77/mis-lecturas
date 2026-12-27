@@ -44,7 +44,7 @@ Nathan Glass ha sobrevivido a un cáncer de pulmón y a un divorcio después de 
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8433970925 / 9788433970923
-- **Publicación original:** 2006-03-01
+- **Publicación original:** 2005-12-27
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [EEUU](/tags/eeuu/), [Nueva York](/tags/nueva-york/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Nathan Glass, Tom Wood, Harry Brightman
 - **Lugares:** Brooklyn, New York City, New York (United States), New York City, New York (United States)

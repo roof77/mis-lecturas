@@ -44,7 +44,7 @@ William Stoner, hijo único de un matrimonio de granjeros que sobrevive en la pe
 - **Formato:** Paperback, 242 páginas
 - **Idioma:** Spanish
 - **ISBN:** 841570061X / 9788415700616
-- **Publicación original:** 2010-12-01
+- **Publicación original:** 1965-04-23
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/)
 - **Personajes:** William Stoner, Edith Stoner, Grace Stoner, Gordon Finch, David Masters, Hollis Lomax, Katherine Driscoll
 - **Lugares:** Missouri (United States), Columbia, Missouri (United States), The United States of America

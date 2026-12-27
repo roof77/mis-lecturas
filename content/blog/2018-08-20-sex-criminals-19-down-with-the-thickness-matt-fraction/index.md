@@ -39,7 +39,7 @@ Everybody goes deeper and, no, for the first time, we do NOT mean it like that.
 - **Editorial:** Image Comics
 - **Formato:** Paperback, 32 páginas
 - **Idioma:** English
-- **Publicación original:** 2017-05-31
+- **Publicación original:** 2017-05-17
 - **Géneros:** [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Novela gráfica](/tags/novela-grafica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Sex Criminals #19: Down With The Thickness](https://www.goodreads.com/book/show/34667808-sex-criminals-19)
 

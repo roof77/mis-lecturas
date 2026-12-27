@@ -49,7 +49,7 @@ Aquí concluye la aventura mágica de Kokoro, Aki, Fûka, Subaru, Masamune, Rion
 - **Formato:** Paperback, 224 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8419536547 / 9788419536549
-- **Publicación original:** 2023-02-28
+- **Publicación original:** 2022-05-18
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Novela gráfica](/tags/novela-grafica/), [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Misterio](/tags/misterio/), [Seinen manga](/tags/seinen-manga/)
 - **Ficha en Goodreads:** [El castillo a través del espejo, Vol. 5](https://www.goodreads.com/book/show/105794055-el-castillo-a-trav-s-del-espejo-vol-5)
 

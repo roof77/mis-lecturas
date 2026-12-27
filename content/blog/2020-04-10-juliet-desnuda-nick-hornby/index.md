@@ -44,7 +44,7 @@ Annie y Duncan están cerca de la cuarentena, y son una pareja de hecho desde ha
 - **Editorial:** Anagrama
 - **Formato:** Paperback, 352 páginas
 - **Idioma:** Spanish
-- **Publicación original:** 2013-01-01
+- **Publicación original:** 2009-09-29
 - **Géneros:** [Ficción](/tags/ficcion/), [Música](/tags/musica/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Humor](/tags/humor/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Tucker Crowe, Duncan Thomson, Annie Platt
 - **Nominaciones:** Goodreads Choice Award (2009), LovelyBooks Leserpreis (2009)

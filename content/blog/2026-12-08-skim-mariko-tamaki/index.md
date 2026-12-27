@@ -46,7 +46,7 @@ Y enamorarse sólo empeora las cosas...
 - **Formato:** Hardcover, 146 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8478338608 / 9788478338603
-- **Publicación original:** 2009-01-01
+- **Publicación original:** 2008-02-28
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [Canada](/tags/canada/), [Contemporaneo](/tags/contemporaneo/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Kimberly Keiko Cameron, aka "Skim", Lisa Soor, Ms. Archer, Katie Matthews, John Reddear
 - **Lugares:** Toronto, Ontario (Canada), Canada, Ontario (Canada)

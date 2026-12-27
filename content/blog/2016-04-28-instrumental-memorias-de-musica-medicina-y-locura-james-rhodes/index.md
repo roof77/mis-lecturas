@@ -53,7 +53,7 @@ James Rhodes es uno de los más eminentes concertistas de piano de la actualidad
 - **Formato:** Hardcover, 280 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8416290431 / 9788416290437
-- **Publicación original:** 2015-11-09
+- **Publicación original:** 2015-05-28
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Música](/tags/musica/), [Biografía](/tags/biografia/), [Memorias](/tags/memorias/), [Salud mentál](/tags/salud-mental/), [Psicología](/tags/psicologia/), [Autobiografía](/tags/autobiografia/), [Literatura británica](/tags/literatura-britanica/), [Enfermedad mentál](/tags/enfermedad-mental/)
 - **Ficha en Goodreads:** [Instrumental: Memorias de música, medicina y locura](https://www.goodreads.com/book/show/27783561-instrumental)
 

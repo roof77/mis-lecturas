@@ -50,7 +50,7 @@ Las semanas pasan y, en este nuevo curso escolar, Charlie y Nick están a punto 
 - **Formato:** Paperback, 384 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8408243225 / 9788408243229
-- **Publicación original:** 2021-06-16
+- **Publicación original:** 2021-05-06
 - **Géneros:** [Romance](/tags/romance/), [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [LGTBIQ+](/tags/lgtbiq/), [Jovenes adultos](/tags/jovenes-adultos/), [Queer](/tags/queer/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Salud mentál](/tags/salud-mental/), [Gay](/tags/gay/)
 - **Lugares:** Kent, England (United Kingdom)
 - **Premios ganados:** Teen Buckeye Book Award (2023), Goodreads Choice Award (2022)

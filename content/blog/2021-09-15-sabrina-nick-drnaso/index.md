@@ -44,7 +44,7 @@ A landmark graphic novel, already hailed as one of the most exciting and moving 
 - **Formato:** Hardcover, 208 páginas
 - **Idioma:** English
 - **ISBN:** 1783784903 / 9781783784905
-- **Publicación original:** 2018-01-01
+- **Publicación original:** 2018-05-22
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Contemporaneo](/tags/contemporaneo/), [EEUU](/tags/eeuu/)
 - **Personajes:** Calvin Wrobel, Teddy King, Sabrina Gallo, Sandra Gallo, Connor Dahlman, Timmy Yancey
 - **Lugares:** Colorado (United States), Illinois (United States), Chicago, Illinois (United States)

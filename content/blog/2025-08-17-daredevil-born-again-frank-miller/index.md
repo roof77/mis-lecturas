@@ -43,7 +43,7 @@ In this larger-than-life theater, the forces of corruption and redemption have a
 - **Editorial:** Marvel Comics
 - **Formato:** Paperback, 176 páginas
 - **Idioma:** English
-- **Publicación original:** 2001-11-26
+- **Publicación original:** 1986
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Marvel](/tags/marvel/), [Ficción](/tags/ficcion/), [Superheroes](/tags/superheroes/), [Crimen](/tags/crimen/), [Manga](/tags/manga/), [Fantasía](/tags/fantasia/)
 - **Personajes:** Matt Murdock, Thor (Marvel), Steve Rogers, Melvin Potter, Tony Stark, Karen Page, Ben Urich, Turk Barrett, Wilson Fisk, Foggy Nelson
 - **Lugares:** New York City, New York (United States)

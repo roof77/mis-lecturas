@@ -52,7 +52,7 @@ Porque la magia nunca olvida el sabor de la amistad…
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 841903083X / 9788419030832
-- **Publicación original:** 2024-04-09
+- **Publicación original:** 2023-08-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/), [Contemporaneo](/tags/contemporaneo/)
 - **Lugares:** Utah (United States)
 - **Nominaciones:** ALA Alex Award (2024), Goodreads Choice Award (2023), Readers' Favorite Horror (2023)

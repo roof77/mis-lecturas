@@ -43,7 +43,7 @@ Las series Downton Abbey o la mítica Arriba y abajo nos han transmitido una vis
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8418838337 / 9788418838330
-- **Publicación original:** 2022-05-09
+- **Publicación original:** 1973
 - **Géneros:** [Historia](/tags/historia/), [No Ficción](/tags/no-ficcion/), [Histórico](/tags/historico/), [Victoriano](/tags/victoriano/), [Biografía](/tags/biografia/), [Siglo XIX](/tags/siglo-xix/), [Downton Abbey](/tags/downton-abbey/)
 - **Ficha en Goodreads:** [Nunca delante de los criados: Retrato fiel de la vida arriba y abajo](https://www.goodreads.com/book/show/61152520-nunca-delante-de-los-criados)
 

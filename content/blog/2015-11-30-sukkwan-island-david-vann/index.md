@@ -42,7 +42,7 @@ Una isla salvaje en el sur de Alaska, a la que solamente puede accederse en barc
 - **Formato:** Paperback, 210 páginas
 - **Idioma:** Spanish
 - **ISBN:** 8493794325 / 9788493794323
-- **Publicación original:** 2010-10-25
+- **Publicación original:** 2008
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [EEUU](/tags/eeuu/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Siglo XXI](/tags/siglo-xxi/)
 - **Premios ganados:** Prix Médicis étranger (2010), Prix des Lecteurs de L'Express-BFMTV (2010), Premi Llibreter de narrativa (2011)
 - **Ficha en Goodreads:** [Sukkwan Island](https://www.goodreads.com/book/show/9891064-sukkwan-island)

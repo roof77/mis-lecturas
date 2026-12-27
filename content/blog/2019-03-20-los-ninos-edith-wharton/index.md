@@ -43,7 +43,7 @@ Martin Boyne, «un individuo crítico y cauto de cuarenta y seis años a quien d
 - **Formato:** Hardcover, 416 páginas
 - **Idioma:** Spanish
 - **ISBN:** 9788484282501
-- **Publicación original:** 2005-01-01
+- **Publicación original:** 1928
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/), [Autoras](/tags/autoras/), [Romance](/tags/romance/)
 - **Personajes:** Martin Boyne, Judith Wheater, Rose Sellars
 - **Ficha en Goodreads:** [Los niños](https://www.goodreads.com/book/show/21797076-los-ni-os)
