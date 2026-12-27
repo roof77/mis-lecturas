@@ -14,7 +14,7 @@ tags:
 - Japón
 - Literatura japanesa
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
 - Ásia
 toc: false
@@ -47,7 +47,7 @@ En esta audaz expedición por los límites, Sayaka Murata, una de las mentes má
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2019-10-30
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/)
 - **Lugares:** Japan
 - **Ficha en Goodreads:** [La ceremonia](https://www.goodreads.com/book/show/223531991-la-ceremonia)
 

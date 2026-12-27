@@ -9,13 +9,12 @@ tags:
 - Lecturas
 - Libros
 - Fantasía
-- Novella
+- Novela breve
 - Ficción
 - Adultos
 - Misterio
 - Ciencia ficción
 - Mágia
-- Ciencia Ficción
 - Alta fantasía
 toc: false
 id: 757
@@ -51,7 +50,7 @@ P. Djèlí Clark, una de las revelaciones de la ficción especulativa de nuestro
 - **Idioma:** Spanish
 - **ISBN:** 8412928423 / 9788412928426
 - **Publicación original:** 2024-08-06
-- **Géneros:** [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Misterio](/tags/misterio/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Alta fantasía](/tags/alta-fantasia/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Novela breve](/tags/novela-breve/), [Ficción](/tags/ficcion/), [Adultos](/tags/adultos/), [Misterio](/tags/misterio/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/), [Alta fantasía](/tags/alta-fantasia/)
 - **Premios ganados:** ALA Alex Award (2025)
 - **Nominaciones:** Locus Award (2025), She Reads Best of Award (2024), Readers' Favorite Fantasy (2024)
 - **Ficha en Goodreads:** [Los asesinos de la cola del gato sin vida](https://www.goodreads.com/book/show/221482309-los-asesinos-de-la-cola-del-gato-sin-vida)

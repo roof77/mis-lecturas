@@ -12,7 +12,7 @@ tags:
 - Terror
 - Humor
 - Ficción
-- Novella
+- Novela breve
 - Espacio
 - Adultos
 - Comedia
@@ -47,7 +47,7 @@ Borracho de vodka y viviendo en una «granja» donde la única cosecha son coche
 - **Idioma:** Spanish
 - **ISBN:** 8445020641 / 9788445020647
 - **Publicación original:** 2012-04-24
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Terror](/tags/terror/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Comedia](/tags/comedia/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Terror](/tags/terror/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [Novela breve](/tags/novela-breve/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Badasstronauts: Paletos espaciales](https://www.goodreads.com/book/show/231481248-badasstronauts)
 
 ## Mi lectura

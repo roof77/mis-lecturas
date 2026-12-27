@@ -9,11 +9,11 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Latino américa
 - Literatura hispana
-- Novella
+- Novela breve
 - Literatura
 - Religión
 - Novela
@@ -44,7 +44,7 @@ Un reverendo y su hija de viaje por el Chaco, en un clima de conflictos y tormen
 - **Idioma:** Spanish
 - **ISBN:** 987269656X / 9789872696566
 - **Publicación original:** 2012
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Latino américa](/tags/latino-america/), [Literatura hispana](/tags/literatura-hispana/), [Novella](/tags/novella/), [Literatura](/tags/literatura/), [Religión](/tags/religion/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Latino américa](/tags/latino-america/), [Literatura hispana](/tags/literatura-hispana/), [Novela breve](/tags/novela-breve/), [Literatura](/tags/literatura/), [Religión](/tags/religion/), [Novela](/tags/novela/)
 - **Lugares:** Argentina
 - **Premios ganados:** Saltire Society Literary Award (2019), First Book Award - Edinburgh International Book Festival (2019)
 - **Nominaciones:** BTBA Best Translated Book Award (2020)

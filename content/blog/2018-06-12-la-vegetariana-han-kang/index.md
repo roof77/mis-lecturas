@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Terror
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Ásia
 - Salud mentál
@@ -47,7 +47,7 @@ nota: '3'
 - **Idioma:** Spanish
 - **ISBN:** 8416738130 / 9788416738137
 - **Publicación original:** 2007-10-30
-- **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Ásia](/tags/asia/), [Salud mentál](/tags/salud-mental/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Ásia](/tags/asia/), [Salud mentál](/tags/salud-mental/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Kim Yeong-hye, Kim In-hye, Mr. Cheong
 - **Lugares:** Seoul, South Korea (Korea, Republic of), South Korea (Korea, Republic of)
 - **Premios ganados:** International Booker Prize (2016), Premio San Clemente (2018)

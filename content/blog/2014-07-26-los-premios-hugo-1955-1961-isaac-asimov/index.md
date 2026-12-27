@@ -13,7 +13,6 @@ tags:
 - Antología
 - Ficción
 - Fantasía
-- Ciencia Ficción
 - Premios Hugo
 - Colecciones
 - Ficción especulativa
@@ -67,7 +66,7 @@ The longest voyage (El viaje más largo). Copyright © 1960 by Street & Smith Pu
 - **Idioma:** Spanish
 - **ISBN:** 8422623943 / 9788422623946
 - **Publicación original:** 1962
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Relatos](/tags/relatos/), [Antología](/tags/antologia/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Premios Hugo](/tags/premios-hugo/), [Colecciones](/tags/colecciones/), [Ficción especulativa](/tags/ficcion-especulativa/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Relatos](/tags/relatos/), [Antología](/tags/antologia/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Premios Hugo](/tags/premios-hugo/), [Colecciones](/tags/colecciones/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Ficha en Goodreads:** [Los premios Hugo 1955-1961](https://www.goodreads.com/book/show/22746804-los-premios-hugo-1955-1961)
 
 ## Mi lectura

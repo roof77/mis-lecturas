@@ -10,12 +10,11 @@ tags:
 - Libros
 - Ciencia ficción
 - Ficción
-- Space Opera
+- Space opera
 - Espacio
 - Queer
 - Ficción especulativa
 - Fantasía
-- Ciencia Ficción
 - Novela
 toc: false
 id: 395
@@ -61,7 +60,7 @@ The Guardian
 - **Idioma:** Spanish
 - **ISBN:** 8417347240 / 9788417347246
 - **Publicación original:** 2019-03-19
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Space Opera](/tags/space-opera/), [Espacio](/tags/espacio/), [Queer](/tags/queer/), [Ficción especulativa](/tags/ficcion-especulativa/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Novela](/tags/novela/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Space opera](/tags/space-opera/), [Espacio](/tags/espacio/), [Queer](/tags/queer/), [Ficción especulativa](/tags/ficcion-especulativa/), [Fantasía](/tags/fantasia/), [Novela](/tags/novela/)
 - **Lugares:** The Moon
 - **Nominaciones:** Locus Award (2020), Prometheus Award (2020)
 - **Ficha en Goodreads:** [Luna ascendente](https://www.goodreads.com/book/show/45457141-luna-ascendente)

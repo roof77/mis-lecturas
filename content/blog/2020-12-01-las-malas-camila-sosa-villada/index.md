@@ -16,7 +16,7 @@ tags:
 - Transgenero
 - Literatura hispana
 - Realismo mágico
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 446
 autores:
@@ -46,7 +46,7 @@ Cuando llegó a Córdoba capital para estudiar en la universidad, Camila Sosa Vi
 - **Idioma:** Spanish
 - **ISBN:** 9876704818 / 9789876704816
 - **Publicación original:** 2019-03-01
-- **Géneros:** [Queer](/tags/queer/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Contemporaneo](/tags/contemporaneo/), [Feminismo](/tags/feminismo/), [Transgenero](/tags/transgenero/), [Literatura hispana](/tags/literatura-hispana/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Queer](/tags/queer/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Contemporaneo](/tags/contemporaneo/), [Feminismo](/tags/feminismo/), [Transgenero](/tags/transgenero/), [Literatura hispana](/tags/literatura-hispana/), [Realismo mágico](/tags/realismo-magico/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Lugares:** Cordoba, Argentina (Argentina), Argentina
 - **Premios ganados:** Premio Sor Juana Inés de la Cruz (2020)
 - **Ficha en Goodreads:** [Las malas](https://www.goodreads.com/book/show/44438256-las-malas)

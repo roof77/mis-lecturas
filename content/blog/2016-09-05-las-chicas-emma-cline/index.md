@@ -12,7 +12,7 @@ tags:
 - Ficción histórica
 - Club de lectura
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Histórico
 - Coming of age
 - Adultos
@@ -50,7 +50,7 @@ Esta novela es obra de una debutante que, dada su juventud, ha dejado boquiabier
 - **Idioma:** Spanish
 - **ISBN:** 9788433979582
 - **Publicación original:** 2016-06-14
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Coming of age](/tags/coming-of-age/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Coming of age](/tags/coming-of-age/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/)
 - **Lugares:** California (United States)
 - **Premios ganados:** Shirley Jackson Award (2016)
 - **Nominaciones:** Los Angeles Times Book Prize (2016), Goodreads Choice Award (2016), The Center for Fiction First Novel Prize (2016), Readers' Favorite Fiction (2016)

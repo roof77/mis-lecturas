@@ -15,7 +15,6 @@ tags:
 - Adultos
 - Mágia
 - Romance
-- Ciencia Ficción
 - Ciencia ficción
 toc: false
 id: 134
@@ -51,7 +50,7 @@ Bienvenidos a la ciudad de Elantris, la poderosa y bella capital de Arelon llama
 - **Idioma:** Spanish
 - **ISBN:** 846665884X / 9788466658843
 - **Publicación original:** 2005-05-01
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Alta fantasía](/tags/alta-fantasia/), [Fantasía épica](/tags/fantasia-epica/), [Adultos](/tags/adultos/), [Mágia](/tags/magia/), [Romance](/tags/romance/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Alta fantasía](/tags/alta-fantasia/), [Fantasía épica](/tags/fantasia-epica/), [Adultos](/tags/adultos/), [Mágia](/tags/magia/), [Romance](/tags/romance/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Prince Raoden, Princess Sarene, Gyorn Hrathen
 - **Premios ganados:** AML Award (2005)
 - **Nominaciones:** Grand Prix de l'Imaginaire (2010)

@@ -15,7 +15,7 @@ tags:
 - Coming of age
 - España
 - Verano
-- Ficción Literaria
+- Ficción literaria
 - Literatura hispana
 - Lesbianismo
 toc: false
@@ -52,7 +52,7 @@ nota: '4'
 - **Formato:** Paperback, 172 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2020-02-05
-- **Géneros:** [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Contemporaneo](/tags/contemporaneo/), [Coming of age](/tags/coming-of-age/), [España](/tags/espana/), [Verano](/tags/verano/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Lesbianismo](/tags/lesbianismo/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Contemporaneo](/tags/contemporaneo/), [Coming of age](/tags/coming-of-age/), [España](/tags/espana/), [Verano](/tags/verano/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Lesbianismo](/tags/lesbianismo/)
 - **Ficha en Goodreads:** [Panza de burro](https://www.goodreads.com/book/show/53412888-panza-de-burro)
 
 ## Mi lectura

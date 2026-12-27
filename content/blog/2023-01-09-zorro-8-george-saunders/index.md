@@ -12,7 +12,7 @@ tags:
 - Relatos
 - Fantasía
 - Animales
-- Novella
+- Novela breve
 - Contemporaneo
 - Naturaleza
 - Humor
@@ -49,7 +49,7 @@ Escrita con mucha ternura, humor y una profunda convicción ética, y acompañad
 - **Idioma:** Spanish
 - **ISBN:** 8432241385 / 9788432241383
 - **Publicación original:** 2013
-- **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Animales](/tags/animales/), [Novella](/tags/novella/), [Contemporaneo](/tags/contemporaneo/), [Naturaleza](/tags/naturaleza/), [Humor](/tags/humor/), [Ficción adulta](/tags/ficcion-adulta/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Animales](/tags/animales/), [Novela breve](/tags/novela-breve/), [Contemporaneo](/tags/contemporaneo/), [Naturaleza](/tags/naturaleza/), [Humor](/tags/humor/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Ficha en Goodreads:** [Zorro 8](https://www.goodreads.com/book/show/62668733-zorro-8)
 
 ## Mi lectura

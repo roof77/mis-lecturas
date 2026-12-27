@@ -12,7 +12,7 @@ tags:
 - Clásico
 - Ficción
 - Cuentos de hadas
-- Ciencia Ficción
+- Ciencia ficción
 - Hadas
 - Alta fantasía
 - Jovenes adultos
@@ -53,7 +53,7 @@ Considerada uno de los antecedentes de la literatura fantástica de género, ant
 - **Idioma:** Spanish
 - **ISBN:** 8445075497 / 9788445075494
 - **Publicación original:** 1926
-- **Géneros:** [Fantasía](/tags/fantasia/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Cuentos de hadas](/tags/cuentos-de-hadas/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Hadas](/tags/hadas/), [Alta fantasía](/tags/alta-fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Cuentos de hadas](/tags/cuentos-de-hadas/), [Ciencia ficción](/tags/ciencia-ficcion/), [Hadas](/tags/hadas/), [Alta fantasía](/tags/alta-fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Nathaniel Chanticleer, Endymion Leer, Ranulph Chanticleer
 - **Premios ganados:** Prix Elbakin.net (2016)
 - **Ficha en Goodreads:** [Entrebrumas](https://www.goodreads.com/book/show/73653.Entrebrumas)

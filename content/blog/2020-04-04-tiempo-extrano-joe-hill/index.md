@@ -14,7 +14,7 @@ tags:
 - Fantasía
 - Ciencia ficción
 - Thriller
-- Novella
+- Novela breve
 - Antología
 - Adultos
 toc: false
@@ -48,7 +48,7 @@ En Tiempo extraño, «uno de los mejores escritores norteamericanos de terror» 
 - **Idioma:** Spanish
 - **ISBN:** 8416858705 / 9788416858705
 - **Publicación original:** 2017-10-24
-- **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Thriller](/tags/thriller/), [Novella](/tags/novella/), [Antología](/tags/antologia/), [Adultos](/tags/adultos/)
+- **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Thriller](/tags/thriller/), [Novela breve](/tags/novela-breve/), [Antología](/tags/antologia/), [Adultos](/tags/adultos/)
 - **Premios ganados:** Bram Stoker Award (2017), British Fantasy Award (2018)
 - **Nominaciones:** Goodreads Choice Award (2017), Readers' Favorite Horror (2017)
 - **Ficha en Goodreads:** [Tiempo extraño](https://www.goodreads.com/book/show/40884176-tiempo-extra-o)

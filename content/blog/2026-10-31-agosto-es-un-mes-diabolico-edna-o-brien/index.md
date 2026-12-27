@@ -16,7 +16,7 @@ tags:
 - Francia
 - Verano
 - Literatura
-- Ficción Literaria
+- Ficción literaria
 - Mujeres
 toc: false
 id: 969
@@ -101,7 +101,7 @@ Jon McGregor
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 842640619X / 9788426406194
 - **Publicación original:** 1965
-- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Francia](/tags/francia/), [Verano](/tags/verano/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Mujeres](/tags/mujeres/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Francia](/tags/francia/), [Verano](/tags/verano/), [Literatura](/tags/literatura/), [Ficción literaria](/tags/ficcion-literaria/), [Mujeres](/tags/mujeres/)
 - **Lugares:** Cannes (France)
 - **Ficha en Goodreads:** [Agosto es un mes diabólico](https://www.goodreads.com/book/show/221374151-agosto-es-un-mes-diab-lico)
 

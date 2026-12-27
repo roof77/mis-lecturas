@@ -16,7 +16,7 @@ tags:
 - Crimen
 - Gótico
 - Literatura
-- Ficción Literaria
+- Ficción literaria
 - EEUU
 toc: false
 id: 260
@@ -48,7 +48,7 @@ Bienvenidos a Knockemstiff, Ohio. Una hondonada en mitad de ninguna parte a la q
 - **Idioma:** Spanish
 - **ISBN:** 9788493853105
 - **Publicación original:** 2008-03-18
-- **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Gótico sureño](/tags/gotico-sureno/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Crimen](/tags/crimen/), [Gótico](/tags/gotico/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Gótico sureño](/tags/gotico-sureno/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Crimen](/tags/crimen/), [Gótico](/tags/gotico/), [Literatura](/tags/literatura/), [Ficción literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/)
 - **Lugares:** Knockemstiff, Ohio (United States)
 - **Premios ganados:** PEN/Robert W. Bingham Prize (2009)
 - **Ficha en Goodreads:** [Knockemstiff](https://www.goodreads.com/book/show/11227453-knockemstiff)

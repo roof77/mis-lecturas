@@ -13,7 +13,7 @@ tags:
 - Thriller
 - Paranormal
 - Misterio
-- Novella
+- Novela breve
 - Adultos
 - Fantasía
 toc: false
@@ -45,7 +45,7 @@ No sabe si está poseída por un demonio o perdiendo la cabeza. En un rincón de
 - **Idioma:** Spanish
 - **ISBN:** 8412564022 / 9788412564020
 - **Publicación original:** 2003-07-01
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [Novella](/tags/novella/), [Adultos](/tags/adultos/), [Fantasía](/tags/fantasia/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Paranormal](/tags/paranormal/), [Misterio](/tags/misterio/), [Novela breve](/tags/novela-breve/), [Adultos](/tags/adultos/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Acércate](https://www.goodreads.com/book/show/152047655-ac-rcate)
 
 ## Mi lectura

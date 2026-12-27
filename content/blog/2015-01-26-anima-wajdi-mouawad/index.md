@@ -15,7 +15,7 @@ tags:
 - Misterio
 - Novela
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 91
 autores:
@@ -44,7 +44,7 @@ Par son projet, par sa tenue, par son accomplissement, ce roman-Minotaure repous
 - **Idioma:** French
 - **ISBN:** 2330012632 / 9782330012632
 - **Publicación original:** 2012-09-01
-- **Géneros:** [Thriller](/tags/thriller/), [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Noir](/tags/noir/), [Misterio](/tags/misterio/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Thriller](/tags/thriller/), [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Noir](/tags/noir/), [Misterio](/tags/misterio/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Premios ganados:** Prix Méditerranée (2013), Prix du deuxième roman (2013), Premi Llibreter de narrativa (2014), Prix de l'Algue d'Or (2013)
 - **Nominaciones:** Prix des libraires du Québec (2013)
 - **Ficha en Goodreads:** [Anima](https://www.goodreads.com/book/show/16008346-anima)

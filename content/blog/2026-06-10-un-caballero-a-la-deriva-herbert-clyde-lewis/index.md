@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Clásico
-- Novella
+- Novela breve
 - EEUU
 - Novela
 - Literatura
@@ -49,7 +49,7 @@ Un caballero a la deriva es una novella visionaria, una pieza magistral por su s
 - **Idioma:** Spanish
 - **ISBN:** 8418838671 / 9788418838675
 - **Publicación original:** 1937
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Novella](/tags/novella/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Club de lectura](/tags/club-de-lectura/), [Muerte](/tags/muerte/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Novela breve](/tags/novela-breve/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Club de lectura](/tags/club-de-lectura/), [Muerte](/tags/muerte/)
 - **Ficha en Goodreads:** [Un caballero a la deriva](https://www.goodreads.com/book/show/126517815-un-caballero-a-la-deriva)
 
 ## Mi lectura

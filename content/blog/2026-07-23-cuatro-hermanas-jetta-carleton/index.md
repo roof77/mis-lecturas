@@ -13,7 +13,7 @@ tags:
 - Clásico
 - Club de lectura
 - Familia
-- Ficción Literaria
+- Ficción literaria
 - Histórico
 - Saga familiar
 - Ficción adulta
@@ -49,7 +49,7 @@ Cuatro hermanas, la primera y única novela de Jetta Carleton, fue publicada por
 - **Idioma:** Spanish
 - **ISBN:** 8492663049 / 9788492663040
 - **Publicación original:** 1962
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Club de lectura](/tags/club-de-lectura/), [Familia](/tags/familia/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Saga familiar](/tags/saga-familiar/), [Ficción adulta](/tags/ficcion-adulta/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Club de lectura](/tags/club-de-lectura/), [Familia](/tags/familia/), [Ficción literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Saga familiar](/tags/saga-familiar/), [Ficción adulta](/tags/ficcion-adulta/), [Novela](/tags/novela/)
 - **Personajes:** Matthew Soames, Callie Soames, Jessica Soames, Mary Soames, Leonie Soames, Mathy Soames
 - **Lugares:** Missouri (United States)
 - **Ficha en Goodreads:** [Cuatro hermanas](https://www.goodreads.com/book/show/8317912-cuatro-hermanas)

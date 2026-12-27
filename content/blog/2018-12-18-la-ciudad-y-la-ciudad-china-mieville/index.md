@@ -16,7 +16,6 @@ tags:
 - Fantasía urbana
 - Ficción especulativa
 - Club de lectura
-- Ciencia Ficción
 toc: false
 id: 368
 autores:
@@ -46,7 +45,7 @@ China Miéville es uno de los autores más importantes de los últimos años en 
 - **Idioma:** Spanish
 - **ISBN:** 8498007682 / 9788498007688
 - **Publicación original:** 2009-05-26
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Fantasía urbana](/tags/fantasia-urbana/), [Ficción especulativa](/tags/ficcion-especulativa/), [Club de lectura](/tags/club-de-lectura/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Crimen](/tags/crimen/), [Fantasía urbana](/tags/fantasia-urbana/), [Ficción especulativa](/tags/ficcion-especulativa/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Tyador Borlú
 - **Lugares:** Besźel, Ul Qoma
 - **Premios ganados:** Hugo Award (2010), Locus Award (2010), Arthur C. Clarke Award (2010), World Fantasy Award (2010), Kurd-Laßwitz-Preis (2011), British Science Fiction Association Award (2009), Grand Prix de l'Imaginaire (2012), Premio Ignotus (2013), The Kitschies (2009), SF ga Yomitai (2012), Prix Elbakin.net (2012)

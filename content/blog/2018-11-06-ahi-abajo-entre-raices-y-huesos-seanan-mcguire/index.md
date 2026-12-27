@@ -12,7 +12,7 @@ tags:
 - Jovenes adultos
 - Ficción
 - Terror
-- Novella
+- Novela breve
 - LGTBIQ+
 - Queer
 - Vampiros
@@ -47,7 +47,7 @@ Las gemelas Jack y Jill tenían diecisiete años cuando las conocimos en "Cada c
 - **Idioma:** Spanish
 - **ISBN:** 9788491813217
 - **Publicación original:** 2017-06-13
-- **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Novella](/tags/novella/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Vampiros](/tags/vampiros/), [Fantasía urbana](/tags/fantasia-urbana/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Novela breve](/tags/novela-breve/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Vampiros](/tags/vampiros/), [Fantasía urbana](/tags/fantasia-urbana/)
 - **Premios ganados:** ALA Alex Award (2018), RUSA CODES Reading List (2018)
 - **Nominaciones:** Hugo Award (2018), Locus Award (2018), BookNest Award (2017)
 - **Ficha en Goodreads:** [Ahí abajo, entre raíces y huesos](https://www.goodreads.com/book/show/41731406-ah-abajo-entre-ra-ces-y-huesos)

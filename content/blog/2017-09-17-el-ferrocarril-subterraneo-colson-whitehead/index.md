@@ -12,7 +12,7 @@ tags:
 - Ficción
 - Club de lectura
 - Histórico
-- Ficción Literaria
+- Ficción literaria
 - Raza
 - Afroamericanos
 - Novela
@@ -51,7 +51,7 @@ Whitehead nos brinda una historia universal, onírica y a la vez brutalmente rea
 - **Formato:** Paperback, 320 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2016-08-02
-- **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Raza](/tags/raza/), [Afroamericanos](/tags/afroamericanos/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Ficción literaria](/tags/ficcion-literaria/), [Raza](/tags/raza/), [Afroamericanos](/tags/afroamericanos/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Caesar (The Underground Railroad), Cora Randall, Mabel Randall, Arnold Ridgeway, Martin Wells, Ethel Wells, Royal (The Underground Railroad), Homer (The Underground Railroad), Boseman (The Underground Railroad), Ajarry (The Underground Railroad)
 - **Lugares:** Georgia (United States), South Carolina (United States), North Carolina (United States), Tennessee (United States), Indiana (United States), The United States of America
 - **Premios ganados:** Pulitzer Prize (2017), National Book Award (2016), Arthur C. Clarke Award (2017), Hurston/Wright Legacy Award (2017), NAIBA Book of the Year (2017), Andrew Carnegie Medal (2017), Goodreads Choice Award (2016), The Rooster -- The Morning News Tournament of Books (2017)

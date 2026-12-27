@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Romance
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Irlanda
 - Coming of age
@@ -45,7 +45,7 @@ Después de Conversaciones entre amigos, Sally Rooney vuelve a deslumbrarnos con
 - **Formato:** Kindle Edition, 222 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2018-08-28
-- **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Coming of age](/tags/coming-of-age/), [Adultos](/tags/adultos/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Coming of age](/tags/coming-of-age/), [Adultos](/tags/adultos/), [Novela](/tags/novela/)
 - **Personajes:** Connell Waldron, Marianne Sheridan, Rachel Moran, Lorraine Waldron, Helen Brophy
 - **Lugares:** Ireland, Dublin (Ireland)
 - **Premios ganados:** British Book Award (2019), Costa Book Award (2018), RSL Encore Award (2019), The Rooster -- The Morning News Tournament of Books (2020)

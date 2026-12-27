@@ -13,7 +13,7 @@ tags:
 - Relatos
 - Literatura
 - EEUU
-- Ficción Literaria
+- Ficción literaria
 - Siglo XX
 - Novela
 - Ficción histórica
@@ -46,7 +46,7 @@ El joven George Willard, reportero del periódico local, observa la vida de los 
 - **Idioma:** Spanish
 - **ISBN:** 849264916X / 9788492649167
 - **Publicación original:** 1919-05-08
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/), [Novela](/tags/novela/), [Ficción histórica](/tags/ficcion-historica/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Ficción literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/), [Novela](/tags/novela/), [Ficción histórica](/tags/ficcion-historica/)
 - **Personajes:** Elizabeth Willard, Doctor Parcival, Louise Trunnion, Jesse Bentley, Louise Bentley, David Hardy, Joe Welling, Alice Hindman, Wash Williams, Seth Richmond
 - **Lugares:** Ohio (United States), Midwest (United States)
 - **Premios ganados:** Premi Llibreter de narrativa (2009)

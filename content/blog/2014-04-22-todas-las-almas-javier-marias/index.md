@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Literatura hispana
 - España
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Literatura
 - Contemporaneo
@@ -44,7 +44,7 @@ nota: Muy bien
 - **Formato:** Kindle Edition, 280 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 1989
-- **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Contemporaneo](/tags/contemporaneo/), [Clásicos modernos](/tags/clasicos-modernos/), [Clásico](/tags/clasico/), [Universidad](/tags/universidad/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Contemporaneo](/tags/contemporaneo/), [Clásicos modernos](/tags/clasicos-modernos/), [Clásico](/tags/clasico/), [Universidad](/tags/universidad/)
 - **Personajes:** Clare Bayes
 - **Lugares:** Oxford, Oxfordshire, England
 - **Premios ganados:** Premi Ciutat de Barcelona (1989)

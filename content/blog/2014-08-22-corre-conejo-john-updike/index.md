@@ -13,7 +13,7 @@ tags:
 - Literatura
 - Novela
 - EEUU
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Libros prohibidos
 - Siglo XX
@@ -48,7 +48,7 @@ Parece ya muy antigua la leyenda del hombre que sale un día de casa a buscar ta
 - **Idioma:** Spanish
 - **ISBN:** 8483105039 / 9788483105030
 - **Publicación original:** 1960
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [EEUU](/tags/eeuu/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Libros prohibidos](/tags/libros-prohibidos/), [Siglo XX](/tags/siglo-xx/), [Contemporaneo](/tags/contemporaneo/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [EEUU](/tags/eeuu/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Libros prohibidos](/tags/libros-prohibidos/), [Siglo XX](/tags/siglo-xx/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Ruth Leonard, Jack Eccles, Janice Angstrom, Nelson  Angstrom, Harry “Rabbit” Angstrom, Marty Tothero
 - **Lugares:** Brewer, Pennsylvania (United States), Pennsylvania (United States)
 - **Premios ganados:** National Book Award Finalist (1961)

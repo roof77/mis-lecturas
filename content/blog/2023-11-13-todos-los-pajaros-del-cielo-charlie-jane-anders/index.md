@@ -15,7 +15,6 @@ tags:
 - Mágia
 - Romance
 - Fantasía urbana
-- Ciencia Ficción
 - Club de lectura
 - Adultos
 toc: false
@@ -54,7 +53,7 @@ Además de aportar una mirada fresca a algunos de los temas clásicos de la cien
 - **Idioma:** Spanish
 - **ISBN:** 8494898604 / 9788494898600
 - **Publicación original:** 2016-01-26
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Mágia](/tags/magia/), [Romance](/tags/romance/), [Fantasía urbana](/tags/fantasia-urbana/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Mágia](/tags/magia/), [Romance](/tags/romance/), [Fantasía urbana](/tags/fantasia-urbana/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
 - **Lugares:** San Francisco, California (United States), California (United States)
 - **Premios ganados:** Nebula Award (2016), Locus Award (2017), IAFA William L. Crawford Fantasy Award (2017)
 - **Nominaciones:** Hugo Award (2017), Goodreads Choice Award (2016), Readers' Favorite Fantasy (2016)

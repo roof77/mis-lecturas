@@ -14,7 +14,6 @@ tags:
 - Literatura polaca
 - Filosofía
 - Fantasía
-- Ciencia Ficción
 - Novela
 - Polonia
 toc: false
@@ -46,7 +45,7 @@ Impedimenta se complace en presentar, por primera vez en traducción directa del
 - **Formato:** Paperback, 292 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 1961
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura polaca](/tags/literatura-polaca/), [Filosofía](/tags/filosofia/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Novela](/tags/novela/), [Polonia](/tags/polonia/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura polaca](/tags/literatura-polaca/), [Filosofía](/tags/filosofia/), [Fantasía](/tags/fantasia/), [Novela](/tags/novela/), [Polonia](/tags/polonia/)
 - **Personajes:** Kris Kelvin, Sartorius, Gibarian, Snaut (Snow), Harey (Rheya)
 - **Lugares:** Solaris (Planet)
 - **Ficha en Goodreads:** [Solaris](https://www.goodreads.com/book/show/11253835-solaris)

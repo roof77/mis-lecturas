@@ -14,7 +14,7 @@ tags:
 - Feminismo
 - Clásico
 - Club de lectura
-- Ficción Literaria
+- Ficción literaria
 - Ficción especulativa
 - Adultos
 toc: false
@@ -51,7 +51,7 @@ Margaret Atwood recupera la historia quince años después de que Offred se aden
 - **Idioma:** Spanish
 - **ISBN:** 8498389496 / 9788498389494
 - **Publicación original:** 2019-09-10
-- **Géneros:** [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Feminismo](/tags/feminismo/), [Clásico](/tags/clasico/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Feminismo](/tags/feminismo/), [Clásico](/tags/clasico/), [Club de lectura](/tags/club-de-lectura/), [Ficción literaria](/tags/ficcion-literaria/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/)
 - **Personajes:** Aunt Lydia, Agnes Jemima, Daisy
 - **Lugares:** Republic of Gilead, Toronto, Ontario (Canada)
 - **Premios ganados:** Booker Prize (2019), Kurd-Laßwitz-Preis (2020), Tähtivaeltaja Award (2020), Australian Book Industry Award (ABIA) (2020), Goodreads Choice Award (2019), Βραβείο Βιβλίου Public (2021), Blogistanian Globalia (2019)

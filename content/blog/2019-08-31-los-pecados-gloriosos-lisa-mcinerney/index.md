@@ -12,7 +12,7 @@ tags:
 - Irlanda
 - Literatura irlandesa
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Crimen
 - Misterio
@@ -49,7 +49,7 @@ Al tratar de expiar el homicidio y multitud de otros supuestos pecados, Maureen 
 - **Idioma:** Spanish
 - **ISBN:** 8491044760 / 9788491044765
 - **Publicación original:** 2015-04-09
-- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Ficción adulta](/tags/ficcion-adulta/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Lugares:** Ireland
 - **Premios ganados:** Desmond Elliott Prize (2016), Women's Prize for Fiction (2016)
 - **Nominaciones:** Kirkus Prize (2016), Theakston Old Peculier Crime Novel of the Year (2016)

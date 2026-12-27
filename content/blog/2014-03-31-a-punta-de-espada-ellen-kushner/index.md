@@ -14,7 +14,7 @@ tags:
 - Queer
 - Romance
 - Gay
-- Ciencia Ficción
+- Ciencia ficción
 - Adultos
 toc: false
 id: 24
@@ -65,7 +65,7 @@ Guy Gavriel Kay
 - **Idioma:** Spanish
 - **ISBN:** 8496173380 / 9788496173385
 - **Publicación original:** 1987-02-01
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Romance](/tags/romance/), [Gay](/tags/gay/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Romance](/tags/romance/), [Gay](/tags/gay/), [Ciencia ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
 - **Personajes:** Alec (Ellen Kushner), Richard St Vier
 - **Premios ganados:** Audie Award (2013)
 - **Ficha en Goodreads:** [A punta de espada](https://www.goodreads.com/book/show/6404872-a-punta-de-espada)

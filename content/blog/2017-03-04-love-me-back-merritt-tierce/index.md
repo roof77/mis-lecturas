@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Club de lectura
 - Ficción adulta
@@ -45,7 +45,7 @@ From "5 Under 35" honoree and Rona Jaffe Award-winner comes an urgent, intensely
 - **Idioma:** English
 - **ISBN:** 0385538073 / 9780385538077
 - **Publicación original:** 2014-09-16
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Ficción adulta](/tags/ficcion-adulta/), [Adultos](/tags/adultos/), [Ficción realista](/tags/ficcion-realista/), [Oscuro](/tags/oscuro/), [Literatura](/tags/literatura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Ficción adulta](/tags/ficcion-adulta/), [Adultos](/tags/adultos/), [Ficción realista](/tags/ficcion-realista/), [Oscuro](/tags/oscuro/), [Literatura](/tags/literatura/)
 - **Lugares:** Dallas, Texas (United States), Texas (United States)
 - **Premios ganados:** Texas Institute of Letters (2015)
 - **Nominaciones:** PEN/Robert W. Bingham Prize (2015)

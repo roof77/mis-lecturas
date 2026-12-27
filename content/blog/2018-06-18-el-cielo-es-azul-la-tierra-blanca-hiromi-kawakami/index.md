@@ -14,7 +14,7 @@ tags:
 - Romance
 - Contemporaneo
 - Ásia
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
 - Novela
 - Adultos
@@ -47,7 +47,7 @@ Tsukiko tiene 38 años y lleva una vida solitaria. Considera que no está dotada
 - **Idioma:** Spanish
 - **ISBN:** 8492649143 / 9788492649143
 - **Publicación original:** 2001
-- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Omachi Tsukiko, Sensei (Matsumoto Harutsuna)
 - **Lugares:** Tokyo (Japan), Japan
 - **Premios ganados:** Tanizaki Prize 谷崎潤一郎賞 (2001)

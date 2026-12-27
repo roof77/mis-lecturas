@@ -16,7 +16,7 @@ tags:
 - Siglo XX
 - Humor
 - Ficción histórica
-- Ficción Literaria
+- Ficción literaria
 - Sátira
 toc: false
 id: 44
@@ -46,7 +46,7 @@ El clima habitual de sus relatos es la alta sociedad británica de los años vei
 - **Idioma:** Spanish
 - **ISBN:** 8498675278 / 9788498675276
 - **Publicación original:** 1934-09-04
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Humor](/tags/humor/), [Ficción histórica](/tags/ficcion-historica/), [Ficción Literaria](/tags/ficcion-literaria/), [Sátira](/tags/satira/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Humor](/tags/humor/), [Ficción histórica](/tags/ficcion-historica/), [Ficción literaria](/tags/ficcion-literaria/), [Sátira](/tags/satira/)
 - **Personajes:** Tony Last, Brenda Last, John Beaver, Polly Cockpurse, Missis Beaver, John Grant-Menzies, Doctor Messinger, Mister Todd
 - **Lugares:** England
 - **Ficha en Goodreads:** [Un puñado de polvo](https://www.goodreads.com/book/show/18298728-un-pu-ado-de-polvo)

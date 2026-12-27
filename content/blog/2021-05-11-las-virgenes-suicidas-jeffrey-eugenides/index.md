@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Clásico
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Jovenes adultos
 - Coming of age
 - Salud mentál
@@ -49,7 +49,7 @@ Los jovencitos del barrio habían estado siempre fascinados por esas inalcanzabl
 - **Idioma:** Spanish
 - **ISBN:** 8433966820 / 9788433966827
 - **Publicación original:** 1993
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/), [Salud mentál](/tags/salud-mental/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Jovenes adultos](/tags/jovenes-adultos/), [Coming of age](/tags/coming-of-age/), [Salud mentál](/tags/salud-mental/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Adultos](/tags/adultos/)
 - **Personajes:** Cecilia Lisbon, Lux Lisbon, Mary Lisbon, Therese Lisbon, Bonnie Lisbon
 - **Lugares:** Michigan (United States), Midwest (United States), Grosse Pointe, Michigan (United States)
 - **Ficha en Goodreads:** [Las vírgenes suicidas](https://www.goodreads.com/book/show/85618.Las_v_rgenes_suicidas)

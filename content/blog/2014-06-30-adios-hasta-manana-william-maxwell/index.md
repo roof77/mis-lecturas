@@ -11,12 +11,12 @@ tags:
 - Ficción
 - Ficción histórica
 - Clásico
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Club de lectura
 - EEUU
 - Literatura
-- Novella
+- Novela breve
 - Coming of age
 toc: false
 id: 48
@@ -47,7 +47,7 @@ William Maxwell sitúa su novela más famosa en un pequeño pueblo del estado de
 - **Idioma:** Spanish
 - **ISBN:** 8493591483 / 9788493591489
 - **Publicación original:** 1980
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Novella](/tags/novella/), [Coming of age](/tags/coming-of-age/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Clásico](/tags/clasico/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Novela breve](/tags/novela-breve/), [Coming of age](/tags/coming-of-age/)
 - **Lugares:** Lincoln, Illinois (United States), Illinois (United States)
 - **Premios ganados:** National Book Award (1982), William Dean Howells Medal (1980), National Book Award Finalist (1981), Society of Midland Authors Award (1980)
 - **Nominaciones:** Pulitzer Prize (1981), National Book Critics Circle Award (1980), Waterstones Book of the Year (2025)

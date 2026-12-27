@@ -13,7 +13,7 @@ tags:
 - Fantasía
 - Relatos
 - Misterio
-- Novella
+- Novela breve
 - Ciencia ficción
 - Thriller
 - Adultos
@@ -44,7 +44,7 @@ King vuelve a Castle Rock con un mensaje para nuestros tiempos. «La prueba de q
 - **Idioma:** Spanish
 - **ISBN:** 8491293760 / 9788491293767
 - **Publicación original:** 2018-10-30
-- **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [Misterio](/tags/misterio/), [Novella](/tags/novella/), [Ciencia ficción](/tags/ciencia-ficcion/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [Misterio](/tags/misterio/), [Novela breve](/tags/novela-breve/), [Ciencia ficción](/tags/ciencia-ficcion/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/)
 - **Lugares:** Maine (United States), Castle Rock, Maine (United States)
 - **Premios ganados:** Goodreads Choice Award (2018), Prémio Adamastor de Literatura Fantástica Estrangeira (2020)
 - **Nominaciones:** Readers' Favorite Horror (2018)

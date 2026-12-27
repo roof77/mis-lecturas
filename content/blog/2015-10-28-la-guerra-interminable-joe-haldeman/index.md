@@ -12,8 +12,7 @@ tags:
 - Ficción
 - Guerra
 - Clásico
-- Space Opera
-- Ciencia Ficción
+- Space opera
 - Fantasía
 - Ficción militar
 - Viaje en el tiempo
@@ -49,7 +48,7 @@ La Guerra interminable es la novela más conocida de Haldeman, con más de un mi
 - **Idioma:** Spanish
 - **ISBN:** 8466624120 / 9788466624121
 - **Publicación original:** 1974-12-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Clásico](/tags/clasico/), [Space Opera](/tags/space-opera/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Ficción militar](/tags/ficcion-militar/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Espacio](/tags/espacio/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Clásico](/tags/clasico/), [Space opera](/tags/space-opera/), [Fantasía](/tags/fantasia/), [Ficción militar](/tags/ficcion-militar/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Espacio](/tags/espacio/)
 - **Personajes:** William Mandella, Marygay Potter, Charlie Moore
 - **Premios ganados:** Hugo Award (1976), Nebula Award (1975), Locus Award (1976), Ditmar Award (1976)
 - **Ficha en Goodreads:** [La guerra interminable](https://www.goodreads.com/book/show/17311048-la-guerra-interminable)

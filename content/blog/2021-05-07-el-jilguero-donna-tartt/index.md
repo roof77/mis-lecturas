@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Club de lectura
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Dark Academia
 - Misterio
 - Arte
@@ -45,7 +45,7 @@ Al acercarnos a El jilguero, vamos enfocando una habitación de hotel en Amsterd
 - **Idioma:** Spanish
 - **ISBN:** 8426422438 / 9788426422439
 - **Publicación original:** 2013-09-23
-- **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Dark Academia](/tags/dark-academia/), [Misterio](/tags/misterio/), [Arte](/tags/arte/), [Novela](/tags/novela/), [Coming of age](/tags/coming-of-age/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Dark Academia](/tags/dark-academia/), [Misterio](/tags/misterio/), [Arte](/tags/arte/), [Novela](/tags/novela/), [Coming of age](/tags/coming-of-age/)
 - **Personajes:** Boris Pavlikovsky (The Goldfinch), Theo Decker, Pippa, Hobie
 - **Lugares:** Amsterdam (Netherlands), Las Vegas, Nevada (United States), New York City, New York (United States), Upper East Side, New York City, New York (United States)
 - **Premios ganados:** Pulitzer Prize (2014), Audie Award (2014), Andrew Carnegie Medal (2014)

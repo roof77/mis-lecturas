@@ -13,8 +13,8 @@ tags:
 - Irlanda
 - Club de lectura
 - Navidad
-- Ficción Literaria
-- Novella
+- Ficción literaria
+- Novela breve
 - Literatura irlandesa
 - Histórico
 toc: false
@@ -48,7 +48,7 @@ Claire Keegan, una de las voces más potentes de la literatura irlandesa contemp
 - **Idioma:** Spanish
 - **ISBN:** 9877122413 / 9789877122411
 - **Publicación original:** 2021-11-05
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Irlanda](/tags/irlanda/), [Club de lectura](/tags/club-de-lectura/), [Navidad](/tags/navidad/), [Ficción Literaria](/tags/ficcion-literaria/), [Novella](/tags/novella/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Histórico](/tags/historico/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Irlanda](/tags/irlanda/), [Club de lectura](/tags/club-de-lectura/), [Navidad](/tags/navidad/), [Ficción literaria](/tags/ficcion-literaria/), [Novela breve](/tags/novela-breve/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Histórico](/tags/historico/)
 - **Personajes:** Bill Furlong, Eileen Furlong, Kathleen Furlong, Joan Furlong, Sheila Furlong, Grace Furlong, Loretta Furlong
 - **Lugares:** Ireland
 - **Premios ganados:** Orwell Prize (2022), Kerry Group Irish Fiction Award (2022)

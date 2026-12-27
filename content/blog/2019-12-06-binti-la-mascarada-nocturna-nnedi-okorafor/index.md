@@ -11,9 +11,8 @@ tags:
 - Ciencia ficción
 - Ficción
 - Fantasía
-- Novella
+- Novela breve
 - Jovenes adultos
-- Ciencia Ficción
 - África
 - Extraterrestres
 - Adultos
@@ -49,7 +48,7 @@ Lejos de su hogar cuando comienza la batalla, Binti viajará a contrarreloj entr
 - **Idioma:** Spanish
 - **ISBN:** 8412059913 / 9788412059915
 - **Publicación original:** 2018-01-16
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Jovenes adultos](/tags/jovenes-adultos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [África](/tags/africa/), [Extraterrestres](/tags/extraterrestres/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Novela breve](/tags/novela-breve/), [Jovenes adultos](/tags/jovenes-adultos/), [África](/tags/africa/), [Extraterrestres](/tags/extraterrestres/), [Adultos](/tags/adultos/)
 - **Nominaciones:** Hugo Award (2019), Goodreads Choice Award (2018), Nommo Award (2019), Readers' Favorite Science Fiction (2018)
 - **Ficha en Goodreads:** [Binti. La Mascarada Nocturna](https://www.goodreads.com/book/show/49502990-binti-la-mascarada-nocturna)
 

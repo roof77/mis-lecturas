@@ -12,7 +12,7 @@ tags:
 - Contemporaneo
 - Japón
 - Literatura japanesa
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Adultos
 - Ásia
@@ -46,7 +46,7 @@ Keiko Furukura tiene 36 años y está soltera. De hecho, nunca ha tenido pareja.
 - **Idioma:** Spanish
 - **ISBN:** 8417761195 / 9788417761196
 - **Publicación original:** 2016-07-27
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Ásia](/tags/asia/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Lugares:** Japan
 - **Premios ganados:** Akutagawa Prize 芥川龍之介賞 (2016)
 - **Nominaciones:** BTBA Best Translated Book Award (2019), 本屋大賞 (2017)

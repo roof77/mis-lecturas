@@ -13,7 +13,7 @@ tags:
 - Contemporaneo
 - Zombies
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - EEUU
 - Literatura
 - Terror
@@ -47,7 +47,7 @@ Ambientada en unos Estados Unidos todavía traumatizados por los atentados del 1
 - **Idioma:** Spanish
 - **ISBN:** 8416213690 / 9788416213696
 - **Publicación original:** 2015-05-05
-- **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Zombies](/tags/zombies/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Terror](/tags/terror/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Contemporaneo](/tags/contemporaneo/), [Zombies](/tags/zombies/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [Cómo se hizo La guerra de los zombies](https://www.goodreads.com/book/show/30337730-c-mo-se-hizo-la-guerra-de-los-zombies)
 
 ## Mi lectura

@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Literatura británica
 - Novela
 - Humor
@@ -49,7 +49,7 @@ El autor nos trae la crónica de la vida de Patrick Melrose, retratada a lo larg
 - **Idioma:** Spanish
 - **ISBN:** 8439727240 / 9788439727248
 - **Publicación original:** 1994
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/), [Humor](/tags/humor/), [Clásicos modernos](/tags/clasicos-modernos/), [Drogas](/tags/drogas/), [Drama](/tags/drama/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/), [Humor](/tags/humor/), [Clásicos modernos](/tags/clasicos-modernos/), [Drogas](/tags/drogas/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [El padre](https://www.goodreads.com/book/show/18801636-el-padre)
 
 ## Mi lectura

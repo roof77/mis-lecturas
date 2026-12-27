@@ -13,7 +13,7 @@ tags:
 - Contemporaneo
 - Feminismo
 - Literatura japanesa
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
 - Ásia
 - Club de lectura
@@ -46,7 +46,7 @@ Reunidas en un barrio de clase trabajadora en Tokio, pasarán juntas unos días 
 - **Idioma:** Spanish
 - **ISBN:** 6070783360 / 9786070783364
 - **Publicación original:** 2008-02-25
-- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Contemporaneo](/tags/contemporaneo/), [Feminismo](/tags/feminismo/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Contemporaneo](/tags/contemporaneo/), [Feminismo](/tags/feminismo/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/), [Club de lectura](/tags/club-de-lectura/)
 - **Nominaciones:** 本屋大賞 (2020), ALTA National Translation Award (2021), Warwick Prize for Women in Translation (2021)
 - **Ficha en Goodreads:** [Pechos y huevos](https://www.goodreads.com/book/show/60728716-pechos-y-huevos-seix-barral-biblioteca-formentor)
 

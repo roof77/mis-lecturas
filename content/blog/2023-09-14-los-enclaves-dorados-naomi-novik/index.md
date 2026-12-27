@@ -15,7 +15,7 @@ tags:
 - Mágia
 - Fantasía urbana
 - Romance
-- Ciencia Ficción
+- Ciencia ficción
 toc: false
 id: 599
 autores:
@@ -50,7 +50,7 @@ Mientras la misión para salvar a su amor verdadero se intensifica, El está a p
 - **Idioma:** Spanish
 - **ISBN:** 8419030163 / 9788419030160
 - **Publicación original:** 2022-09-27
-- **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Mágia](/tags/magia/), [Fantasía urbana](/tags/fantasia-urbana/), [Romance](/tags/romance/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Mágia](/tags/magia/), [Fantasía urbana](/tags/fantasia-urbana/), [Romance](/tags/romance/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Personajes:** Galadriel Higgins
 - **Nominaciones:** Locus Award (2023), Goodreads Choice Award (2022), Lodestar Award (2023), Readers' Favorite Fantasy (2022)
 - **Ficha en Goodreads:** [Los enclaves dorados](https://www.goodreads.com/book/show/75130247-los-enclaves-dorados)

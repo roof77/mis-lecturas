@@ -8,7 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
-- Western
+- Oeste
 - Humor
 - Feminismo
 toc: false
@@ -37,7 +37,7 @@ El Proyecto Estefanía recupera el imaginario de los relatos de ‘western’ qu
 - **Formato:** Paperback, 42 páginas
 - **Idioma:** Spanish
 - **Publicación de esta edición:** 2021-03-01
-- **Géneros:** [Western](/tags/western/), [Humor](/tags/humor/), [Feminismo](/tags/feminismo/)
+- **Géneros:** [Oeste](/tags/oeste/), [Humor](/tags/humor/), [Feminismo](/tags/feminismo/)
 - **Ficha en Goodreads:** [La encrucijada de Desert Hole](https://www.goodreads.com/book/show/58444559-la-encrucijada-de-desert-hole)
 
 ## Mi lectura

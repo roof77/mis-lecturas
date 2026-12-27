@@ -12,7 +12,7 @@ tags:
 - Ficción
 - Feminismo
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Terror
 - Club de lectura
 - Literatura hispana
@@ -48,7 +48,7 @@ Y es que las protagonistas de Perras de reserva comparten las dificultades y pel
 - **Idioma:** Spanish
 - **ISBN:** 6078619659 / 9786078619658
 - **Publicación original:** 2019
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/)
 - **Lugares:** Mexico, Guadalajara, Jalisco (Mexico), Jalisco (Mexico)
 - **Premios ganados:** Premio Nacional de Cuento Joven Comala (2019)
 - **Nominaciones:** International Booker Prize (2025)

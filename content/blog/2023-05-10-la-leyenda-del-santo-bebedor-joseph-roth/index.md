@@ -15,7 +15,7 @@ tags:
 - Novela
 - Siglo XX
 - Literatura
-- Novella
+- Novela breve
 - Alemania
 toc: false
 id: 589
@@ -49,7 +49,7 @@ Asimismo, este texto –como señala Carlos Barral en su feliz prologo– es un 
 - **Idioma:** Spanish
 - **ISBN:** 8433930060 / 9788433930064
 - **Publicación original:** 1939
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura alemana](/tags/literatura-alemana/), [Relatos](/tags/relatos/), [Novela](/tags/novela/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Novella](/tags/novella/), [Alemania](/tags/alemania/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura alemana](/tags/literatura-alemana/), [Relatos](/tags/relatos/), [Novela](/tags/novela/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Novela breve](/tags/novela-breve/), [Alemania](/tags/alemania/)
 - **Personajes:** Andreas
 - **Lugares:** Paris (France)
 - **Ficha en Goodreads:** [La leyenda del Santo Bebedor](https://www.goodreads.com/book/show/264704.La_leyenda_del_Santo_Bebedor)

@@ -14,7 +14,7 @@ tags:
 - Relatos
 - Contemporaneo
 - Ásia
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
 - Romance
 - Novela
@@ -52,7 +52,7 @@ Banana Yoshimoto (Tokio 1964) ganó con Kitchen su primera novela , el Newcomer 
 - **Idioma:** Spanish
 - **ISBN:** 6074213135 / 9786074213133
 - **Publicación original:** 1988-01-30
-- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Relatos](/tags/relatos/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Romance](/tags/romance/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Relatos](/tags/relatos/), [Contemporaneo](/tags/contemporaneo/), [Ásia](/tags/asia/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Romance](/tags/romance/), [Novela](/tags/novela/)
 - **Personajes:** Mikage Sakurai, Yūichi Tanabe, Eriko Tanabe, Satsuki (Kitchen), Urara (Kitchen), Hiiragi
 - **Lugares:** Tokyo (Japan), Japan
 - **Premios ganados:** Nihon University Department of Arts Prize (1986), Kaien magazine New Writer Prize (1987)

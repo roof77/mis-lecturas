@@ -14,7 +14,7 @@ tags:
 - Ensayo
 - Drogas
 - Comedia
-- Ficción Literaria
+- Ficción literaria
 - Periodismo
 - Sátira
 - Ficción americana
@@ -47,7 +47,7 @@ Con esta obra Southern, conocido sobre todo por su guión de Dr. Strangelove, so
 - **Idioma:** Español
 - **ISBN:** 8433914480 / 9788433914484
 - **Publicación original:** 1966-11-30
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ensayo](/tags/ensayo/), [Drogas](/tags/drogas/), [Comedia](/tags/comedia/), [Ficción Literaria](/tags/ficcion-literaria/), [Periodismo](/tags/periodismo/), [Sátira](/tags/satira/), [Ficción americana](/tags/ficcion-americana/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ensayo](/tags/ensayo/), [Drogas](/tags/drogas/), [Comedia](/tags/comedia/), [Ficción literaria](/tags/ficcion-literaria/), [Periodismo](/tags/periodismo/), [Sátira](/tags/satira/), [Ficción americana](/tags/ficcion-americana/)
 - **Ficha en Goodreads:** [A La Rica Marihuana Y Otros Sabores](https://www.goodreads.com/book/show/3358198-a-la-rica-marihuana-y-otros-sabores)
 
 ## Mi lectura

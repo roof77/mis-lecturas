@@ -16,7 +16,6 @@ tags:
 - Distopía
 - Literatura
 - Aventuras
-- Ciencia Ficción
 toc: false
 id: 5
 autores:
@@ -48,7 +47,7 @@ La máquina del tiempo fue la primera obra de éxito de G. H. Wells y pionera en
 - **Idioma:** Spanish
 - **ISBN:** 607076109X / 9786070761096
 - **Publicación original:** 1895
-- **Géneros:** [Clásico](/tags/clasico/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Fantasía](/tags/fantasia/), [Distopía](/tags/distopia/), [Literatura](/tags/literatura/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Clásico](/tags/clasico/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Fantasía](/tags/fantasia/), [Distopía](/tags/distopia/), [Literatura](/tags/literatura/), [Aventuras](/tags/aventuras/)
 - **Personajes:** Weena, The Time Traveller
 - **Lugares:** London, England, England, United Kingdom
 - **Ficha en Goodreads:** [La máquina del tiempo](https://www.goodreads.com/book/show/49903411-la-m-quina-del-tiempo)

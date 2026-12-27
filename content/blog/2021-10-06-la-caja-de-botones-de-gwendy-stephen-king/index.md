@@ -12,7 +12,7 @@ tags:
 - Ficción
 - Fantasía
 - Misterio
-- Novella
+- Novela breve
 - Thriller
 - Relatos
 - Paranormal
@@ -49,7 +49,7 @@ Pero un día, al llegar a lo alto, mientras recupera el aliento con la cara roja
 - **Formato:** Kindle Edition, 130 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2017-05-16
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Misterio](/tags/misterio/), [Novella](/tags/novella/), [Thriller](/tags/thriller/), [Relatos](/tags/relatos/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Misterio](/tags/misterio/), [Novela breve](/tags/novela-breve/), [Thriller](/tags/thriller/), [Relatos](/tags/relatos/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/)
 - **Personajes:** Gwendy Peterson
 - **Lugares:** Castle Rock, Maine (United States), Maine (United States)
 - **Ficha en Goodreads:** [La caja de botones de Gwendy](https://www.goodreads.com/book/show/41210798-la-caja-de-botones-de-gwendy)

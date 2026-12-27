@@ -14,7 +14,7 @@ tags:
 - Contemporaneo
 - Novela
 - Literatura francesa
-- Ficción Literaria
+- Ficción literaria
 - Mujeres
 toc: false
 id: 735
@@ -51,7 +51,7 @@ Escrita con un estilo contenido, casi austero, esta narración a dos voces nos h
 - **Idioma:** Spanish
 - **ISBN:** 8433980831 / 9788433980830
 - **Publicación original:** 2019-03-06
-- **Géneros:** [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Literatura francesa](/tags/literatura-francesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Mujeres](/tags/mujeres/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Literatura francesa](/tags/literatura-francesa/), [Ficción literaria](/tags/ficcion-literaria/), [Mujeres](/tags/mujeres/)
 - **Premios ganados:** Premio Euskadi de Plata (2022)
 - **Ficha en Goodreads:** [Las gratitudes](https://www.goodreads.com/book/show/56591408-las-gratitudes)
 

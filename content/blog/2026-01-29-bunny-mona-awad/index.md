@@ -16,7 +16,7 @@ tags:
 - Fantasía
 - Realismo mágico
 - Club de lectura
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 794
 autores:
@@ -59,7 +59,7 @@ Bunny, la nueva y fascinante novela de una de las cronistas más intrépidas de 
 - **Idioma:** Spanish
 - **ISBN:** 9791387595241
 - **Publicación original:** 2019-06-11
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/), [Realismo mágico](/tags/realismo-magico/), [Club de lectura](/tags/club-de-lectura/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/), [Realismo mágico](/tags/realismo-magico/), [Club de lectura](/tags/club-de-lectura/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Personajes:** Samantha Heather Mackey
 - **Lugares:** New England (United States)
 - **Premios ganados:** Ladies of Horror Fiction Award (2019)

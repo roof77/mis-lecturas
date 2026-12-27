@@ -14,9 +14,9 @@ tags:
 - Literatura
 - Novela
 - Libros sobre libros
-- Novella
+- Novela breve
 - Siglo XX
-- Ficción Literaria
+- Ficción literaria
 - Filosofía
 toc: false
 id: 193
@@ -49,7 +49,7 @@ En Una soledad demasiado ruidosa se entrecruzan reflexiones sobre el sentido de 
 - **Idioma:** Spanish
 - **ISBN:** 8423318540 / 9788423318544
 - **Publicación original:** 1976
-- **Géneros:** [Ficción](/tags/ficcion/), [Literatura checa](/tags/literatura-checa/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Libros sobre libros](/tags/libros-sobre-libros/), [Novella](/tags/novella/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Filosofía](/tags/filosofia/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Literatura checa](/tags/literatura-checa/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Libros sobre libros](/tags/libros-sobre-libros/), [Novela breve](/tags/novela-breve/), [Siglo XX](/tags/siglo-xx/), [Ficción literaria](/tags/ficcion-literaria/), [Filosofía](/tags/filosofia/)
 - **Personajes:** Haňťa
 - **Lugares:** Prague (Praha) (Czech Republic)
 - **Premios ganados:** Premio Elba (1988)

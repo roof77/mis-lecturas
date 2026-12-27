@@ -9,11 +9,10 @@ tags:
 - Lecturas
 - Libros
 - Ciencia ficción
-- Space Opera
+- Space opera
 - Ficción
 - Fantasía
 - Aventuras
-- Ciencia Ficción
 - Espacio
 - Ficción militar
 - Ficción especulativa
@@ -47,7 +46,7 @@ Lois McMaster Bujold obtuvo el premio Nebula 1988 por En caída libre y también
 - **Idioma:** Spanish
 - **ISBN:** 8466617833 / 9788466617833
 - **Publicación original:** 1986-08-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Space Opera](/tags/space-opera/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Espacio](/tags/espacio/), [Ficción militar](/tags/ficcion-militar/), [Ficción especulativa](/tags/ficcion-especulativa/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Space opera](/tags/space-opera/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Aventuras](/tags/aventuras/), [Espacio](/tags/espacio/), [Ficción militar](/tags/ficcion-militar/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Gregor Vorbarra, Miles Vorkosigan, Konstantin Bothari, Clement Koudelka, Elena Bothari, Piotr Pierre Vorkosigan, Elizabeth Naismith, Arde Mayhew, Bazil Jesek, Ky Tung
 - **Ficha en Goodreads:** [El aprendiz de guerrero](https://www.goodreads.com/book/show/3389882-el-aprendiz-de-guerrero)
 

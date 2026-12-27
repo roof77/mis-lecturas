@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Literatura
 - EEUU
 - Clásico
@@ -47,7 +47,7 @@ Frank Bascombe tiene treinta y ocho años y un magnífico porvenir como escritor
 - **Idioma:** Spanish
 - **ISBN:** 8433967517 / 9788433967510
 - **Publicación original:** 1986-03-01
-- **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Clásico](/tags/clasico/), [Deportes](/tags/deportes/), [Contemporaneo](/tags/contemporaneo/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Clásico](/tags/clasico/), [Deportes](/tags/deportes/), [Contemporaneo](/tags/contemporaneo/)
 - **Personajes:** Frank Bascombe, Walter Luckett, Vicki Arcenault
 - **Lugares:** New Jersey (United States), Detroit, Michigan (United States)
 - **Premios ganados:** Mississippi Institute of Arts and Letters Award (1987)

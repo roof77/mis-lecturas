@@ -16,7 +16,6 @@ tags:
 - Ficción histórica
 - Antología
 - Club de lectura
-- Ciencia Ficción
 toc: false
 id: 544
 autores:
@@ -46,7 +45,7 @@ Quince relatos y novelas cortas de uno de los mejores escritores de ficción bre
 - **Idioma:** Spanish
 - **ISBN:** 8491046879 / 9788491046875
 - **Publicación original:** 2016-03-08
-- **Géneros:** [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción histórica](/tags/ficcion-historica/), [Antología](/tags/antologia/), [Club de lectura](/tags/club-de-lectura/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción histórica](/tags/ficcion-historica/), [Antología](/tags/antologia/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** Locus Award (2017), Premio Ignotus (2018), Premio Ignotus for Mejor Antología (2018)
 - **Nominaciones:** 本屋大賞 (2016), Goodreads Choice Award (2016), Readers' Favorite Fantasy (2016)
 - **Ficha en Goodreads:** [El zoo de papel y otros relatos](https://www.goodreads.com/book/show/34429410-el-zoo-de-papel-y-otros-relatos)

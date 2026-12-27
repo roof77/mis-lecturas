@@ -9,7 +9,7 @@ tags:
 - Lecturas
 - Libros
 - Terror
-- Novella
+- Novela breve
 - Ficción
 - Relatos
 - Thriller
@@ -47,7 +47,7 @@ Lo que nadie sabe es que Phil es un prisionero, y que hasta hace unas semanas y 
 - **Idioma:** Spanish
 - **ISBN:** 8412621794 / 9788412621792
 - **Publicación original:** 2015-11-13
-- **Géneros:** [Terror](/tags/terror/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/), [Fantasía](/tags/fantasia/)
+- **Géneros:** [Terror](/tags/terror/), [Novela breve](/tags/novela-breve/), [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Caramelo ácido](https://www.goodreads.com/book/show/194947181-caramelo-cido)
 
 ## Mi lectura

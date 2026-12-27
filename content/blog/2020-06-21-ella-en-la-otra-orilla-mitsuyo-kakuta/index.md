@@ -15,7 +15,7 @@ tags:
 - Novela
 - Literatura asiática
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Literatura
 - Siglo XXI
 toc: false
@@ -50,7 +50,7 @@ Una novela rica en sensibilidad y en análisis psicológicos sobre la dificultad
 - **Idioma:** Spanish
 - **ISBN:** 8481097365 / 9788481097368
 - **Publicación original:** 2004-11-09
-- **Géneros:** [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción](/tags/ficcion/), [Ásia](/tags/asia/), [Novela](/tags/novela/), [Literatura asiática](/tags/literatura-asiatica/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Siglo XXI](/tags/siglo-xxi/)
+- **Géneros:** [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Ficción](/tags/ficcion/), [Ásia](/tags/asia/), [Novela](/tags/novela/), [Literatura asiática](/tags/literatura-asiatica/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Siglo XXI](/tags/siglo-xxi/)
 - **Lugares:** Japan
 - **Premios ganados:** Naoki Prize 直木三十五賞 (2004)
 - **Nominaciones:** 本屋大賞 (2005)

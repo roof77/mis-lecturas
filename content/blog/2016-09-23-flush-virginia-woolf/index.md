@@ -17,7 +17,7 @@ tags:
 - Literatura
 - Literatura británica
 - Histórico
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 208
 autores:
@@ -45,7 +45,7 @@ Flush es un cocker spaniel de orejas largas, cola ancha y unos «ojos atónitos 
 - **Idioma:** Spanish
 - **ISBN:** 9788423342761
 - **Publicación original:** 1933-10-01
-- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Animales](/tags/animales/), [Ficción histórica](/tags/ficcion-historica/), [Perros](/tags/perros/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Literatura británica](/tags/literatura-britanica/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Animales](/tags/animales/), [Ficción histórica](/tags/ficcion-historica/), [Perros](/tags/perros/), [Siglo XX](/tags/siglo-xx/), [Literatura](/tags/literatura/), [Literatura británica](/tags/literatura-britanica/), [Histórico](/tags/historico/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Personajes:** Robert Browning, Flush, Miss Mitford, Elizabeth Barrett Browning
 - **Lugares:** England
 - **Ficha en Goodreads:** [Flush](https://www.goodreads.com/book/show/13502476-flush)

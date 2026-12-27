@@ -17,7 +17,6 @@ tags:
 - Club de lectura
 - Fantasía
 - Ficción especulativa
-- Ciencia Ficción
 toc: false
 id: 164
 autores:
@@ -45,7 +44,7 @@ La capacidad reproductiva de la humanidad ha desaparecido súbitamente. Theo Far
 - **Idioma:** Spanish
 - **ISBN:** 849658190X / 9788496581906
 - **Publicación original:** 1992
-- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Postapocalíptico](/tags/postapocaliptico/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Postapocalíptico](/tags/postapocaliptico/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Theo Faron, Xan Lyppiatt
 - **Lugares:** England
 - **Ficha en Goodreads:** [Hijos de hombres](https://www.goodreads.com/book/show/8510514-hijos-de-hombres)

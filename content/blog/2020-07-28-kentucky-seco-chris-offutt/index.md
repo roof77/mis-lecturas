@@ -15,7 +15,7 @@ tags:
 - Sureño
 - Literatura
 - Ficción histórica
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 438
 autores:
@@ -47,7 +47,7 @@ Chris Offutt debutó en 1992 con esta colección de relatos con la que quiso «b
 - **Idioma:** Spanish
 - **ISBN:** 8494850121 / 9788494850127
 - **Publicación original:** 1992-10-27
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Gótico sureño](/tags/gotico-sureno/), [EEUU](/tags/eeuu/), [Sureño](/tags/sureno/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Gótico sureño](/tags/gotico-sureno/), [EEUU](/tags/eeuu/), [Sureño](/tags/sureno/), [Literatura](/tags/literatura/), [Ficción histórica](/tags/ficcion-historica/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [Kentucky seco](https://www.goodreads.com/book/show/45155250-kentucky-seco)
 
 ## Mi lectura

@@ -16,7 +16,7 @@ tags:
 - Relatos
 - Fantasía urbana
 - Thriller
-- Novella
+- Novela breve
 toc: false
 id: 526
 autores:
@@ -54,7 +54,7 @@ Incluye Legion (ya publicado por Fantascy en 2014), Legión: A flor de piel, nun
 - **Idioma:** Spanish
 - **ISBN:** 8417347321 / 9788417347321
 - **Publicación original:** 2018-09-18
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Relatos](/tags/relatos/), [Fantasía urbana](/tags/fantasia-urbana/), [Thriller](/tags/thriller/), [Novella](/tags/novella/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Adultos](/tags/adultos/), [Relatos](/tags/relatos/), [Fantasía urbana](/tags/fantasia-urbana/), [Thriller](/tags/thriller/), [Novela breve](/tags/novela-breve/)
 - **Ficha en Goodreads:** [Legión: Las múltiples vidas de Stephen Leeds](https://www.goodreads.com/book/show/51098395-legi-n)
 
 ## Mi lectura

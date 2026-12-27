@@ -12,7 +12,7 @@ tags:
 - Novela
 - Humor
 - Literatura escandinava
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Clásico
 - Amistad
@@ -45,7 +45,7 @@ Tras la muerte de su madre, Elling es internado en una institución psiquiátric
 - **Idioma:** Spanish
 - **ISBN:** 8415717903 / 9788415717904
 - **Publicación original:** 1995
-- **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Humor](/tags/humor/), [Literatura escandinava](/tags/literatura-escandinava/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Clásico](/tags/clasico/), [Amistad](/tags/amistad/), [Drama](/tags/drama/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Humor](/tags/humor/), [Literatura escandinava](/tags/literatura-escandinava/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Clásico](/tags/clasico/), [Amistad](/tags/amistad/), [Drama](/tags/drama/)
 - **Premios ganados:** Brageprisen (1995)
 - **Ficha en Goodreads:** [Elling. El baile de los pajaritos](https://www.goodreads.com/book/show/22023611-elling-el-baile-de-los-pajaritos)
 

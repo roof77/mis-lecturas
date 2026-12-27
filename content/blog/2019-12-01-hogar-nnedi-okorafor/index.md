@@ -11,9 +11,8 @@ tags:
 - Ciencia ficción
 - Ficción
 - Fantasía
-- Novella
+- Novela breve
 - Jovenes adultos
-- Ciencia Ficción
 - África
 - Extraterrestres
 - Ficción especulativa
@@ -55,7 +54,7 @@ En esta segunda entrega, podemos ver cómo Binti debe enfrentarse a familia y am
 - **Idioma:** Spanish
 - **ISBN:** 8494795848 / 9788494795848
 - **Publicación original:** 2017-01-31
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Novella](/tags/novella/), [Jovenes adultos](/tags/jovenes-adultos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [África](/tags/africa/), [Extraterrestres](/tags/extraterrestres/), [Ficción especulativa](/tags/ficcion-especulativa/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Novela breve](/tags/novela-breve/), [Jovenes adultos](/tags/jovenes-adultos/), [África](/tags/africa/), [Extraterrestres](/tags/extraterrestres/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Nominaciones:** Locus Award (2018), Goodreads Choice Award (2017), Nommo Award (2018), Readers' Favorite Science Fiction (2017)
 - **Ficha en Goodreads:** [Hogar](https://www.goodreads.com/book/show/42036106-hogar)
 

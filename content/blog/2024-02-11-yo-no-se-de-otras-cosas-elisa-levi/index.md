@@ -9,13 +9,13 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - España
 - Literatura hispana
 - Contemporaneo
 - Distopía
-- Novella
+- Novela breve
 - Drama
 toc: false
 id: 617
@@ -50,7 +50,7 @@ Yo no sé de otras cosas es la historia de alguien que quiere conocerlo todo, vi
 - **Idioma:** Spanish
 - **ISBN:** 8499988857 / 9788499988856
 - **Publicación original:** 2021-09-22
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Contemporaneo](/tags/contemporaneo/), [Distopía](/tags/distopia/), [Novella](/tags/novella/), [Drama](/tags/drama/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Contemporaneo](/tags/contemporaneo/), [Distopía](/tags/distopia/), [Novela breve](/tags/novela-breve/), [Drama](/tags/drama/)
 - **Ficha en Goodreads:** [Yo no sé de otras cosas](https://www.goodreads.com/book/show/58957605-yo-no-s-de-otras-cosas)
 
 ## Mi lectura

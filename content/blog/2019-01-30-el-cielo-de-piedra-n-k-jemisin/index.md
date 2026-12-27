@@ -12,7 +12,6 @@ tags:
 - Ficción
 - Ciencia ficción
 - Distopía
-- Ciencia Ficción
 - Adultos
 - Postapocalíptico
 - Mágia
@@ -51,7 +50,7 @@ N.  K.  Jemisin  ha  ganado  los  premios  Hugo  2016,  2017 y 2018 a la mejor n
 - **Idioma:** Spanish
 - **ISBN:** 8417347305 / 9788417347307
 - **Publicación original:** 2017-08-15
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/), [Postapocalíptico](/tags/postapocaliptico/), [Mágia](/tags/magia/), [Ficción especulativa](/tags/ficcion-especulativa/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Adultos](/tags/adultos/), [Postapocalíptico](/tags/postapocaliptico/), [Mágia](/tags/magia/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Essun, Nassun, Hoa, Schaffa, Ykka, Tonkee, Lerner
 - **Premios ganados:** Hugo Award (2018), Nebula Award (2017), Locus Award (2018), Tähtivaeltaja Award (2023)
 - **Nominaciones:** Grand Prix de l'Imaginaire (2019), Goodreads Choice Award (2017), BookNest Award (2017), Readers' Favorite Fantasy (2017)

@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Deportes
 - Club de lectura
 - Novela
@@ -48,7 +48,7 @@ Intensa, divertida e inusualmente original, Golpe de luz esboza un retrato del d
 - **Idioma:** Spanish
 - **ISBN:** 8410249693 / 9788410249691
 - **Publicación original:** 2024-03-12
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Deportes](/tags/deportes/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Jovenes adultos](/tags/jovenes-adultos/), [Adultos](/tags/adultos/), [EEUU](/tags/eeuu/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Deportes](/tags/deportes/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Jovenes adultos](/tags/jovenes-adultos/), [Adultos](/tags/adultos/), [EEUU](/tags/eeuu/)
 - **Lugares:** Nevada (United States), Reno, Nevada (United States)
 - **Nominaciones:** Booker Prize (2024), Pulitzer Prize (2025), Los Angeles Times Book Prize (2024), Gordon Burn Prize (2025), The Rooster -- The Morning News Tournament of Books (2025), The Center for Fiction First Novel Prize (2024), Dublin Literary Award (2025), She Reads Best of Award (2024), Libby Award (2025), Joyce Carol Oates Prize (2025)
 - **Ficha en Goodreads:** [Golpe de luz](https://www.goodreads.com/book/show/239290768-golpe-de-luz)

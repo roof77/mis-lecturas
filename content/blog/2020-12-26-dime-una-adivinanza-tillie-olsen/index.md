@@ -15,7 +15,7 @@ tags:
 - Feminismo
 - Mujeres
 - EEUU
-- Ficción Literaria
+- Ficción literaria
 - Siglo XX
 toc: false
 id: 448
@@ -48,7 +48,7 @@ Dime una adivinanza está considerado, con justicia, un verdadero clásico de la
 - **Idioma:** Spanish
 - **ISBN:** 8412145763 / 9788412145762
 - **Publicación original:** 1961
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Feminismo](/tags/feminismo/), [Mujeres](/tags/mujeres/), [EEUU](/tags/eeuu/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Feminismo](/tags/feminismo/), [Mujeres](/tags/mujeres/), [EEUU](/tags/eeuu/), [Ficción literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/)
 - **Ficha en Goodreads:** [Dime una adivinanza](https://www.goodreads.com/book/show/53361948-dime-una-adivinanza)
 
 ## Mi lectura

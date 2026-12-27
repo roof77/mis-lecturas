@@ -14,7 +14,7 @@ tags:
 - Clásico
 - Thriller
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Adultos
 toc: false
@@ -46,7 +46,7 @@ Cinco estudiantes universitarios, fascinados por un profesor carismático y esno
 - **Idioma:** Spanish
 - **ISBN:** 8401327946 / 9788401327940
 - **Publicación original:** 1992-09-16
-- **Géneros:** [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Misterio](/tags/misterio/), [Clásico](/tags/clasico/), [Thriller](/tags/thriller/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Dark Academia](/tags/dark-academia/), [Misterio](/tags/misterio/), [Clásico](/tags/clasico/), [Thriller](/tags/thriller/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/)
 - **Personajes:** Richard Papen, Camilla Macaulay, Julian Morrow, Charles Macaulay, Henry Winter, Edmund Corcoran, Francis Abernathy
 - **Lugares:** Hampden College, Vermont (United States), Vermont (United States), The United States of America, New England (United States)
 - **Premios ganados:** Mekka-prijs (1994), Prix des libraires du Québec (1994)

@@ -11,7 +11,7 @@ tags:
 - Relatos
 - Ficción
 - Humor
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Literatura
 - EEUU
@@ -46,7 +46,7 @@ nota: '3'
 - **Idioma:** Spanish
 - **ISBN:** 8494255215 / 9788494255212
 - **Publicación original:** 2000-05-08
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Sátira](/tags/satira/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Sátira](/tags/satira/), [Club de lectura](/tags/club-de-lectura/)
 - **Ficha en Goodreads:** [Pastoralia](https://www.goodreads.com/book/show/22594577-pastoralia)
 
 ## Mi lectura

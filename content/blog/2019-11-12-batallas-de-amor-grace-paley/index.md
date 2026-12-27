@@ -13,7 +13,7 @@ tags:
 - Literatura
 - EEUU
 - Clásico
-- Ficción Literaria
+- Ficción literaria
 - Siglo XX
 - Mujeres
 - Judaismo
@@ -44,7 +44,7 @@ Grace Paley (Nueva York, 1922 - Vermont, 2007) vivió entre dos culturas: la de 
 - **Idioma:** Spanish
 - **ISBN:** 8433930036 / 9788433930033
 - **Publicación original:** 1959
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Clásico](/tags/clasico/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/), [Mujeres](/tags/mujeres/), [Judaismo](/tags/judaismo/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Literatura](/tags/literatura/), [EEUU](/tags/eeuu/), [Clásico](/tags/clasico/), [Ficción literaria](/tags/ficcion-literaria/), [Siglo XX](/tags/siglo-xx/), [Mujeres](/tags/mujeres/), [Judaismo](/tags/judaismo/)
 - **Ficha en Goodreads:** [Batallas de amor](https://www.goodreads.com/book/show/33833677-batallas-de-amor)
 
 ## Mi lectura

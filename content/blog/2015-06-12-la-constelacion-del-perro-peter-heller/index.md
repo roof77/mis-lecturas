@@ -15,7 +15,7 @@ tags:
 - Club de lectura
 - Apocalipsis
 - Supervivencia
-- Ficción Literaria
+- Ficción literaria
 - Aventuras
 toc: false
 id: 115
@@ -46,7 +46,7 @@ Tras la pandemia que casi aniquila a toda la humanidad, Hig sobrevive en un hang
 - **Formato:** Hardcover, 311 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2012-08-07
-- **Géneros:** [Ficción](/tags/ficcion/), [Postapocalíptico](/tags/postapocaliptico/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Apocalipsis](/tags/apocalipsis/), [Supervivencia](/tags/supervivencia/), [Ficción Literaria](/tags/ficcion-literaria/), [Aventuras](/tags/aventuras/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Postapocalíptico](/tags/postapocaliptico/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Apocalipsis](/tags/apocalipsis/), [Supervivencia](/tags/supervivencia/), [Ficción literaria](/tags/ficcion-literaria/), [Aventuras](/tags/aventuras/)
 - **Lugares:** Colorado (United States)
 - **Premios ganados:** Prix Une autre Terre (2014)
 - **Nominaciones:** Arthur C. Clarke Award (2013), Andrew Carnegie Medal (2013), Goodreads Choice Award (2012), The Center for Fiction First Novel Prize (2012), Readers' Favorite Fiction (2012)

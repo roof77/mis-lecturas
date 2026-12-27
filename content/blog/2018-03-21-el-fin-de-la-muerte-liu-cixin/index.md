@@ -12,10 +12,9 @@ tags:
 - Ficción
 - China
 - Fantasía
-- Ciencia Ficción
 - Espacio
 - Extraterrestres
-- Space Opera
+- Space opera
 - Ficción especulativa
 toc: false
 id: 300
@@ -53,7 +52,7 @@ Cixin Liu es el escritor de ciencia ficción más relevante de China, capaz de l
 - **Idioma:** Spanish
 - **ISBN:** 8417347011 / 9788417347017
 - **Publicación original:** 2010-11-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [China](/tags/china/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Espacio](/tags/espacio/), [Extraterrestres](/tags/extraterrestres/), [Space Opera](/tags/space-opera/), [Ficción especulativa](/tags/ficcion-especulativa/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [China](/tags/china/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Extraterrestres](/tags/extraterrestres/), [Space opera](/tags/space-opera/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Manuel Rey Diaz, Zhang Beihai, Secretary General Say, Luo Ji, Ye Wenjie, Yang Dong, Ding Yi
 - **Lugares:** China, Istanbul (Turkey), Beijing (China), New York City, New York (United States), Australia
 - **Premios ganados:** Locus Award (2017)

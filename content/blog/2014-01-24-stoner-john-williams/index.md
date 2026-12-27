@@ -12,7 +12,7 @@ tags:
 - Clásico
 - Ficción histórica
 - Literatura
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Club de lectura
 - EEUU
@@ -45,7 +45,7 @@ William Stoner, hijo único de un matrimonio de granjeros que sobrevive en la pe
 - **Idioma:** Spanish
 - **ISBN:** 841570061X / 9788415700616
 - **Publicación original:** 1965-04-23
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [EEUU](/tags/eeuu/)
 - **Personajes:** William Stoner, Edith Stoner, Grace Stoner, Gordon Finch, David Masters, Hollis Lomax, Katherine Driscoll
 - **Lugares:** Missouri (United States), Columbia, Missouri (United States), The United States of America
 - **Premios ganados:** Waterstones Book of the Year (2013), Βραβείο Βιβλίου Public (2018), Blogistanian Globalia (2015)

@@ -12,7 +12,7 @@ tags:
 - Fantasía
 - Ficción histórica
 - Ficción
-- Novella
+- Novela breve
 - Histórico
 - Adultos
 - Ciencia ficción
@@ -46,7 +46,7 @@ Una fantasía histórica oscura y de lo más sonada con un final apoteósico que
 - **Idioma:** Spanish
 - **ISBN:** 8412324358 / 9788412324358
 - **Publicación original:** 2020-10-13
-- **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Novela breve](/tags/novela-breve/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** Georgia (United States), Macon, Georgia (United States), The United States of America
 - **Premios ganados:** Nebula Award (2020), Locus Award (2021), Prix Julia Verlanger (2022), British Fantasy Award (2021)
 - **Nominaciones:** Hugo Award (2021), World Fantasy Award (2021), Shirley Jackson Award (2020), Hurston/Wright Legacy Award (2021), Goodreads Choice Award (2020), Ignyte Award (2021), RUSA CODES Reading List (2021), Readers' Favorite Horror (2020)

@@ -12,7 +12,6 @@ tags:
 - Ficción
 - Ciencia ficción
 - Distopía
-- Ciencia Ficción
 - Adultos
 - Postapocalíptico
 - Mágia
@@ -49,7 +48,7 @@ Toda era tiene que llegar a su fin. Ha dado comienzo una estación de desenlaces
 - **Idioma:** Spanish
 - **ISBN:** 9788466662673
 - **Publicación original:** 2016-08-16
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/), [Postapocalíptico](/tags/postapocaliptico/), [Mágia](/tags/magia/), [Ficción especulativa](/tags/ficcion-especulativa/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Adultos](/tags/adultos/), [Postapocalíptico](/tags/postapocaliptico/), [Mágia](/tags/magia/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Alabaster, Essun, Hoa, Nassun, Schaffa, Ykka
 - **Premios ganados:** Hugo Award (2017)
 - **Nominaciones:** Nebula Award (2016), Locus Award (2017), World Fantasy Award (2017), James Tiptree Jr. Award (2016), Goodreads Choice Award (2016), Readers' Favorite Fantasy (2016)

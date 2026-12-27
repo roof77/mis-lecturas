@@ -15,7 +15,7 @@ tags:
 - Contemporaneo
 - Mujeres
 - Novela
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 686
 autores:
@@ -49,7 +49,7 @@ Sara Mesa vuelve a confrontar al lector con los límites de su propia moral en u
 - **Idioma:** Spanish
 - **ISBN:** 8433941712 / 9788433941718
 - **Publicación original:** 2020-09-02
-- **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Drama](/tags/drama/), [Contemporaneo](/tags/contemporaneo/), [Mujeres](/tags/mujeres/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Drama](/tags/drama/), [Contemporaneo](/tags/contemporaneo/), [Mujeres](/tags/mujeres/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [Un amor](https://www.goodreads.com/book/show/55170929-un-amor)
 
 ## Mi lectura

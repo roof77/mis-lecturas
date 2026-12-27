@@ -13,7 +13,7 @@ tags:
 - India
 - Club de lectura
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Literatura
 - Literatura india
 - Ásia
@@ -49,7 +49,7 @@ Así pues, en estas páginas soberbias, Jhumpa Lahiri plasma un complejo tapiz d
 - **Idioma:** Spanish
 - **ISBN:** 849838723X / 9788498387230
 - **Publicación original:** 1999-06-01
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [India](/tags/india/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Literatura india](/tags/literatura-india/), [Ásia](/tags/asia/), [Colegio](/tags/colegio/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [India](/tags/india/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Literatura india](/tags/literatura-india/), [Ásia](/tags/asia/), [Colegio](/tags/colegio/)
 - **Personajes:** Dev Connolly, Elliot, Miranda, Shobha, Lilia, Shukumar, Mr. Pirzada, Mr. Das, Mrs. Das, Mr. Kapasi
 - **Lugares:** Boston, Massachusetts (United States), Kolkata (India), Odisha (India), Connecticut (United States)
 - **Premios ganados:** Pulitzer Prize (2000), Puddly Award (2001), PEN/Hemingway Award for Debut Novel (2000)

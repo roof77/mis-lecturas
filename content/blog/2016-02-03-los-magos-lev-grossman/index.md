@@ -14,7 +14,7 @@ tags:
 - Fantasía urbana
 - Jovenes adultos
 - Adultos
-- Ciencia Ficción
+- Ciencia ficción
 - Club de lectura
 - Dark Academia
 toc: false
@@ -47,7 +47,7 @@ Psicológicamente penetrante y extraordinariamente absorbente. Los magos transit
 - **Idioma:** Spanish
 - **ISBN:** 8498724007 / 9788498724004
 - **Publicación original:** 2009-08-11
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Mágia](/tags/magia/), [Fantasía urbana](/tags/fantasia-urbana/), [Jovenes adultos](/tags/jovenes-adultos/), [Adultos](/tags/adultos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Dark Academia](/tags/dark-academia/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Mágia](/tags/magia/), [Fantasía urbana](/tags/fantasia-urbana/), [Jovenes adultos](/tags/jovenes-adultos/), [Adultos](/tags/adultos/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Dark Academia](/tags/dark-academia/)
 - **Personajes:** Quentin Coldwater, Martin Chatwin, Jane Chatwin, Alice Quinn, Eliot Waugh, Janet Pluchinsky, Josh Hoberman, Julia Wicker, Penny (William), James (The Magicians)
 - **Lugares:** New York (State) (United States), Brakebills College for Magical Pedagogy (United States), Brooklyn, New York City, New York (United States), Antarctica
 - **Premios ganados:** ALA Alex Award (2010)

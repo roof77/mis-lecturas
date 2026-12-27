@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Romance
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Irlanda
 - Adultos
@@ -50,7 +50,7 @@ Alice, Felix, Eileen y Simon todavía son jóvenes, pero pronto dejarán de serl
 - **Idioma:** Spanish
 - **ISBN:** 8439739230 / 9788439739234
 - **Publicación original:** 2021-09-07
-- **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Adultos](/tags/adultos/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Adultos](/tags/adultos/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Novela](/tags/novela/)
 - **Lugares:** Ireland, Rome (Italy), Dublin (Ireland), Italy
 - **Premios ganados:** Goodreads Choice Award (2021), Irish Book Awards (2021)
 - **Nominaciones:** British Book Award (2022), Europese Literatuurprijs (2022), Writers' Prize (2022), Readers' Favorite Fiction (2021)

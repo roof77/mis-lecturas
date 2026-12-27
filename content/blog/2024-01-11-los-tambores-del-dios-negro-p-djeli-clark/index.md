@@ -10,7 +10,7 @@ tags:
 - Libros
 - Fantasía
 - Steampunk
-- Novella
+- Novela breve
 - Ciencia ficción
 - Ficción
 - Ficción histórica
@@ -50,7 +50,7 @@ P. Djèlí Clark es un autor multipremiado y una de las más grandes voces de la
 - **Formato:** Paperback, 132 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2018-08-21
-- **Géneros:** [Fantasía](/tags/fantasia/), [Steampunk](/tags/steampunk/), [Novella](/tags/novella/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ucronía](/tags/ucronia/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Steampunk](/tags/steampunk/), [Novela breve](/tags/novela-breve/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ucronía](/tags/ucronia/), [Histórico](/tags/historico/), [Adultos](/tags/adultos/)
 - **Lugares:** New Orleans, Louisiana (United States), Louisiana (United States)
 - **Premios ganados:** ALA Alex Award (2019), Neffy Award (2019)
 - **Nominaciones:** Hugo Award (2019), Nebula Award (2018), Locus Award (2019), World Fantasy Award (2019)

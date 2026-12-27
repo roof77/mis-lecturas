@@ -15,7 +15,7 @@ tags:
 - Ficción histórica
 - EEUU
 - Siglo XX
-- Ficción Literaria
+- Ficción literaria
 - Novela
 toc: false
 id: 668
@@ -51,7 +51,7 @@ El chico de la trompeta, considerada por muchos críticos la primera novela sobr
 - **Idioma:** Spanish
 - **ISBN:** 8494090321 / 9788494090325
 - **Publicación original:** 1938
-- **Géneros:** [Ficción](/tags/ficcion/), [Música](/tags/musica/), [Clásico](/tags/clasico/), [Jazz](/tags/jazz/), [Ficción histórica](/tags/ficcion-historica/), [EEUU](/tags/eeuu/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Música](/tags/musica/), [Clásico](/tags/clasico/), [Jazz](/tags/jazz/), [Ficción histórica](/tags/ficcion-historica/), [EEUU](/tags/eeuu/), [Siglo XX](/tags/siglo-xx/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [El chico de la trompeta](https://www.goodreads.com/book/show/18663334-el-chico-de-la-trompeta)
 
 ## Mi lectura

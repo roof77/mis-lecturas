@@ -16,7 +16,6 @@ tags:
 - Ficción histórica
 - Fantasía
 - Club de lectura
-- Ciencia Ficción
 toc: false
 id: 97
 autores:
@@ -52,7 +51,7 @@ La trama gira alrededor de tres cuestiones que se tocan por momentos: el comerci
 - **Idioma:** Spanish
 - **ISBN:** 8445075616 / 9788445075616
 - **Publicación original:** 1962-10-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Distopía](/tags/distopia/), [Ucronía](/tags/ucronia/), [Ficción histórica](/tags/ficcion-historica/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Distopía](/tags/distopia/), [Ucronía](/tags/ucronia/), [Ficción histórica](/tags/ficcion-historica/), [Fantasía](/tags/fantasia/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Nobusuke Tagomi, Rudolf Wegener, Frank Frink, Juliana Frink, Robert Childan, Paul Kasoura, Betty Kasoura, Ed McCarthy, Hawthorne Abendsen, Joe Cinnadella
 - **Lugares:** San Francisco, California (United States), California (United States)
 - **Premios ganados:** Hugo Award (1963), Tähtivaeltaja Award (1993)

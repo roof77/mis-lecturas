@@ -14,7 +14,7 @@ tags:
 - Club de lectura
 - Clásico
 - Feminismo
-- Ficción Literaria
+- Ficción literaria
 - Fantasía
 - Adultos
 toc: false
@@ -46,7 +46,7 @@ Jacqueline Harpman (1929-2012) fue una novelista y psicoanalista belga de origen
 - **Idioma:** Spanish
 - **ISBN:** 8413620767 / 9788413620763
 - **Publicación original:** 1995
-- **Géneros:** [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Clásico](/tags/clasico/), [Feminismo](/tags/feminismo/), [Ficción Literaria](/tags/ficcion-literaria/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Clásico](/tags/clasico/), [Feminismo](/tags/feminismo/), [Ficción literaria](/tags/ficcion-literaria/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Yo que nunca supe de los hombres](https://www.goodreads.com/book/show/57310370-yo-que-nunca-supe-de-los-hombres)
 
 ## Mi lectura

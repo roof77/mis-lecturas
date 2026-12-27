@@ -16,7 +16,7 @@ tags:
 - Ciencia ficción
 - Adultos
 - Lesbianismo
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 693
 autores:
@@ -46,7 +46,7 @@ Narrado a través de las anotaciones dispersas del diario en el que la protagoni
 - **Idioma:** Spanish
 - **ISBN:** 9878266966 / 9789878266961
 - **Publicación original:** 2023-09-01
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ciencia ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/), [Lesbianismo](/tags/lesbianismo/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ciencia ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/), [Lesbianismo](/tags/lesbianismo/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Nominaciones:** Andrew Carnegie Medal (2026)
 - **Ficha en Goodreads:** [Las indignas](https://www.goodreads.com/book/show/198386595-las-indignas)
 

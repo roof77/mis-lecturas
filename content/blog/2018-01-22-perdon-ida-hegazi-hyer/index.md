@@ -12,7 +12,7 @@ tags:
 - Contemporaneo
 - Romance
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Amor
 - Literatura escandinava
 toc: false
@@ -44,7 +44,7 @@ PREMIO DE LITERATURA DE LA UNIÓN EUROPEA 2015Perdón es una intensa novela sobr
 - **Idioma:** Spanish
 - **ISBN:** 8416830428 / 9788416830428
 - **Publicación original:** 2014
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Amor](/tags/amor/), [Literatura escandinava](/tags/literatura-escandinava/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Amor](/tags/amor/), [Literatura escandinava](/tags/literatura-escandinava/)
 - **Ficha en Goodreads:** [Perdón](https://www.goodreads.com/book/show/36110334-perd-n)
 
 ## Mi lectura

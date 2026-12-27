@@ -14,7 +14,7 @@ tags:
 - Realismo mágico
 - Fantasía
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Literatura hispana
 - Colección de relatos
 - Adultos
@@ -45,7 +45,7 @@ Una niña desentierra en el jardín unos huesos que resultan no ser de un animal
 - **Idioma:** Spanish
 - **ISBN:** 9500432129 / 9789500432122
 - **Publicación original:** 2009
-- **Géneros:** [Relatos](/tags/relatos/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Fantasía](/tags/fantasia/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Colección de relatos](/tags/coleccion-de-relatos/), [Adultos](/tags/adultos/)
+- **Géneros:** [Relatos](/tags/relatos/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Fantasía](/tags/fantasia/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Colección de relatos](/tags/coleccion-de-relatos/), [Adultos](/tags/adultos/)
 - **Nominaciones:** Los Angeles Times Book Prize (2021), Kirkus Prize (2021), International Booker Prize (2021), Ladies of Horror Fiction Award (2021)
 - **Ficha en Goodreads:** [Los peligros de fumar en la cama](https://www.goodreads.com/book/show/13121960-los-peligros-de-fumar-en-la-cama)
 

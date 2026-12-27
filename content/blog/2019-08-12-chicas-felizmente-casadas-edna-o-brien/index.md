@@ -14,7 +14,7 @@ tags:
 - Clásico
 - Novela
 - Mujeres
-- Ficción Literaria
+- Ficción literaria
 - Amistad
 - Siglo XX
 - Clásicos modernos
@@ -48,7 +48,7 @@ A mitad de los años cincuenta del siglo pasado, Kate y Baba, dos amigas tan dis
 - **Idioma:** Spanish
 - **ISBN:** 8415217854 / 9788415217855
 - **Publicación original:** 1964
-- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Mujeres](/tags/mujeres/), [Ficción Literaria](/tags/ficcion-literaria/), [Amistad](/tags/amistad/), [Siglo XX](/tags/siglo-xx/), [Clásicos modernos](/tags/clasicos-modernos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Mujeres](/tags/mujeres/), [Ficción literaria](/tags/ficcion-literaria/), [Amistad](/tags/amistad/), [Siglo XX](/tags/siglo-xx/), [Clásicos modernos](/tags/clasicos-modernos/)
 - **Ficha en Goodreads:** [Chicas felizmente casadas](https://www.goodreads.com/book/show/25057930-chicas-felizmente-casadas)
 
 ## Mi lectura

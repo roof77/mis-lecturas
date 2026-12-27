@@ -13,7 +13,7 @@ tags:
 - Terror
 - Contemporaneo
 - Feminismo
-- Ficción Literaria
+- Ficción literaria
 - Colección de relatos
 - Adultos
 - Club de lectura
@@ -52,7 +52,7 @@ Un libro cautivador sobre los roles de género, los misterios del deseo y el des
 - **Idioma:** Spanish
 - **ISBN:** 8433940341 / 9788433940346
 - **Publicación original:** 2019-01-15
-- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Feminismo](/tags/feminismo/), [Ficción Literaria](/tags/ficcion-literaria/), [Colección de relatos](/tags/coleccion-de-relatos/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Contemporaneo](/tags/contemporaneo/), [Feminismo](/tags/feminismo/), [Ficción literaria](/tags/ficcion-literaria/), [Colección de relatos](/tags/coleccion-de-relatos/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/)
 - **Ficha en Goodreads:** [Lo estás deseando](https://www.goodreads.com/book/show/45479294-lo-est-s-deseando)
 
 ## Mi lectura

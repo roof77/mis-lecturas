@@ -14,7 +14,6 @@ tags:
 - Clásico
 - Fantasía
 - Terror
-- Ciencia Ficción
 - Antología
 - Literatura
 toc: false
@@ -47,7 +46,7 @@ En esta colección de historias entrelazadas, el narrador anónimo conoce a El H
 - **Idioma:** Spanish
 - **ISBN:** 8445073990 / 9788445073995
 - **Publicación original:** 1951-02-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Antología](/tags/antologia/), [Literatura](/tags/literatura/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Antología](/tags/antologia/), [Literatura](/tags/literatura/)
 - **Nominaciones:** International Fantasy Award (1952), Audie Award (2026), Analog Award (1952)
 - **Ficha en Goodreads:** [El hombre ilustrado](https://www.goodreads.com/book/show/1053630.El_hombre_ilustrado)
 

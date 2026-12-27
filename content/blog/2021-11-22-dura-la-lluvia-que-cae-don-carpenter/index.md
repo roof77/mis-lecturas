@@ -13,7 +13,7 @@ tags:
 - Crimen
 - Noir
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Literatura
 - Misterio
 - EEUU
@@ -45,7 +45,7 @@ Dura la lluvia que cae es una novela de crimen, castigo y la búsqueda de una re
 - **Idioma:** Spanish
 - **ISBN:** 8415355165 / 9788415355168
 - **Publicación original:** 1966
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Crimen](/tags/crimen/), [Noir](/tags/noir/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Misterio](/tags/misterio/), [EEUU](/tags/eeuu/), [Siglo XX](/tags/siglo-xx/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Crimen](/tags/crimen/), [Noir](/tags/noir/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Misterio](/tags/misterio/), [EEUU](/tags/eeuu/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Jack Levitt, Billy Lancing
 - **Lugares:** Portland, Oregon (United States), California (United States)
 - **Ficha en Goodreads:** [Dura la lluvia que cae](https://www.goodreads.com/book/show/17258367-dura-la-lluvia-que-cae)

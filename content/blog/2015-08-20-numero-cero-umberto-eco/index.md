@@ -16,7 +16,7 @@ tags:
 - Ficción histórica
 - Novela
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 136
 autores:
@@ -52,7 +52,7 @@ Todo parece ir sobre ruedas hasta que un cadáver tendido en una callejuela de M
 - **Idioma:** Español
 - **ISBN:** 8426402372 / 9788426402370
 - **Publicación original:** 2015
-- **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Literatura italiana](/tags/literatura-italiana/), [Literatura](/tags/literatura/), [Italia](/tags/italia/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Literatura italiana](/tags/literatura-italiana/), [Literatura](/tags/literatura/), [Italia](/tags/italia/), [Ficción histórica](/tags/ficcion-historica/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Personajes:** Colonna, Maia Fresia, Romano Braggadocio
 - **Lugares:** Rome (Italy)
 - **Nominaciones:** Kirkus Prize (2016)

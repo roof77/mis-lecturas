@@ -11,7 +11,7 @@ tags:
 - Ficción
 - EEUU
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Literatura
 - Clásico
 - Siglo XX
@@ -43,7 +43,7 @@ Bienvenidos a Bullet Park, un universo en donde hasta sus habitantes más intach
 - **Idioma:** Spanish
 - **ISBN:** 9500427451 / 9789500427456
 - **Publicación original:** 1967
-- **Géneros:** [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Clásico](/tags/clasico/), [Siglo XX](/tags/siglo-xx/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Clásico](/tags/clasico/), [Siglo XX](/tags/siglo-xx/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Eliot Nailles, Tony Nailles
 - **Ficha en Goodreads:** [Bullet Park](https://www.goodreads.com/book/show/11889.Bullet_Park)
 

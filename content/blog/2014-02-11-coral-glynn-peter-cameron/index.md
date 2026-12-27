@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Ficción histórica
 - LGTBIQ+
-- Ficción Literaria
+- Ficción literaria
 - Literatura británica
 - Novela
 - Gay
@@ -47,7 +47,7 @@ En esta desolada historia de amor Cameron nos habla de la evolución de los sent
 - **Idioma:** Spanish
 - **ISBN:** 8415625529 / 9788415625520
 - **Publicación original:** 2012
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [LGTBIQ+](/tags/lgtbiq/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/), [Gay](/tags/gay/), [Ficción adulta](/tags/ficcion-adulta/), [EEUU](/tags/eeuu/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [LGTBIQ+](/tags/lgtbiq/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/), [Gay](/tags/gay/), [Ficción adulta](/tags/ficcion-adulta/), [EEUU](/tags/eeuu/)
 - **Ficha en Goodreads:** [Coral Glynn](https://www.goodreads.com/book/show/18461760-coral-glynn)
 
 ## Mi lectura

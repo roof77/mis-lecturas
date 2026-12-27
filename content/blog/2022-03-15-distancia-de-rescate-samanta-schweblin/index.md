@@ -11,8 +11,8 @@ tags:
 - Terror
 - Ficción
 - Realismo mágico
-- Ficción Literaria
-- Novella
+- Ficción literaria
+- Novela breve
 - Contemporaneo
 - Misterio
 - Literatura hispana
@@ -48,7 +48,7 @@ Samanta Schweblin ha escrito un relato extraordinario e hipnótico, urgente y pe
 - **Idioma:** Spanish
 - **ISBN:** 9788439729488
 - **Publicación original:** 2014-10-02
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/), [Novella](/tags/novella/), [Contemporaneo](/tags/contemporaneo/), [Misterio](/tags/misterio/), [Literatura hispana](/tags/literatura-hispana/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción literaria](/tags/ficcion-literaria/), [Novela breve](/tags/novela-breve/), [Contemporaneo](/tags/contemporaneo/), [Misterio](/tags/misterio/), [Literatura hispana](/tags/literatura-hispana/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** Shirley Jackson Award (2017), Tähtifantasia Award (2019), Premio Tigre Juan (2015), The Rooster -- The Morning News Tournament of Books (2018)
 - **Nominaciones:** Warwick Prize for Women in Translation (2017), International Booker Prize (2017)
 - **Ficha en Goodreads:** [Distancia de rescate](https://www.goodreads.com/book/show/23153581-distancia-de-rescate)

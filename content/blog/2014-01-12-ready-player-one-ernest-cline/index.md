@@ -15,7 +15,6 @@ tags:
 - Distopía
 - Club de lectura
 - Aventuras
-- Ciencia Ficción
 - Cyberpunk
 toc: false
 id: 3
@@ -49,7 +48,7 @@ But when Wade stumbles upon the first clue, he finds himself beset by players wi
 - **Idioma:** English
 - **ISBN:** 030788743X / 9780307887436
 - **Publicación original:** 2011-08-16
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasía](/tags/fantasia/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Cyberpunk](/tags/cyberpunk/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasía](/tags/fantasia/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Aventuras](/tags/aventuras/), [Cyberpunk](/tags/cyberpunk/)
 - **Personajes:** Wade Owen Watts, James Halliday, Ogden Morrow, Helen Harris, Samantha Cook, Nolan Sorrento, Akihide Karatsu, Toshiro Yoshiaki
 - **Lugares:** Columbus, Ohio (United States), The United States of America, Ohio (United States), OASIS
 - **Premios ganados:** Prometheus Award (2012), ALA Alex Award (2012), Mary Shelley Award for Outstanding Fictional Work (2016), Premi Ictineu (2017)

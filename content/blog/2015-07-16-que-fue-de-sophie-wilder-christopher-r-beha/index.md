@@ -12,7 +12,7 @@ tags:
 - Contemporaneo
 - Club de lectura
 - Misterio
-- Ficción Literaria
+- Ficción literaria
 - Literatura
 - Novela
 - Adultos
@@ -50,7 +50,7 @@ Publicada recientemente en EE. UU. con gran éxito de crítica, Qué fue de Soph
 - **Idioma:** Spanish
 - **ISBN:** 8415625758 / 9788415625759
 - **Publicación original:** 2012-05-29
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [Misterio](/tags/misterio/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Adultos](/tags/adultos/), [Religión](/tags/religion/), [EEUU](/tags/eeuu/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [Misterio](/tags/misterio/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Adultos](/tags/adultos/), [Religión](/tags/religion/), [EEUU](/tags/eeuu/)
 - **Ficha en Goodreads:** [Qué fue de Sophie Wilder](https://www.goodreads.com/book/show/22053587-qu-fue-de-sophie-wilder)
 
 ## Mi lectura

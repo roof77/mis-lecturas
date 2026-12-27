@@ -15,7 +15,6 @@ tags:
 - Fantasía
 - Cyberpunk
 - Postapocalíptico
-- Ciencia Ficción
 - Ficción especulativa
 - Club de lectura
 toc: false
@@ -52,7 +51,7 @@ Paolo Bacigalupi nos lleva al siglo XXII, un mundo donde el cambio climático ya
 - **Idioma:** Spanish
 - **ISBN:** 8401339405 / 9788401339400
 - **Publicación original:** 2009-09-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Steampunk](/tags/steampunk/), [Fantasía](/tags/fantasia/), [Cyberpunk](/tags/cyberpunk/), [Postapocalíptico](/tags/postapocaliptico/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Ficción especulativa](/tags/ficcion-especulativa/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Distopía](/tags/distopia/), [Steampunk](/tags/steampunk/), [Fantasía](/tags/fantasia/), [Cyberpunk](/tags/cyberpunk/), [Postapocalíptico](/tags/postapocaliptico/), [Ficción especulativa](/tags/ficcion-especulativa/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Anderson Lake, Emiko, Tan Hock Seng, Jaidee Rojjanasukchai, Kanya
 - **Lugares:** Bangkok (Thailand)
 - **Premios ganados:** Hugo Award (2010), Nebula Award (2009), Locus Award (2010), Kurd-Laßwitz-Preis (2012), John W. Campbell Memorial Award (2010), Compton Crook Award (2010), Grand Prix de l'Imaginaire (2013), Premio Ignotus (2012), Prix Bob Morane (2013), Cena Akademie SFFH (2011), Prix Une autre Terre (2013)

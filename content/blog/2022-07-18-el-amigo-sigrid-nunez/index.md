@@ -9,7 +9,7 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Animales
 - Club de lectura
@@ -48,7 +48,7 @@ El libro –galardonado con el National Book Award, instantáneo y sorpresivo é
 - **Idioma:** Spanish
 - **ISBN:** 8433980386 / 9788433980380
 - **Publicación original:** 2018-02-06
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Animales](/tags/animales/), [Club de lectura](/tags/club-de-lectura/), [Aflicción](/tags/afliccion/), [Novela](/tags/novela/), [Perros](/tags/perros/), [Literatura](/tags/literatura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Animales](/tags/animales/), [Club de lectura](/tags/club-de-lectura/), [Aflicción](/tags/afliccion/), [Novela](/tags/novela/), [Perros](/tags/perros/), [Literatura](/tags/literatura/)
 - **Premios ganados:** National Book Award (2018)
 - **Nominaciones:** Dublin Literary Award (2020)
 - **Ficha en Goodreads:** [El amigo](https://www.goodreads.com/book/show/45479295-el-amigo)

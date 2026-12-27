@@ -14,7 +14,7 @@ tags:
 - Japón
 - Literatura
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Filosofía
 - Literatura asiática
 toc: false
@@ -46,7 +46,7 @@ Indigno de ser humano se ha convertido, con el paso de los años, en una de las
 - **Formato:** Paperback, 171 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 1948
-- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Japón](/tags/japon/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Filosofía](/tags/filosofia/), [Literatura asiática](/tags/literatura-asiatica/)
+- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Japón](/tags/japon/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Filosofía](/tags/filosofia/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Personajes:** 大庭葉蔵 [Ōba Yōzō]
 - **Lugares:** Japan
 - **Premios ganados:** William F. Sibley Memorial Subvention Award

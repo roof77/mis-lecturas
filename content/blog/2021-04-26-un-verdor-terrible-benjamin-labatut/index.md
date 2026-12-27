@@ -15,7 +15,7 @@ tags:
 - Relatos
 - Ensayo
 - Física
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 toc: false
 id: 455
@@ -49,7 +49,7 @@ La literatura explora la ciencia, la ciencia se convierte en literatura. Benjam�
 - **Formato:** Paperback, 213 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2020
-- **Géneros:** [Ciencia](/tags/ciencia/), [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Filosofía](/tags/filosofia/), [Relatos](/tags/relatos/), [Ensayo](/tags/ensayo/), [Física](/tags/fisica/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ciencia](/tags/ciencia/), [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Filosofía](/tags/filosofia/), [Relatos](/tags/relatos/), [Ensayo](/tags/ensayo/), [Física](/tags/fisica/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** National Book Award Finalist (2021), Premio Municipal de Literatura de Santiago (2021)
 - **Nominaciones:** Los Angeles Times Book Prize (2021), International Booker Prize (2021), Metų verstinė knyga (2022)
 - **Ficha en Goodreads:** [Un verdor terrible](https://www.goodreads.com/book/show/55756916-un-verdor-terrible)

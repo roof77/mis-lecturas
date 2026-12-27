@@ -13,7 +13,6 @@ tags:
 - Ciencia ficción
 - Distopía
 - Adultos
-- Ciencia Ficción
 - Club de lectura
 - Alta fantasía
 - LGTBIQ+
@@ -59,7 +58,7 @@ El lugar es la Quietud, un continente acostumbrado a la catástrofe en el que la
 - **Idioma:** Spanish
 - **ISBN:** 9788466661690
 - **Publicación original:** 2015-08-04
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Adultos](/tags/adultos/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Alta fantasía](/tags/alta-fantasia/), [LGTBIQ+](/tags/lgtbiq/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Adultos](/tags/adultos/), [Club de lectura](/tags/club-de-lectura/), [Alta fantasía](/tags/alta-fantasia/), [LGTBIQ+](/tags/lgtbiq/)
 - **Personajes:** Essun, Nassun, Damaya, Syenite, Alabaster, Schaffa, Jija
 - **Premios ganados:** Hugo Award (2016)
 - **Nominaciones:** Nebula Award (2015), Locus Award (2016), World Fantasy Award (2016), Grand Prix de l'Imaginaire (2019), James Tiptree Jr. Award (2015), Premio Ignotus (2018), Tähtifantasia Award (2022), Tähtivaeltaja Award (2022), The Kitschies (2015), Goodreads Choice Award (2015), Dragon Award (2016), Prêmio LeBlanc (2018), RUSA CODES Reading List (2016), Readers' Favorite Fantasy (2015)

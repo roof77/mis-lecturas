@@ -17,7 +17,7 @@ tags:
 - Literatura
 - Piratas
 - Literatura británica
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 256
 autores:
@@ -45,7 +45,7 @@ En Jamaica, a mediados del siglo XIX, los cinco hijos de la familia inglesa Bas-
 - **Idioma:** Spanish
 - **ISBN:** 8484283437 / 9788484283430
 - **Publicación original:** 1929
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Aventuras](/tags/aventuras/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/), [Piratas](/tags/piratas/), [Literatura británica](/tags/literatura-britanica/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Aventuras](/tags/aventuras/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Literatura](/tags/literatura/), [Piratas](/tags/piratas/), [Literatura británica](/tags/literatura-britanica/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Personajes:** Frederic Bas-Thornton, Emily Bas-Thornton, John Bas-Thornton, Rachel Bas-Thornton, Edward Bas-Thornton, Laura Bas-Thornton, Margaret Fernandez, Jimmie Fernandez, Harry Fernandez, Marpole
 - **Lugares:** Caribbean Sea, Jamaica
 - **Premios ganados:** Prix Femina - Vie Heureuse (1931)

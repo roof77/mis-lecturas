@@ -15,7 +15,7 @@ tags:
 - Misterio
 - Romance
 - Lesbianismo
-- Novella
+- Novela breve
 - Histórico
 - Ficción
 toc: false
@@ -47,7 +47,7 @@ Ganadora del premio Nebula y finalista de los premios Locus, Hugo, Ignyte y Worl
 - **Idioma:** Spanish
 - **ISBN:** 8412890639 / 9788412890631
 - **Publicación original:** 2022-11-07
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción histórica](/tags/ficcion-historica/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Misterio](/tags/misterio/), [Romance](/tags/romance/), [Lesbianismo](/tags/lesbianismo/), [Novella](/tags/novella/), [Histórico](/tags/historico/), [Ficción](/tags/ficcion/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción histórica](/tags/ficcion-historica/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Misterio](/tags/misterio/), [Romance](/tags/romance/), [Lesbianismo](/tags/lesbianismo/), [Novela breve](/tags/novela-breve/), [Histórico](/tags/historico/), [Ficción](/tags/ficcion/)
 - **Lugares:** Chicago, Illinois (United States), Illinois (United States)
 - **Premios ganados:** Nebula Award (2022)
 - **Nominaciones:** Hugo Award (2023), Locus Award (2023), World Fantasy Award (2023), Ignyte Award (2023)

@@ -17,7 +17,7 @@ tags:
 - Literatura
 - Misterio
 - Thriller
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 390
 autores:
@@ -53,7 +53,7 @@ Todo ello con un ritmo brutal y una mirada despiadada que sitúan Dog Soldiers e
 - **Idioma:** Spanish
 - **ISBN:** 8493785652 / 9788493785659
 - **Publicación original:** 1974
-- **Géneros:** [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Ficción histórica](/tags/ficcion-historica/), [Crimen](/tags/crimen/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Ficción histórica](/tags/ficcion-historica/), [Crimen](/tags/crimen/), [Clásico](/tags/clasico/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Lugares:** Saigon (Viet Nam), San Francisco, California (United States)
 - **Premios ganados:** National Book Award (1975)
 - **Ficha en Goodreads:** [Dog Soldiers](https://www.goodreads.com/book/show/12543800-dog-soldiers)

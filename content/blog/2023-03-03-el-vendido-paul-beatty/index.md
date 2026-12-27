@@ -14,7 +14,7 @@ tags:
 - Sátira
 - Contemporaneo
 - Raza
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Afroamericanos
 - Literatura
@@ -52,7 +52,7 @@ Sobre tan disfuncional y variopinta estampa arranca El vendido, una desternillan
 - **Idioma:** Spanish
 - **ISBN:** 8416665699 / 9788416665693
 - **Publicación original:** 2015-03-03
-- **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Humor](/tags/humor/), [Sátira](/tags/satira/), [Contemporaneo](/tags/contemporaneo/), [Raza](/tags/raza/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Afroamericanos](/tags/afroamericanos/), [Literatura](/tags/literatura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Humor](/tags/humor/), [Sátira](/tags/satira/), [Contemporaneo](/tags/contemporaneo/), [Raza](/tags/raza/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Afroamericanos](/tags/afroamericanos/), [Literatura](/tags/literatura/)
 - **Lugares:** California (United States)
 - **Premios ganados:** Booker Prize (2016), National Book Critics Circle Award (2015), The Rooster -- The Morning News Tournament of Books (2016)
 - **Nominaciones:** Bollinger Everyman Wodehouse Prize (2016), Hurston/Wright Legacy Award (2016), Dublin Literary Award (2017)

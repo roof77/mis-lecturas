@@ -15,7 +15,7 @@ tags:
 - Postapocalíptico
 - Fantasía
 - Adultos
-- Ficción Literaria
+- Ficción literaria
 - Apocalipsis
 toc: false
 id: 654
@@ -46,7 +46,7 @@ Un inesperado virus mortal acaba con la humanidad tal y como la conocemos: ya no
 - **Idioma:** Spanish
 - **ISBN:** 8416023913 / 9788416023912
 - **Publicación original:** 2014-08-26
-- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Postapocalíptico](/tags/postapocaliptico/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Ficción Literaria](/tags/ficcion-literaria/), [Apocalipsis](/tags/apocalipsis/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Club de lectura](/tags/club-de-lectura/), [Postapocalíptico](/tags/postapocaliptico/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Ficción literaria](/tags/ficcion-literaria/), [Apocalipsis](/tags/apocalipsis/)
 - **Personajes:** Miranda Carroll, Clark Thompson, Kirsten Raymonde, Jeevan Chaudhary, Arthur Leander, Elizabeth Colton, August (Station Eleven), Tyler Leander
 - **Lugares:** Toronto, Ontario (Canada), Ontario (Canada), Canada, Great Lakes Region (United States), The United States of America
 - **Premios ganados:** Arthur C. Clarke Award (2015), NAIBA Book of the Year (2015), The Great Michigan Read (2015), National Book Award Finalist (2014), The Rooster -- The Morning News Tournament of Books (2015)

@@ -13,7 +13,7 @@ tags:
 - Literatura japanesa
 - Contemporaneo
 - Thriller
-- Ficción Literaria
+- Ficción literaria
 - Ásia
 - Misterio
 - Literatura asiática
@@ -56,7 +56,7 @@ EL MÁS IMPORTANTE EN JAPÓN
 - **Idioma:** Spanish
 - **ISBN:** 8417761721 / 9788417761721
 - **Publicación original:** 2019-06-01
-- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Ficción Literaria](/tags/ficcion-literaria/), [Ásia](/tags/asia/), [Misterio](/tags/misterio/), [Literatura asiática](/tags/literatura-asiatica/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Ficción literaria](/tags/ficcion-literaria/), [Ásia](/tags/asia/), [Misterio](/tags/misterio/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Lugares:** Japan
 - **Premios ganados:** Akutagawa Prize 芥川龍之介賞 (2019)
 - **Ficha en Goodreads:** [La mujer de la falda violeta](https://www.goodreads.com/book/show/54622627-la-mujer-de-la-falda-violeta)

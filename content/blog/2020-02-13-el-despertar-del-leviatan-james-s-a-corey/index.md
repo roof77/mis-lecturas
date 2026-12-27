@@ -10,10 +10,9 @@ tags:
 - Libros
 - Ciencia ficción
 - Ficción
-- Space Opera
+- Space opera
 - Fantasía
 - Espacio
-- Ciencia Ficción
 - Misterio
 - Terror
 - Adultos
@@ -57,7 +56,7 @@ Detrás del seudónimo de James S. A. Corey se esconden el autor de ciencia ficc
 - **Idioma:** Spanish
 - **ISBN:** 8466660151 / 9788466660150
 - **Publicación original:** 2011-06-02
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Space Opera](/tags/space-opera/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Misterio](/tags/misterio/), [Terror](/tags/terror/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Space opera](/tags/space-opera/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Misterio](/tags/misterio/), [Terror](/tags/terror/), [Adultos](/tags/adultos/)
 - **Personajes:** James "Jim" Holden, Josephus "Joe" Aloisus Miller, Julie Mao, Naomi Nagata, Alex Kamal, Frederick "Fred" Lucius Johnson, Amos Burton
 - **Nominaciones:** Hugo Award (2012), Locus Award (2012), Audie Award (2012), Goodreads Choice Award (2011), Readers' Favorite Science Fiction (2011)
 - **Ficha en Goodreads:** [El despertar del leviatán](https://www.goodreads.com/book/show/32023743-el-despertar-del-leviat-n)

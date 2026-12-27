@@ -13,7 +13,7 @@ tags:
 - Humor
 - España
 - Literatura hispana
-- Ficción Literaria
+- Ficción literaria
 - Coming of age
 - Novela
 - Mujeres
@@ -46,7 +46,7 @@ Se llama Meryem, pero nadie escribe bien su nombre. Tiene veinticinco años y ac
 - **Idioma:** Spanish
 - **ISBN:** 8418187773 / 9788418187773
 - **Publicación original:** 2022-03-23
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Ficción Literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Mujeres](/tags/mujeres/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Ficción literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Mujeres](/tags/mujeres/)
 - **Ficha en Goodreads:** [Supersaurio](https://www.goodreads.com/book/show/60373913-supersaurio)
 
 ## Mi lectura

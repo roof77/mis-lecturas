@@ -14,7 +14,7 @@ tags:
 - Crimen
 - Club de lectura
 - Thriller
-- Ficción Literaria
+- Ficción literaria
 - Ficción adulta
 toc: false
 id: 81
@@ -45,7 +45,7 @@ Daniel Woodrell acuñó la expresión country noir para referirse a sus novelas,
 - **Idioma:** Spanish
 - **ISBN:** 848428803X / 9788484288039
 - **Publicación original:** 2006
-- **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Contemporaneo](/tags/contemporaneo/), [Crimen](/tags/crimen/), [Club de lectura](/tags/club-de-lectura/), [Thriller](/tags/thriller/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción adulta](/tags/ficcion-adulta/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Contemporaneo](/tags/contemporaneo/), [Crimen](/tags/crimen/), [Club de lectura](/tags/club-de-lectura/), [Thriller](/tags/thriller/), [Ficción literaria](/tags/ficcion-literaria/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Ree Dolly, Teardrop Dolly
 - **Lugares:** Ozark Mountains (United States), Missouri (United States)
 - **Premios ganados:** Audie Award (2011)

@@ -16,7 +16,7 @@ tags:
 - Histórico
 - Literatura irlandesa
 - Nueva York
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 399
 autores:
@@ -47,7 +47,7 @@ Ellis Lacey, original de un pequeño pueblo de Irlanda, no duda en aceptar un tr
 - **Idioma:** Spanish
 - **ISBN:** 8426417701 / 9788426417701
 - **Publicación original:** 2009-04-29
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Romance](/tags/romance/), [Histórico](/tags/historico/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Nueva York](/tags/nueva-york/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Romance](/tags/romance/), [Histórico](/tags/historico/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Nueva York](/tags/nueva-york/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Personajes:** Eilis Lacey, Father Flood, Mrs Kehoe, Rose Lacey, Antonio "Tony" Giuseppe Fiorello, Jim Farrell
 - **Lugares:** Enniscorthy (Ireland), Brooklyn, New York City, New York (United States), New York City, New York (United States)
 - **Premios ganados:** Costa Book Award (2009), Premio San Clemente (2012)

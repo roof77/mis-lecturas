@@ -11,12 +11,11 @@ tags:
 - Ficción
 - Ciencia ficción
 - Distopía
-- Novella
+- Novela breve
 - Terror
 - Relatos
 - Fantasía
 - Ficción especulativa
-- Ciencia Ficción
 toc: false
 id: 605
 autores:
@@ -52,7 +51,7 @@ Clarividente y perturbadora, Donantes de sueño indaga en valores como la empat�
 - **Idioma:** Spanish
 - **ISBN:** 8419261475 / 9788419261472
 - **Publicación original:** 2014-03-25
-- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Novella](/tags/novella/), [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Distopía](/tags/distopia/), [Novela breve](/tags/novela-breve/), [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Ficha en Goodreads:** [Donantes de sueño](https://www.goodreads.com/book/show/127620938-donantes-de-sue-o)
 
 ## Mi lectura

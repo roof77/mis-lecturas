@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Realismo mágico
 - Fantasía
-- Ficción Literaria
+- Ficción literaria
 - Cuentos de hadas
 - Contemporaneo
 - Novela
@@ -46,7 +46,7 @@ Los amores en los cuentos de hadas siempre acaban en boda; al menos en los cuent
 - **Idioma:** Spanish
 - **ISBN:** 8415689586 / 9788415689584
 - **Publicación original:** 2011-06-03
-- **Géneros:** [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Fantasía](/tags/fantasia/), [Ficción Literaria](/tags/ficcion-literaria/), [Cuentos de hadas](/tags/cuentos-de-hadas/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Ficción histórica](/tags/ficcion-historica/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Realismo mágico](/tags/realismo-magico/), [Fantasía](/tags/fantasia/), [Ficción literaria](/tags/ficcion-literaria/), [Cuentos de hadas](/tags/cuentos-de-hadas/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Ficción histórica](/tags/ficcion-historica/), [Adultos](/tags/adultos/)
 - **Personajes:** St John Fox, Daphne Fox, Mary Foxe
 - **Lugares:** New York City, New York (United States)
 - **Premios ganados:** Hurston/Wright Legacy Award (2012)

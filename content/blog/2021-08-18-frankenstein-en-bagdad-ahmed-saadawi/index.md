@@ -15,7 +15,7 @@ tags:
 - Medio oriente
 - Contemporaneo
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Ciencia ficción
 - Guerra
 toc: false
@@ -49,7 +49,7 @@ Ahmed Saadawi dibuja una iluminadora sátira del conflicto iraquí y de la esper
 - **Idioma:** Spanish
 - **ISBN:** 8417007938 / 9788417007935
 - **Publicación original:** 2013-03-01
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Realismo mágico](/tags/realismo-magico/), [Medio oriente](/tags/medio-oriente/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Ciencia ficción](/tags/ciencia-ficcion/), [Guerra](/tags/guerra/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Realismo mágico](/tags/realismo-magico/), [Medio oriente](/tags/medio-oriente/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Ciencia ficción](/tags/ciencia-ficcion/), [Guerra](/tags/guerra/)
 - **Personajes:** محمود السوادي, الشسمه, هادي العتاگ, إيليشوا, الساحر, السفسطائي
 - **Premios ganados:** Grand Prix de l'Imaginaire (2017), The Kitschies (2018), International Prize for Arabic Fiction | الجائزة العالمية للرواية العربية (2014)
 - **Nominaciones:** Arthur C. Clarke Award (2019), International Booker Prize (2018)

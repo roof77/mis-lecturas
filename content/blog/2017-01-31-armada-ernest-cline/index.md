@@ -12,7 +12,6 @@ tags:
 - Ficción
 - Jovenes adultos
 - Fantasía
-- Ciencia Ficción
 - Aventuras
 - Extraterrestres
 - Adultos
@@ -51,7 +50,7 @@ Al fin Zack se va convertir en un héroe. Pero a pesar del terror y la emoción 
 - **Idioma:** Spanish
 - **ISBN:** 8466658939 / 9788466658935
 - **Publicación original:** 2015-07-14
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasía](/tags/fantasia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Aventuras](/tags/aventuras/), [Extraterrestres](/tags/extraterrestres/), [Adultos](/tags/adultos/), [Espacio](/tags/espacio/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Fantasía](/tags/fantasia/), [Aventuras](/tags/aventuras/), [Extraterrestres](/tags/extraterrestres/), [Adultos](/tags/adultos/), [Espacio](/tags/espacio/)
 - **Personajes:** Zackary Lightman, Alexis Larkin, Xavier Ulysses Lightman, Pamela Lightman
 - **Premios ganados:** Golden Duck Award (2016)
 - **Nominaciones:** Goodreads Choice Award (2015), Readers' Favorite Science Fiction (2015)

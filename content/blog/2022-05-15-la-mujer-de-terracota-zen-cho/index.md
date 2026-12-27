@@ -13,7 +13,7 @@ tags:
 - LGTBIQ+
 - Ficción
 - Queer
-- Novella
+- Novela breve
 - Lesbianismo
 - Adultos
 - Ciencia ficción
@@ -54,7 +54,7 @@ La mujer de terracota es un relato de Zen Cho que aúna la sátira y la esperanz
 - **Idioma:** Spanish
 - **ISBN:** 8412437500 / 9788412437508
 - **Publicación original:** 2011-10-01
-- **Géneros:** [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [Novella](/tags/novella/), [Lesbianismo](/tags/lesbianismo/), [Adultos](/tags/adultos/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mitología](/tags/mitologia/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Relatos](/tags/relatos/), [LGTBIQ+](/tags/lgtbiq/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [Novela breve](/tags/novela-breve/), [Lesbianismo](/tags/lesbianismo/), [Adultos](/tags/adultos/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mitología](/tags/mitologia/)
 - **Ficha en Goodreads:** [La mujer de terracota](https://www.goodreads.com/book/show/59130247-la-mujer-de-terracota)
 
 ## Mi lectura

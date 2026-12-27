@@ -17,7 +17,7 @@ tags:
 - Literatura
 - Siglo XX
 - Medicina
-- Novella
+- Novela breve
 toc: false
 id: 823
 autores:
@@ -47,7 +47,7 @@ Los relatos reunidos en este volumen pertenecen al ciclo Notas de un médico jov
 - **Idioma:** Spanish
 - **ISBN:** 843396707X / 9788433967077
 - **Publicación original:** 1926
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Rusia](/tags/rusia/), [Literatura rusa](/tags/literatura-rusa/), [Relatos](/tags/relatos/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/), [Medicina](/tags/medicina/), [Novella](/tags/novella/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Rusia](/tags/rusia/), [Literatura rusa](/tags/literatura-rusa/), [Relatos](/tags/relatos/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/), [Medicina](/tags/medicina/), [Novela breve](/tags/novela-breve/)
 - **Personajes:** Vladimir Mikhaïlovitch Bomgard, Sergueï Poliakov
 - **Ficha en Goodreads:** [Morfina](https://www.goodreads.com/book/show/224230.Morfina)
 

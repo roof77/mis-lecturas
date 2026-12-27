@@ -15,7 +15,7 @@ tags:
 - Contemporaneo
 - Realismo mágico
 - Literatura
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
 toc: false
 id: 106
@@ -46,7 +46,7 @@ Haruki Murakami ofrece a los lectores siete relatos en torno al aislamiento y la
 - **Idioma:** Spanish
 - **ISBN:** 6074216681 / 9786074216684
 - **Publicación original:** 2014-04-18
-- **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Relatos](/tags/relatos/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Literatura](/tags/literatura/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/)
 - **Ficha en Goodreads:** [Hombres sin mujeres](https://www.goodreads.com/book/show/25084093-hombres-sin-mujeres)
 
 ## Mi lectura

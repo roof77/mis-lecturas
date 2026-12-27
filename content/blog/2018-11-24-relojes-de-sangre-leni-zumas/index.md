@@ -16,7 +16,7 @@ tags:
 - Contemporaneo
 - Ficción especulativa
 - Adultos
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 364
 autores:
@@ -48,7 +48,7 @@ Relojes de sangre es a la vez un drama cuyo misterio se desenvuelve con una ener
 - **Idioma:** Spanish
 - **ISBN:** 8423354245 / 9788423354245
 - **Publicación original:** 2018-01-16
-- **Géneros:** [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Feminismo](/tags/feminismo/), [Distopía](/tags/distopia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Lugares:** Oregon (United States)
 - **Premios ganados:** Oregon Book Award (2019)
 - **Nominaciones:** Orwell Prize (2019), Goodreads Choice Award (2018), Neukom Literary Arts Award (2019), Readers' Favorite Science Fiction (2018)

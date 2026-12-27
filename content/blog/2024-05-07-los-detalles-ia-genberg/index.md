@@ -9,7 +9,7 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Queer
 - Suecia
@@ -47,7 +47,7 @@ Ganadora del Premio August, el galardón literario más importante de Suecia, y 
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2022-01-07
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Queer](/tags/queer/), [Suecia](/tags/suecia/), [LGTBIQ+](/tags/lgtbiq/), [Literatura sueca](/tags/literatura-sueca/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Queer](/tags/queer/), [Suecia](/tags/suecia/), [LGTBIQ+](/tags/lgtbiq/), [Literatura sueca](/tags/literatura-sueca/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/)
 - **Lugares:** Sweden
 - **Premios ganados:** Augustpriset (2022), Aftonbladets litteraturpris (2022)
 - **Nominaciones:** Svenska Dagbladets litteraturpris (2022), Tidningen Vi:s litteraturpris (2022), International Booker Prize (2024), Dublin Literary Award (2025)

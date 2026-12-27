@@ -16,7 +16,7 @@ tags:
 - Novela
 - Club de lectura
 - Siglo XX
-- Ficción Literaria
+- Ficción literaria
 - Histórico
 toc: false
 id: 422
@@ -50,7 +50,7 @@ P. D. James
 - **Idioma:** Spanish
 - **ISBN:** 8494090313 / 9788494090318
 - **Publicación original:** 1981-04-12
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Irlanda](/tags/irlanda/), [Ficción histórica](/tags/ficcion-historica/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Irlanda](/tags/irlanda/), [Ficción histórica](/tags/ficcion-historica/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Siglo XX](/tags/siglo-xx/), [Ficción literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/)
 - **Personajes:** Aroon St. Charles
 - **Nominaciones:** Booker Prize (1981)
 - **Ficha en Goodreads:** [Buen comportamiento](https://www.goodreads.com/book/show/17913368-buen-comportamiento)

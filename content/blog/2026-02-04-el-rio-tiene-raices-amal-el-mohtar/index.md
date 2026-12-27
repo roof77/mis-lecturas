@@ -10,7 +10,7 @@ tags:
 - Libros
 - Fantasía
 - Ficción
-- Novella
+- Novela breve
 - Romance
 - Queer
 - LGTBIQ+
@@ -55,7 +55,7 @@ Amal El-Mohtar nos deslumbra con un trágico cuento de hadas en el que las palab
 - **Idioma:** Spanish
 - **ISBN:** 8412990633 / 9788412990638
 - **Publicación original:** 2025-03-04
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Romance](/tags/romance/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Adultos](/tags/adultos/), [Hadas](/tags/hadas/), [Mágia](/tags/magia/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Novela breve](/tags/novela-breve/), [Romance](/tags/romance/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Adultos](/tags/adultos/), [Hadas](/tags/hadas/), [Mágia](/tags/magia/)
 - **Personajes:** Esther Hawthorn, Ysabel Hawthorn, Rin Hawthorn, Samuel Pollard, Agnes Crow, Rowan Crow, Eileen Hawthorn, Hugh Hawthorn
 - **Premios ganados:** Audie Award (2026)
 - **Nominaciones:** Goodreads Choice Award (2025), She Reads Best of Award (2025), RUSA CODES Reading List (2026), Readers' Favorite Fantasy (2025)

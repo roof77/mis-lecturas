@@ -15,7 +15,7 @@ tags:
 - Niños
 - Mágia
 - Relatos
-- Ciencia Ficción
+- Ciencia ficción
 toc: false
 id: 223
 autores:
@@ -50,7 +50,7 @@ Los beneficios de la venta de este libro se destinarán a Comic Relief, que util
 - **Idioma:** Spanish
 - **ISBN:** 8498382696 / 9788498382693
 - **Publicación original:** 2001-03-12
-- **Géneros:** [Fantasía](/tags/fantasia/), [Harry Potter](/tags/harry-potter/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Niños](/tags/ninos/), [Mágia](/tags/magia/), [Relatos](/tags/relatos/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Harry Potter](/tags/harry-potter/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Niños](/tags/ninos/), [Mágia](/tags/magia/), [Relatos](/tags/relatos/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Lugares:** Hogwarts School of Witchcraft and Wizardry (United Kingdom)
 - **Ficha en Goodreads:** [Quidditch a través de los tiempos](https://www.goodreads.com/book/show/9395411-quidditch-a-trav-s-de-los-tiempos)
 

@@ -13,9 +13,9 @@ tags:
 - Ficción histórica
 - Literatura británica
 - Siglo XX
-- Ficción Literaria
+- Ficción literaria
 - Novela
-- Novella
+- Novela breve
 - Literatura
 toc: false
 id: 118
@@ -46,7 +46,7 @@ Ambientada en las ruinas de Londres durante la difícil primavera y el verano in
 - **Idioma:** Spanish
 - **ISBN:** 8415130058 / 9788415130055
 - **Publicación original:** 1963
-- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Novella](/tags/novella/), [Literatura](/tags/literatura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura británica](/tags/literatura-britanica/), [Siglo XX](/tags/siglo-xx/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Novela breve](/tags/novela-breve/), [Literatura](/tags/literatura/)
 - **Personajes:** Jane Wright, Nicholas Farringdon, Selina Redwood, Anne Markham, Joanna Childe, Pauline Fox
 - **Lugares:** London, England, England
 - **Ficha en Goodreads:** [Las señoritas de escasos medios](https://www.goodreads.com/book/show/10751720-las-se-oritas-de-escasos-medios)

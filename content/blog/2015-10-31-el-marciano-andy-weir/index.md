@@ -15,7 +15,6 @@ tags:
 - Espacio
 - Adultos
 - Thriller
-- Ciencia Ficción
 - Fantasía
 - Supervivencia
 toc: false
@@ -50,7 +49,7 @@ Sin embargo, Mark no se da por vencido; armado con su ingenio, sus habilidades y
 - **Formato:** Paperback, 408 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2011-09-27
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Aventuras](/tags/aventuras/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Supervivencia](/tags/supervivencia/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Aventuras](/tags/aventuras/), [Espacio](/tags/espacio/), [Adultos](/tags/adultos/), [Thriller](/tags/thriller/), [Fantasía](/tags/fantasia/), [Supervivencia](/tags/supervivencia/)
 - **Personajes:** Mark Watney, Venkat Kapoor, Melissa Lewis, Rick Martinez, Beth Johanssen, Alex Vogel, Teddy Sanders, Mindy Park, Annie Montrose, Bruce Ng
 - **Lugares:** Mars, Houston, Texas (United States)
 - **Premios ganados:** Kurd-Laßwitz-Preis (2015), Audie Award (2015), ALA Alex Award (2015), Premio Ignotus (2015), Goodreads Choice Award (2018), Green Mountain Book Award (2016), Seiun Award 星雲賞 (2015), RUSA CODES Reading List (2015)

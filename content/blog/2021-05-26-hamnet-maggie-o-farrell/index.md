@@ -12,7 +12,7 @@ tags:
 - Ficción
 - Club de lectura
 - Histórico
-- Ficción Literaria
+- Ficción literaria
 - Adultos
 - Shakespeare
 - Literatura británica
@@ -47,7 +47,7 @@ Partiendo de la historia familiar de Shakespeare, Maggie O’Farrell transita en
 - **Idioma:** Spanish
 - **ISBN:** 8417977589 / 9788417977580
 - **Publicación original:** 2020-03-31
-- **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/), [Shakespeare](/tags/shakespeare/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Ficción literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/), [Shakespeare](/tags/shakespeare/), [Literatura británica](/tags/literatura-britanica/), [Novela](/tags/novela/)
 - **Personajes:** Anne Hathaway, Hamnet Shakespeare, William Shakespeare
 - **Lugares:** Warwickshire, England (United Kingdom), England, Stratford-upon-Avon, Warwickshire, England
 - **Premios ganados:** National Book Critics Circle Award (2020), Women's Prize for Fiction (2020), Waterstones Book of the Year (2020)

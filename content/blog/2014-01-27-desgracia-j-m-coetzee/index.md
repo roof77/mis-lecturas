@@ -14,7 +14,7 @@ tags:
 - Clásico
 - Literatura
 - Novela
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Premio Nobel
 - Club de lectura
@@ -48,7 +48,7 @@ Allá¬, en una sociedad donde los códigos de comportamiento, sean de blancos o
 - **Idioma:** Spanish
 - **ISBN:** 8497599446 / 9788497599443
 - **Publicación original:** 1999
-- **Géneros:** [Ficción](/tags/ficcion/), [África](/tags/africa/), [Sudáfrica](/tags/sudafrica/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Premio Nobel](/tags/premio-nobel/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [África](/tags/africa/), [Sudáfrica](/tags/sudafrica/), [Clásico](/tags/clasico/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Premio Nobel](/tags/premio-nobel/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** David Lurie, Lucy Lurie, Petrus, Bev Shaw, Melanie Isaacs
 - **Lugares:** South Africa, Cape Town (South Africa), Grahamstown (South Africa)
 - **Premios ganados:** Booker Prize (1999), Commonwealth Writers' Prize (2000)

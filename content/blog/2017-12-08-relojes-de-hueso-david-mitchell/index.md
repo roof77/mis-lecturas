@@ -12,7 +12,7 @@ tags:
 - Fantasía
 - Ciencia ficción
 - Realismo mágico
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Contemporaneo
 - Misterio
@@ -50,7 +50,7 @@ A ritmo de thriller, este prestidigitador de las letras británicas nos traslada
 - **Idioma:** Spanish
 - **ISBN:** 8439731795 / 9788439731795
 - **Publicación original:** 2014-09-02
-- **Géneros:** [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Misterio](/tags/misterio/), [Distopía](/tags/distopia/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Realismo mágico](/tags/realismo-magico/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Misterio](/tags/misterio/), [Distopía](/tags/distopia/)
 - **Personajes:** Holly Sykes, Hugo Lamb, Ed Brubeck, Crispin Hershey, Dr. Iris Marinus-Fenby
 - **Lugares:** Gravesend, Kent, England (United Kingdom), Cambridge, England (United Kingdom), London, England, Hay-on-Wye, Breckonshire, Wales, Cartagena (Colombia), Rottnest Island (Australia), Shanghai (China), Þingvellir (Iceland), Annandale-on-Hudson (United States), New York City, New York (United States), Sheep's Head, County Cork (Ireland), England, Brighton, England (United Kingdom), Wales, China, Iceland, Colombia
 - **Premios ganados:** World Fantasy Award (2015), Tähtifantasia Award (2018), Prix européen Utopiales des pays de la Loire (2018)

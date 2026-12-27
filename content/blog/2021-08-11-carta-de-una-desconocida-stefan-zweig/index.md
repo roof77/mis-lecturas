@@ -16,7 +16,7 @@ tags:
 - Literatura
 - Novela
 - Drama
-- Novella
+- Novela breve
 toc: false
 id: 478
 autores:
@@ -46,7 +46,7 @@ nota: Muy recomendable
 - **Idioma:** Spanish
 - **ISBN:** 8495359472 / 9788495359476
 - **Publicación original:** 1922-08-10
-- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Relatos](/tags/relatos/), [Literatura alemana](/tags/literatura-alemana/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Drama](/tags/drama/), [Novella](/tags/novella/)
+- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Relatos](/tags/relatos/), [Literatura alemana](/tags/literatura-alemana/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Drama](/tags/drama/), [Novela breve](/tags/novela-breve/)
 - **Ficha en Goodreads:** [Carta de una desconocida](https://www.goodreads.com/book/show/45732.Carta_de_una_desconocida)
 
 ## Mi lectura

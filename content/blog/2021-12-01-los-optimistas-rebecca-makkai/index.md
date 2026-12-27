@@ -13,7 +13,7 @@ tags:
 - Club de lectura
 - LGTBIQ+
 - Queer
-- Ficción Literaria
+- Ficción literaria
 - Histórico
 - Contemporaneo
 - Novela
@@ -50,7 +50,7 @@ Entrelazando las historias de Yale y Fiona, Rebecca Makkai nos ofrece una formid
 - **Idioma:** Spanish
 - **ISBN:** 841834251X / 9788418342516
 - **Publicación original:** 2018-06-19
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ficción Literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Club de lectura](/tags/club-de-lectura/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Ficción literaria](/tags/ficcion-literaria/), [Histórico](/tags/historico/), [Contemporaneo](/tags/contemporaneo/), [Novela](/tags/novela/)
 - **Personajes:** Yale Tishman, Fiona Marcus/Blanchard, Richard Campo, Charlie Keene
 - **Lugares:** Chicago, Illinois (United States), Paris (France), Wisconsin (United States), Illinois (United States)
 - **Premios ganados:** Stonewall Book Award (2019), Los Angeles Times Book Prize (2018), Andrew Carnegie Medal (2019), National Book Award Finalist (2018), Premi Llibreter de narrativa (2022)

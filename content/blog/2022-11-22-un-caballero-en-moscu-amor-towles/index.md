@@ -13,7 +13,7 @@ tags:
 - Club de lectura
 - Histórico
 - Rusia
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Adultos
 - Ficción adulta
@@ -50,7 +50,7 @@ Además de mantenerse durante casi cincuenta semanas en las principales listas d
 - **Idioma:** Spanish
 - **ISBN:** 8498388988 / 9788498388985
 - **Publicación original:** 2016-09-06
-- **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Rusia](/tags/rusia/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Adultos](/tags/adultos/), [Ficción adulta](/tags/ficcion-adulta/)
+- **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Histórico](/tags/historico/), [Rusia](/tags/rusia/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Adultos](/tags/adultos/), [Ficción adulta](/tags/ficcion-adulta/)
 - **Personajes:** Count Alexander Rostov, Mikhail Fyodorovich Mindich, Anna Urbanova, Nina Kulikova, Sofia Kulikova
 - **Lugares:** Moscow (Russian Federation), Russian Federation, Russia
 - **Nominaciones:** Kirkus Prize (2016), Goodreads Choice Award (2016), Book of the Month Book of the Year Award (2016), Dublin Literary Award (2018), Readers' Favorite Historical Fiction (2016)

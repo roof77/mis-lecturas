@@ -9,8 +9,8 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
-- Novella
+- Ficción literaria
+- Novela breve
 - Contemporaneo
 - Literatura hispana
 - Latino américa
@@ -48,7 +48,7 @@ Con No es un río, Selva Almada completa su trilogía de varones, inaugurada con
 - **Idioma:** Spanish
 - **ISBN:** 987769123X / 9789877691238
 - **Publicación original:** 2020
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Novella](/tags/novella/), [Contemporaneo](/tags/contemporaneo/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Literatura latinoamericana](/tags/literatura-latinoamericana/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Novela breve](/tags/novela-breve/), [Contemporaneo](/tags/contemporaneo/), [Literatura hispana](/tags/literatura-hispana/), [Latino américa](/tags/latino-america/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Literatura latinoamericana](/tags/literatura-latinoamericana/)
 - **Lugares:** Argentina
 - **Nominaciones:** International Booker Prize (2024), Dublin Literary Award (2025)
 - **Ficha en Goodreads:** [No es un río](https://www.goodreads.com/book/show/55108658-no-es-un-r-o)

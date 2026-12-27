@@ -13,9 +13,9 @@ tags:
 - Literatura japanesa
 - Japón
 - Relatos
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
-- Novella
+- Novela breve
 - Literatura
 - Novela
 toc: false
@@ -48,7 +48,7 @@ Una chica joven, de familia pobre, se ve obligada a cometer un robo por amor. Un
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8415578938 / 9788415578932
 - **Publicación original:** 1939-07-20
-- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Japón](/tags/japon/), [Relatos](/tags/relatos/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Novella](/tags/novella/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
+- **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Japón](/tags/japon/), [Relatos](/tags/relatos/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Novela breve](/tags/novela-breve/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
 - **Lugares:** Japan
 - **Ficha en Goodreads:** [Colegiala](https://www.goodreads.com/book/show/18482000-colegiala)
 

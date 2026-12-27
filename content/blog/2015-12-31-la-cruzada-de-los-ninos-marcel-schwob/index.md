@@ -14,7 +14,7 @@ tags:
 - Literatura
 - Literatura francesa
 - Ficción histórica
-- Novella
+- Novela breve
 - Clásico
 - Religión
 - Novela
@@ -47,7 +47,7 @@ En 1212 un adolescente aseguró al rey de Francia que Jesucristo en persona le h
 - **Formato:** Kindle Edition, 64 páginas
 - **Idioma:** Español
 - **Publicación original:** 1896
-- **Géneros:** [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [Literatura francesa](/tags/literatura-francesa/), [Ficción histórica](/tags/ficcion-historica/), [Novella](/tags/novella/), [Clásico](/tags/clasico/), [Religión](/tags/religion/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [Literatura francesa](/tags/literatura-francesa/), [Ficción histórica](/tags/ficcion-historica/), [Novela breve](/tags/novela-breve/), [Clásico](/tags/clasico/), [Religión](/tags/religion/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [La cruzada de los niños](https://www.goodreads.com/book/show/22295459-la-cruzada-de-los-ni-os)
 
 ## Mi lectura

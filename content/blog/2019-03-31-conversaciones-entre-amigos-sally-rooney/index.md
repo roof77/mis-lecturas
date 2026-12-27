@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Contemporaneo
 - Romance
-- Ficción Literaria
+- Ficción literaria
 - LGTBIQ+
 - Club de lectura
 - Queer
@@ -53,7 +53,7 @@ Mientras sus personajes descubren el poder que tienen sobre los otros, Rooney ar
 - **Formato:** Paperback, 336 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2017-05-25
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Ficción Literaria](/tags/ficcion-literaria/), [LGTBIQ+](/tags/lgtbiq/), [Club de lectura](/tags/club-de-lectura/), [Queer](/tags/queer/), [Irlanda](/tags/irlanda/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Romance](/tags/romance/), [Ficción literaria](/tags/ficcion-literaria/), [LGTBIQ+](/tags/lgtbiq/), [Club de lectura](/tags/club-de-lectura/), [Queer](/tags/queer/), [Irlanda](/tags/irlanda/), [Novela](/tags/novela/)
 - **Personajes:** Frances, Bobbi Connolly, Nick Conway
 - **Lugares:** Dublin (Ireland), Ireland, France
 - **Premios ganados:** Sunday Times Charlotte Aitken Young Writer of the Year Award (2017)

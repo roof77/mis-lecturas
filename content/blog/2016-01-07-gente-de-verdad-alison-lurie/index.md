@@ -9,7 +9,7 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - EEUU
 toc: false
@@ -39,7 +39,7 @@ En Gente de verdad seis personajes conviven durante dos semanas de verano en una
 - **Idioma:** Spanish
 - **ISBN:** 8484287599 / 9788484287599
 - **Publicación original:** 1969
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [EEUU](/tags/eeuu/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [EEUU](/tags/eeuu/)
 - **Ficha en Goodreads:** [Gente de verdad](https://www.goodreads.com/book/show/18753133-gente-de-verdad)
 
 ## Mi lectura

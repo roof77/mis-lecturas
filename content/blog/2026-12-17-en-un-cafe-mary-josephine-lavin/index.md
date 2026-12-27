@@ -12,7 +12,7 @@ tags:
 - Literatura irlandesa
 - Ficción
 - Irlanda
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 1042
 autores:
@@ -50,7 +50,7 @@ En la senda de Chéjov unas veces, de Katherine Mansfield otras —y anticipando
 - **Idioma:** Spanish; Castilian
 - **ISBN:** 8416544670 / 9788416544677
 - **Publicación original:** 1985
-- **Géneros:** [Relatos](/tags/relatos/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Relatos](/tags/relatos/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [En un café](https://www.goodreads.com/book/show/38352636-en-un-caf)
 
 ## Mi lectura

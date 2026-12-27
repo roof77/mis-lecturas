@@ -12,7 +12,7 @@ tags:
 - Ficción histórica
 - Misterio
 - Histórico
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Contemporaneo
 - Literatura
@@ -46,7 +46,7 @@ Ese hecho podría pasar desapercibido en mitad de la fiebre del oro que recorre 
 - **Idioma:** Spanish
 - **ISBN:** 8416208328 / 9788416208326
 - **Publicación original:** 2013-08-24
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Histórico](/tags/historico/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Misterio](/tags/misterio/), [Histórico](/tags/historico/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [Novela](/tags/novela/)
 - **Lugares:** New Zealand
 - **Premios ganados:** Booker Prize (2013), Governor General's Literary Awards / Prix littéraires du Gouverneur général (2013), Australian Book Industry Award (ABIA) (2014), Ockham New Zealand Book Awards (2014)
 - **Nominaciones:** Dylan Thomas Prize (2014), Women's Prize for Fiction (2014), Walter Scott Prize (2014), Goodreads Choice Award (2013), RSL Encore Award (2013), Dublin Literary Award (2015), Readers' Favorite Historical Fiction (2013)

@@ -12,10 +12,9 @@ tags:
 - Ficción
 - Humor
 - Comedia
-- Ciencia Ficción
+- Ciencia ficción
 - Religión
 - Sátira
-- Ciencia ficción
 - Novela
 toc: false
 id: 313
@@ -49,7 +48,7 @@ Brutha es un muchacho sencillo y analfabeto que se enfrenta a terribles problema
 - **Idioma:** Spanish
 - **ISBN:** 8497592247 / 9788497592246
 - **Publicación original:** 1992
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Religión](/tags/religion/), [Sátira](/tags/satira/), [Ciencia ficción](/tags/ciencia-ficcion/), [Novela](/tags/novela/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Ciencia ficción](/tags/ciencia-ficcion/), [Religión](/tags/religion/), [Sátira](/tags/satira/), [Novela](/tags/novela/)
 - **Personajes:** The Librarian, Great God Om, Brutha, Exquisitor Vorbis, Didactylos, Simony, Urn
 - **Premios ganados:** Premi Ictineu (2022)
 - **Ficha en Goodreads:** [Dioses menores](https://www.goodreads.com/book/show/372389.Dioses_menores)

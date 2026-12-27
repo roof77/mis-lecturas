@@ -9,7 +9,7 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Club de lectura
 - Novela
@@ -46,7 +46,7 @@ Cuando se conocieron eran jóvenes y estaban llenos de esperanza. Aunque ambos v
 - **Idioma:** Spanish
 - **ISBN:** 841621364X / 9788416213641
 - **Publicación original:** 2014-01-28
-- **Géneros:** [Ficción](/tags/ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Romance](/tags/romance/), [Matrimonio](/tags/matrimonio/), [Ficción adulta](/tags/ficcion-adulta/), [Literatura](/tags/literatura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/), [Romance](/tags/romance/), [Matrimonio](/tags/matrimonio/), [Ficción adulta](/tags/ficcion-adulta/), [Literatura](/tags/literatura/)
 - **Lugares:** Brooklyn, New York City, New York (United States), Pennsylvania (United States)
 - **Nominaciones:** PEN/Faulkner Award for Fiction (2015), Los Angeles Times Book Prize (2014), Writers' Prize (2015), Dublin Literary Award (2016)
 - **Ficha en Goodreads:** [Departamento de especulaciones](https://www.goodreads.com/book/show/28503741-departamento-de-especulaciones)

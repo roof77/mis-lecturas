@@ -13,7 +13,7 @@ tags:
 - Humor
 - Comedia
 - Dragones
-- Ciencia Ficción
+- Ciencia ficción
 - Mágia
 - Alta fantasía
 - Sátira
@@ -48,7 +48,7 @@ Por otra parte, en las montañas, el rey de una mina de enanos decide enviar a s
 - **Idioma:** Spanish
 - **ISBN:** 8497931866 / 9788497931861
 - **Publicación original:** 1989-08-01
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Dragones](/tags/dragones/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/), [Alta fantasía](/tags/alta-fantasia/), [Sátira](/tags/satira/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Dragones](/tags/dragones/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/), [Alta fantasía](/tags/alta-fantasia/), [Sátira](/tags/satira/)
 - **Personajes:** Nobby Nobbs, Carrot Ironfoundersson, Sam Vimes, Cut Me Own Throat Dibbler, Havelock Vetinari, Sybil Deidre Olgivanna Ramkin, DEATH, The Librarian, Lupine Wonse, Fred Colon
 - **Lugares:** Ankh-Morpork, Discworld
 - **Premios ganados:** Premi Ictineu (2021), Margaret A. Edwards Award (2011)

@@ -16,7 +16,7 @@ tags:
 - Contemporaneo
 - Oscuro
 - Adultos
-- Ficción Literaria
+- Ficción literaria
 - Zombies
 toc: false
 id: 379
@@ -51,7 +51,7 @@ Con esta novela escrita en forma de diario íntimo, Joyce Carol Oates nos mete e
 - **Idioma:** Spanish
 - **ISBN:** 8497594959 / 9788497594950
 - **Publicación original:** 1995
-- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Contemporaneo](/tags/contemporaneo/), [Oscuro](/tags/oscuro/), [Adultos](/tags/adultos/), [Ficción Literaria](/tags/ficcion-literaria/), [Zombies](/tags/zombies/)
+- **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Crimen](/tags/crimen/), [Misterio](/tags/misterio/), [Contemporaneo](/tags/contemporaneo/), [Oscuro](/tags/oscuro/), [Adultos](/tags/adultos/), [Ficción literaria](/tags/ficcion-literaria/), [Zombies](/tags/zombies/)
 - **Lugares:** Michigan (United States)
 - **Premios ganados:** Bram Stoker Award (1995)
 - **Ficha en Goodreads:** [Zombi](https://www.goodreads.com/book/show/2760667-zombi)

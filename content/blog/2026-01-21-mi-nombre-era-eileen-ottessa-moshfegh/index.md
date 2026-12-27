@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Thriller
 - Misterio
-- Ficción Literaria
+- Ficción literaria
 - Ficción histórica
 - Contemporaneo
 - Terror
@@ -47,7 +47,7 @@ Cuando la brillante, guapa y alegre Rebecca Saint John hace su aparición como n
 - **Idioma:** Spanish
 - **ISBN:** 8420423947 / 9788420423944
 - **Publicación original:** 2015-08-18
-- **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Ficción Literaria](/tags/ficcion-literaria/), [Ficción histórica](/tags/ficcion-historica/), [Contemporaneo](/tags/contemporaneo/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Misterio](/tags/misterio/), [Ficción literaria](/tags/ficcion-literaria/), [Ficción histórica](/tags/ficcion-historica/), [Contemporaneo](/tags/contemporaneo/), [Terror](/tags/terror/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Eileen Dunlop, Charlie Dunlop, Rebecca Saint John, Randy, Leonard Polk, Rita Polk, Joanie Dunlop
 - **Lugares:** Massachusetts (United States)
 - **Premios ganados:** PEN/Hemingway Award for Debut Novel (2016)

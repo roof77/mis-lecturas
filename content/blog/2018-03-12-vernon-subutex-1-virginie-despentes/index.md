@@ -14,7 +14,7 @@ tags:
 - Literatura francesa
 - Novela
 - Música
-- Ficción Literaria
+- Ficción literaria
 - Siglo XXI
 - París
 toc: false
@@ -47,7 +47,7 @@ Alex Bleach, ángel caído del rock francés, ha muerto de una sobredosis en la 
 - **Idioma:** Spanish
 - **ISBN:** 9788439731436
 - **Publicación original:** 2004
-- **Géneros:** [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Literatura francesa](/tags/literatura-francesa/), [Novela](/tags/novela/), [Música](/tags/musica/), [Ficción Literaria](/tags/ficcion-literaria/), [Siglo XXI](/tags/siglo-xxi/), [París](/tags/paris/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Francia](/tags/francia/), [Contemporaneo](/tags/contemporaneo/), [Literatura francesa](/tags/literatura-francesa/), [Novela](/tags/novela/), [Música](/tags/musica/), [Ficción literaria](/tags/ficcion-literaria/), [Siglo XXI](/tags/siglo-xxi/), [París](/tags/paris/)
 - **Lugares:** Paris (France), Barcelona, Catalonia (Spain)
 - **Nominaciones:** BTBA Best Translated Book Award (2020), Warwick Prize for Women in Translation (2018), International Booker Prize (2018), Metų verstinė knyga (2020)
 - **Ficha en Goodreads:** [Vernon Subutex 1](https://www.goodreads.com/book/show/30126158-vernon-subutex-1)

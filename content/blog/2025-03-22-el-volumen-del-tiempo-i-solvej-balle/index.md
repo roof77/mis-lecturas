@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Ciencia ficción
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Realismo mágico
 - Dinamarca
@@ -53,7 +53,7 @@ Utilizando los mimbres de la ciencia ficción, la autora nos propone una deslumb
 - **Idioma:** Spanish
 - **ISBN:** 8433927469 / 9788433927460
 - **Publicación original:** 2020-02-02
-- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Dinamarca](/tags/dinamarca/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Realismo mágico](/tags/realismo-magico/), [Dinamarca](/tags/dinamarca/), [Novela](/tags/novela/), [Club de lectura](/tags/club-de-lectura/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/)
 - **Premios ganados:** Nordic Council Literature Prize (Nordisk Raads Litteraturpris) (2022)
 - **Nominaciones:** National Book Award (2024), International Booker Prize (2025)
 - **Ficha en Goodreads:** [El volumen del tiempo I](https://www.goodreads.com/book/show/219485014-el-volumen-del-tiempo-i)

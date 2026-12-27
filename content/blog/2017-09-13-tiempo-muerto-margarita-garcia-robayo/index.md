@@ -16,7 +16,7 @@ tags:
 - Literatura hispana
 - Club de lectura
 - Matrimonio
-- Ficción Literaria
+- Ficción literaria
 - Contemporaneo
 - Latino américa
 - Mujeres
@@ -97,7 +97,7 @@ abc, España
 - **Idioma:** Spanish
 - **ISBN:** 958542830X / 9789585428300
 - **Publicación original:** 2017-08-25
-- **Géneros:** [Ficción](/tags/ficcion/), [Literatura latinoamericana](/tags/literatura-latinoamericana/), [Literatura hispana](/tags/literatura-hispana/), [Club de lectura](/tags/club-de-lectura/), [Matrimonio](/tags/matrimonio/), [Ficción Literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Latino américa](/tags/latino-america/), [Mujeres](/tags/mujeres/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Literatura latinoamericana](/tags/literatura-latinoamericana/), [Literatura hispana](/tags/literatura-hispana/), [Club de lectura](/tags/club-de-lectura/), [Matrimonio](/tags/matrimonio/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Latino américa](/tags/latino-america/), [Mujeres](/tags/mujeres/)
 - **Ficha en Goodreads:** [Tiempo muerto](https://www.goodreads.com/book/show/36250104-tiempo-muerto)
 
 ## Mi lectura

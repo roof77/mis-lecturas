@@ -14,7 +14,7 @@ tags:
 - Drogas
 - Contemporaneo
 - Literatura
-- Ficción Literaria
+- Ficción literaria
 toc: false
 id: 450
 autores:
@@ -46,7 +46,7 @@ Escrita en la cárcel y convertida en película de culto por Gus Van Sant, Drugs
 - **Idioma:** Spanish
 - **ISBN:** 8494680994 / 9788494680991
 - **Publicación original:** 1990
-- **Géneros:** [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Adicción](/tags/adiccion/), [Drogas](/tags/drogas/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Crimen](/tags/crimen/), [Adicción](/tags/adiccion/), [Drogas](/tags/drogas/), [Contemporaneo](/tags/contemporaneo/), [Literatura](/tags/literatura/), [Ficción literaria](/tags/ficcion-literaria/)
 - **Ficha en Goodreads:** [Drugstore cowboy](https://www.goodreads.com/book/show/40716911-drugstore-cowboy)
 
 ## Mi lectura

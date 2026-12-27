@@ -12,7 +12,7 @@ tags:
 - Club de lectura
 - África
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Feminismo
 - Nigeria
 - Raza
@@ -53,7 +53,7 @@ Americanah, que recoge el término burlón con que los nigerianos se refieren a 
 - **Idioma:** Spanish
 - **ISBN:** 8439728123 / 9788439728122
 - **Publicación original:** 2013-05-14
-- **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [África](/tags/africa/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Feminismo](/tags/feminismo/), [Nigeria](/tags/nigeria/), [Raza](/tags/raza/), [Romance](/tags/romance/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [África](/tags/africa/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Feminismo](/tags/feminismo/), [Nigeria](/tags/nigeria/), [Raza](/tags/raza/), [Romance](/tags/romance/)
 - **Personajes:** Ifemelu, Obinze Maduewesi , Blaine (Americanah), Shan, Curt (Americanah), Aunty Uju, Dike, Ginika, Emenike, Ranyinudo
 - **Lugares:** Lagos (Nigeria), London, England, Princeton, New Jersey (United States), The United States of America, Nigeria, New Jersey (United States), England, United Kingdom, Africa
 - **Premios ganados:** Chicago Tribune Heartland Prize (2013), National Book Critics Circle Award (2013)

@@ -13,7 +13,6 @@ tags:
 - Terror
 - Relatos
 - Ficción
-- Ciencia Ficción
 - Antología
 - Colecciones
 - Ficción especulativa
@@ -51,7 +50,7 @@ Martin es además un maestro para combinar géneros: «Tráfico de piel» es un 
 - **Idioma:** Spanish
 - **ISBN:** 6073161255 / 9786073161251
 - **Publicación original:** 1981-12-01
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Antología](/tags/antologia/), [Colecciones](/tags/colecciones/), [Ficción especulativa](/tags/ficcion-especulativa/), [Colección de relatos](/tags/coleccion-de-relatos/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Antología](/tags/antologia/), [Colecciones](/tags/colecciones/), [Ficción especulativa](/tags/ficcion-especulativa/), [Colección de relatos](/tags/coleccion-de-relatos/)
 - **Premios ganados:** Locus Award (1982)
 - **Ficha en Goodreads:** [Los reyes de la arena: Cuentos de terror](https://www.goodreads.com/book/show/37118735-los-reyes-de-la-arena)
 

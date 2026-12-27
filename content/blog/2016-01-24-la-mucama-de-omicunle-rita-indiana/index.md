@@ -16,8 +16,7 @@ tags:
 - Viaje en el tiempo
 - Distopía
 - Cambio climático
-- Novella
-- Ciencia Ficción
+- Novela breve
 toc: false
 id: 172
 autores:
@@ -47,7 +46,7 @@ Ya lo decíamos al principio: apabullante.
 - **Formato:** Paperback, 181 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2015-04-01
-- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Fantasía](/tags/fantasia/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Distopía](/tags/distopia/), [Cambio climático](/tags/cambio-climatico/), [Novella](/tags/novella/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Fantasía](/tags/fantasia/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Distopía](/tags/distopia/), [Cambio climático](/tags/cambio-climatico/), [Novela breve](/tags/novela-breve/)
 - **Nominaciones:** BTBA Best Translated Book Award (2020)
 - **Ficha en Goodreads:** [La mucama de Omicunlé](https://www.goodreads.com/book/show/25477041-la-mucama-de-omicunl)
 

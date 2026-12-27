@@ -10,7 +10,7 @@ tags:
 - Libros
 - Ficción
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Salud mentál
 - Club de lectura
 - Adultos
@@ -46,7 +46,7 @@ En Mi año de descanso y relajación, Ottessa Moshfegh hace de Manhattan el epic
 - **Idioma:** Spanish
 - **ISBN:** 8420434906 / 9788420434902
 - **Publicación original:** 2018-07-10
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Salud mentál](/tags/salud-mental/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Novela](/tags/novela/), [Ficción adulta](/tags/ficcion-adulta/), [Nueva York](/tags/nueva-york/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Salud mentál](/tags/salud-mental/), [Club de lectura](/tags/club-de-lectura/), [Adultos](/tags/adultos/), [Novela](/tags/novela/), [Ficción adulta](/tags/ficcion-adulta/), [Nueva York](/tags/nueva-york/)
 - **Lugares:** New York City, New York (United States), Manhattan, New York City, New York (United States), Upper East Side, New York City, New York (United States)
 - **Nominaciones:** Wellcome Book Prize (2019), Goodreads Choice Award (2018), Readers' Favorite Fiction (2018)
 - **Ficha en Goodreads:** [Mi año de descanso y relajación](https://www.goodreads.com/book/show/43185028-mi-a-o-de-descanso-y-relajaci-n)

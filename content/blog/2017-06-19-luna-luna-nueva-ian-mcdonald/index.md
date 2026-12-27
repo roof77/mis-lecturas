@@ -11,10 +11,9 @@ tags:
 - Ciencia ficción
 - Ficción
 - Espacio
-- Space Opera
+- Space opera
 - Fantasía
 - Ficción especulativa
-- Ciencia Ficción
 - Adultos
 toc: false
 id: 251
@@ -64,7 +63,7 @@ Ian McDonald nació en Manchester en 1960, hijo de madre irlandesa y padre escoc
 - **Idioma:** Spanish
 - **ISBN:** 8466659331 / 9788466659338
 - **Publicación original:** 2015-09-17
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Espacio](/tags/espacio/), [Space Opera](/tags/space-opera/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Adultos](/tags/adultos/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Espacio](/tags/espacio/), [Space opera](/tags/space-opera/), [Fantasía](/tags/fantasia/), [Ficción especulativa](/tags/ficcion-especulativa/), [Adultos](/tags/adultos/)
 - **Lugares:** The Moon
 - **Nominaciones:** British Science Fiction Association Award (2015), John W. Campbell Memorial Award (2016), Grand Prix de l'Imaginaire (2019)
 - **Ficha en Goodreads:** [Luna: Luna nueva](https://www.goodreads.com/book/show/29914911-luna)

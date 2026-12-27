@@ -13,7 +13,7 @@ tags:
 - Clásico
 - Ficción histórica
 - Literatura
-- Ficción Literaria
+- Ficción literaria
 - Novela
 - Literatura canadiense
 - Colegio
@@ -50,7 +50,7 @@ El quinto en discordia es una muestra de la maestría de Davies para la novela: 
 - **Idioma:** Spanish
 - **ISBN:** 8493431567 / 9788493431563
 - **Publicación original:** 1970
-- **Géneros:** [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Ficción Literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura canadiense](/tags/literatura-canadiense/), [Colegio](/tags/colegio/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Clásico](/tags/clasico/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura canadiense](/tags/literatura-canadiense/), [Colegio](/tags/colegio/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Dunstan Ramsay, Boy Staunton
 - **Premios ganados:** Premi Llibreter de narrativa (2006)
 - **Ficha en Goodreads:** [El quinto en discordia](https://www.goodreads.com/book/show/74421.El_quinto_en_discordia)

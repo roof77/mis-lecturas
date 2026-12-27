@@ -16,7 +16,6 @@ tags:
 - Thriller
 - Adultos
 - Aventuras
-- Ciencia Ficción
 toc: false
 id: 698
 autores:
@@ -66,7 +65,7 @@ Proyecto Hail Mary, una aventura interestelar irresistible como solo Andy Weir p
 - **Idioma:** Spanish
 - **ISBN:** 8418037016 / 9788418037016
 - **Publicación original:** 2021-05-04
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Espacio](/tags/espacio/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/)
 - **Personajes:** Ryland Grace, Rocky, Eva Stratt
 - **Lugares:** Tau Ceti System, Outer Space
 - **Premios ganados:** Geffen Award (2023), Audie Award (2022), Nutmeg Book Award (2025), Goodreads Choice Award (2021), Green Mountain Book Award (2023)

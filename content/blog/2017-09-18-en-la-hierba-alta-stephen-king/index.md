@@ -12,7 +12,7 @@ tags:
 - Relatos
 - Ficción
 - Thriller
-- Novella
+- Novela breve
 - Fantasía
 - Adultos
 - Paranormal
@@ -57,7 +57,7 @@ Una historia terrorífica narrada con la maestría insuperable de Stephen King.
 - **Idioma:** Spanish
 - **ISBN:** 9788415597742
 - **Publicación original:** 2012-10-09
-- **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Novella](/tags/novella/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/)
+- **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Novela breve](/tags/novela-breve/), [Fantasía](/tags/fantasia/), [Adultos](/tags/adultos/), [Paranormal](/tags/paranormal/)
 - **Premios ganados:** This is Horror Award (2012)
 - **Ficha en Goodreads:** [En la hierba alta](https://www.goodreads.com/book/show/18755202-en-la-hierba-alta)
 

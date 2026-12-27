@@ -13,7 +13,7 @@ tags:
 - Contemporaneo
 - Literatura japanesa
 - Feminismo
-- Ficción Literaria
+- Ficción literaria
 - Literatura asiática
 - Ásia
 - Club de lectura
@@ -50,7 +50,7 @@ Diario de un vacío se llevó el premio de los libreros a mejor debut en Japón.
 - **Idioma:** Spanish
 - **ISBN:** 8499989047 / 9788499989044
 - **Publicación original:** 2020-12-02
-- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Contemporaneo](/tags/contemporaneo/), [Literatura japanesa](/tags/literatura-japanesa/), [Feminismo](/tags/feminismo/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Japón](/tags/japon/), [Contemporaneo](/tags/contemporaneo/), [Literatura japanesa](/tags/literatura-japanesa/), [Feminismo](/tags/feminismo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** Tokyo (Japan), Japan
 - **Premios ganados:** Dazai Osamu Prize 太宰治賞 (2020)
 - **Ficha en Goodreads:** [Diario de un vacío](https://www.goodreads.com/book/show/59732139-diario-de-un-vac-o)

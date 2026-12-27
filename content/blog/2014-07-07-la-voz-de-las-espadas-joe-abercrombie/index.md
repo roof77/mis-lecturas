@@ -15,7 +15,7 @@ tags:
 - Fantasía oscura
 - Adultos
 - Aventuras
-- Ciencia Ficción
+- Ciencia ficción
 - Mágia
 toc: false
 id: 50
@@ -53,7 +53,7 @@ Sus historias se entrelazan en una fantasía negra repleta de acción y personaj
 - **Idioma:** Spanish
 - **ISBN:** 8420682489 / 9788420682488
 - **Publicación original:** 2006-05-04
-- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Fantasía épica](/tags/fantasia-epica/), [Alta fantasía](/tags/alta-fantasia/), [Fantasía oscura](/tags/fantasia-oscura/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/), [Ciencia Ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/)
+- **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Fantasía épica](/tags/fantasia-epica/), [Alta fantasía](/tags/alta-fantasia/), [Fantasía oscura](/tags/fantasia-oscura/), [Adultos](/tags/adultos/), [Aventuras](/tags/aventuras/), [Ciencia ficción](/tags/ciencia-ficcion/), [Mágia](/tags/magia/)
 - **Personajes:** Logen Ninefingers, Jezal dan Luthar, Ferro Maljinn, The Dogman, Shylo Vitari, Bayaz, Malacus Quai, Ardee West, Collem West, Black Dow
 - **Nominaciones:** Locus Award (2007), Compton Crook Award (2008), Tähtifantasia Award (2010)
 - **Ficha en Goodreads:** [La voz de las espadas](https://www.goodreads.com/book/show/1794071.La_voz_de_las_espadas)

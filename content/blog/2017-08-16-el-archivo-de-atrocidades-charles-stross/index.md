@@ -16,7 +16,6 @@ tags:
 - Humor
 - Lovecraftiano
 - Thriller
-- Ciencia Ficción
 toc: false
 id: 259
 autores:
@@ -56,7 +55,7 @@ INCLUYE LA NOVELA CORTA GANADORA DEL PREMIO HUGO "LA JUNGLA DE CEMENTO".
 - **Idioma:** Spanish
 - **ISBN:** 8494702009 / 9788494702006
 - **Publicación original:** 2004
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía urbana](/tags/fantasia-urbana/), [Humor](/tags/humor/), [Lovecraftiano](/tags/lovecraftiano/), [Thriller](/tags/thriller/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Fantasía](/tags/fantasia/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía urbana](/tags/fantasia-urbana/), [Humor](/tags/humor/), [Lovecraftiano](/tags/lovecraftiano/), [Thriller](/tags/thriller/)
 - **Personajes:** Bob Howard, Dominique "Mo" O'Brien
 - **Lugares:** London, England
 - **Ficha en Goodreads:** [El archivo de atrocidades](https://www.goodreads.com/book/show/35287062-el-archivo-de-atrocidades)

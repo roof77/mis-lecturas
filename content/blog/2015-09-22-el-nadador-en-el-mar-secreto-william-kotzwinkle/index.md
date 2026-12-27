@@ -9,7 +9,7 @@ tags:
 - Lecturas
 - Libros
 - Ficción
-- Novella
+- Novela breve
 - Relatos
 - Drama
 - EEUU
@@ -46,7 +46,7 @@ El nadador en el mar secreto es la historia del arduo nacimiento de un niño con
 - **Idioma:** Spanish
 - **ISBN:** 8416259003 / 9788416259007
 - **Publicación original:** 1975
-- **Géneros:** [Ficción](/tags/ficcion/), [Novella](/tags/novella/), [Relatos](/tags/relatos/), [Drama](/tags/drama/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Colecciones](/tags/colecciones/), [Literatura hispana](/tags/literatura-hispana/), [Novela](/tags/novela/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Novela breve](/tags/novela-breve/), [Relatos](/tags/relatos/), [Drama](/tags/drama/), [EEUU](/tags/eeuu/), [Literatura](/tags/literatura/), [Colecciones](/tags/colecciones/), [Literatura hispana](/tags/literatura-hispana/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [El nadador en el mar secreto](https://www.goodreads.com/book/show/23572099-el-nadador-en-el-mar-secreto)
 
 ## Mi lectura

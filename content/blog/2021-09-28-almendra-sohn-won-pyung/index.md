@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Contemporaneo
 - Jovenes adultos
-- Ficción Literaria
+- Ficción literaria
 - Salud mentál
 - Literatura asiática
 - Coming of age
@@ -54,7 +54,7 @@ Una novela breve y lacerante en la que solo la empatía puede llevar a la espera
 - **Idioma:** Spanish
 - **ISBN:** 8499987915 / 9788499987910
 - **Publicación original:** 2017-03-31
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción Literaria](/tags/ficcion-literaria/), [Salud mentál](/tags/salud-mental/), [Literatura asiática](/tags/literatura-asiatica/), [Coming of age](/tags/coming-of-age/), [Ásia](/tags/asia/), [Club de lectura](/tags/club-de-lectura/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción literaria](/tags/ficcion-literaria/), [Salud mentál](/tags/salud-mental/), [Literatura asiática](/tags/literatura-asiatica/), [Coming of age](/tags/coming-of-age/), [Ásia](/tags/asia/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** 本屋大賞 (2020), 창비청소년문학상 (2016)
 - **Ficha en Goodreads:** [Almendra](https://www.goodreads.com/book/show/51484920-almendra)
 

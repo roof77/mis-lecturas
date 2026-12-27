@@ -14,7 +14,7 @@ tags:
 - Club de lectura
 - Crimen
 - Contemporaneo
-- Ficción Literaria
+- Ficción literaria
 - Dark Academia
 toc: false
 id: 761
@@ -47,7 +47,7 @@ Hipnótica y tremendamente actual, la nueva novela de Rebecca Makkai reflexiona 
 - **Idioma:** Spanish
 - **ISBN:** 8419261580 / 9788419261588
 - **Publicación original:** 2023-02-21
-- **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Contemporaneo](/tags/contemporaneo/), [Ficción Literaria](/tags/ficcion-literaria/), [Dark Academia](/tags/dark-academia/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Misterio](/tags/misterio/), [Thriller](/tags/thriller/), [Club de lectura](/tags/club-de-lectura/), [Crimen](/tags/crimen/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Dark Academia](/tags/dark-academia/)
 - **Personajes:** Bodie Kane, Thalia Keith, Fran Hoffbart, Omar Evans, Robbie Serenho, Jerome Wager, Denny Bloch, Dane Rubra, Britt Gwynne, Beth Docherty
 - **Lugares:** New Hampshire (United States)
 - **Premios ganados:** Libby Award (2024)

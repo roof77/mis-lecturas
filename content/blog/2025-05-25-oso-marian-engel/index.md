@@ -12,7 +12,7 @@ tags:
 - Canada
 - Clásico
 - Romance
-- Ficción Literaria
+- Ficción literaria
 - Club de lectura
 - Fantasía
 - Animales
@@ -49,7 +49,7 @@ En todos los sentidos. A pesar de las críticas que recibió por su controvertid
 - **Idioma:** Spanish
 - **ISBN:** 8415979568 / 9788415979562
 - **Publicación original:** 1976
-- **Géneros:** [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Clásico](/tags/clasico/), [Romance](/tags/romance/), [Ficción Literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Animales](/tags/animales/), [Literatura](/tags/literatura/), [Literatura canadiense](/tags/literatura-canadiense/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Canada](/tags/canada/), [Clásico](/tags/clasico/), [Romance](/tags/romance/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Fantasía](/tags/fantasia/), [Animales](/tags/animales/), [Literatura](/tags/literatura/), [Literatura canadiense](/tags/literatura-canadiense/)
 - **Premios ganados:** Governor General's Literary Awards / Prix littéraires du Gouverneur général (1976)
 - **Ficha en Goodreads:** [Oso](https://www.goodreads.com/book/show/25382522-oso)
 

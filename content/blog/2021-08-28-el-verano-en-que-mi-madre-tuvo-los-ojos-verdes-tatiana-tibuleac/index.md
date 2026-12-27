@@ -14,7 +14,7 @@ tags:
 - Literatura rumana
 - Novela
 - Rumanía
-- Ficción Literaria
+- Ficción literaria
 - Literatura hispana
 - Mujeres
 toc: false
@@ -49,7 +49,7 @@ Aleksy aún recuerda el último verano que pasó con su madre. Han transcurrido 
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2017
-- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Drama](/tags/drama/), [Literatura rumana](/tags/literatura-rumana/), [Novela](/tags/novela/), [Rumanía](/tags/rumania/), [Ficción Literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Mujeres](/tags/mujeres/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Drama](/tags/drama/), [Literatura rumana](/tags/literatura-rumana/), [Novela](/tags/novela/), [Rumanía](/tags/rumania/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura hispana](/tags/literatura-hispana/), [Mujeres](/tags/mujeres/)
 - **Lugares:** France
 - **Premios ganados:** Premio Novela Europea Casino de Santiago (2020)
 - **Ficha en Goodreads:** [El verano en que mi madre tuvo los ojos verdes](https://www.goodreads.com/book/show/44289602-el-verano-en-que-mi-madre-tuvo-los-ojos-verdes)

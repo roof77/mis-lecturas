@@ -11,7 +11,7 @@ tags:
 - Ficción
 - Irlanda
 - Literatura irlandesa
-- Ficción Literaria
+- Ficción literaria
 - Coming of age
 - Novela
 - Contemporaneo
@@ -49,7 +49,7 @@ La novela no está dividida en capítulos, sino en numerosas viñetas que no sig
 - **Idioma:** Spanish
 - **ISBN:** 842399659X / 9788423996599
 - **Publicación original:** 1993
-- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción Literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/)
+- **Géneros:** [Ficción](/tags/ficcion/), [Irlanda](/tags/irlanda/), [Literatura irlandesa](/tags/literatura-irlandesa/), [Ficción literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Contemporaneo](/tags/contemporaneo/), [Ficción histórica](/tags/ficcion-historica/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/)
 - **Personajes:** Paddy Clarke
 - **Lugares:** Barrytown (Ireland)
 - **Premios ganados:** Booker Prize (1993)

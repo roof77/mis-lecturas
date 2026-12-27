@@ -9,13 +9,12 @@ tags:
 - Lecturas
 - Libros
 - Ciencia ficción
-- Novella
+- Novela breve
 - Ficción
-- Space Opera
+- Space opera
 - Espacio
 - Fantasía
 - Queer
-- Ciencia Ficción
 toc: false
 id: 370
 autores:
@@ -46,7 +45,7 @@ Penned in on all sides, Mariam chases rumors to find the one who sold her out. T
 - **Idioma:** English
 - **ISBN:** 0765395088 / 9780765395085
 - **Publicación original:** 2017-05-09
-- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Novella](/tags/novella/), [Ficción](/tags/ficcion/), [Space Opera](/tags/space-opera/), [Espacio](/tags/espacio/), [Fantasía](/tags/fantasia/), [Queer](/tags/queer/), [Ciencia Ficción](/tags/ciencia-ficcion/)
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Novela breve](/tags/novela-breve/), [Ficción](/tags/ficcion/), [Space opera](/tags/space-opera/), [Espacio](/tags/espacio/), [Fantasía](/tags/fantasia/), [Queer](/tags/queer/)
 - **Ficha en Goodreads:** [Killing Gravity](https://www.goodreads.com/book/show/33091587-killing-gravity)
 
 ## Mi lectura
