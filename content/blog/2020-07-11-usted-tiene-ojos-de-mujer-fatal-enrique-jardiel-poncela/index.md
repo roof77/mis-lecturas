@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Teatro
+- Comedia
 toc: false
 id: 435
 autores:
@@ -30,6 +32,7 @@ Sergio Hernán es un conquistador que tras seducir a las mujeres y gozar de ella
 - **Autor:** [Enrique Jardiel Poncela](/autores/enrique-jardiel-poncela/)
 - **Formato:** ebook, 80 páginas
 - **Idioma:** Spanish
+- **Géneros:** [Teatro](/tags/teatro/), [Comedia](/tags/comedia/)
 - **Ficha en Goodreads:** [Usted tiene ojos de mujer fatal](https://www.goodreads.com/book/show/18301011-usted-tiene-ojos-de-mujer-fatal)
 
 ## Mi lectura

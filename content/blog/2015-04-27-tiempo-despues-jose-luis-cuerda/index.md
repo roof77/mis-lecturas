@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Distopía
 toc: false
 id: 108
 autores:
@@ -39,6 +40,7 @@ Los demás personajes, por decenas, tejen una urdimbre, o población humana, en 
 - **Formato:** Paperback, 141 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2015-04-01
+- **Géneros:** [Distopía](/tags/distopia/)
 - **Ficha en Goodreads:** [Tiempo después](https://www.goodreads.com/book/show/25438440-tiempo-despu-s)
 
 ## Mi lectura

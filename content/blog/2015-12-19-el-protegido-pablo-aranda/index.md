@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Narrativa
 toc: false
 id: 160
 autores:
@@ -35,6 +36,7 @@ Esta es una novela policiaca, de las buenas, de las que no puedes dejar de leer 
 - **Idioma:** Spanish
 - **ISBN:** 8415996861 / 9788415996866
 - **Publicación original:** 2015-04-15
+- **Géneros:** [Narrativa](/tags/narrativa/)
 - **Ficha en Goodreads:** [El protegido](https://www.goodreads.com/book/show/25394047-el-protegido)
 
 ## Mi lectura

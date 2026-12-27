@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Viñetas
+- Economía
 toc: false
 id: 167
 autores:
@@ -35,6 +37,7 @@ nota: '3'
 - **Idioma:** Spanish
 - **ISBN:** 8415625103 / 9788415625100
 - **Publicación de esta edición:** 2012-01-01
+- **Géneros:** [Viñetas](/tags/vinetas/), [Economía](/tags/economia/)
 - **Ficha en Goodreads:** [El dinero en The New Yorker](https://www.goodreads.com/book/show/25135673-el-dinero-en-the-new-yorker)
 
 ## Mi lectura

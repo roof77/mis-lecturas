@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Ensayo
+- Música
 toc: false
 id: 802
 autores:
@@ -35,6 +37,7 @@ Edición de David Bizarro y Servando Rocha ¡La cara b de la historia oficial de
 - **Idioma:** Spanish
 - **ISBN:** 9791399162400
 - **Publicación de esta edición:** 2026-02-09
+- **Géneros:** [Ensayo](/tags/ensayo/), [Música](/tags/musica/)
 - **Ficha en Goodreads:** [Brutalismos: Enciclopedia De Músicas Secretas y Vandalismo Pop](https://www.goodreads.com/book/show/247095885-brutalismos)
 
 ## Mi lectura

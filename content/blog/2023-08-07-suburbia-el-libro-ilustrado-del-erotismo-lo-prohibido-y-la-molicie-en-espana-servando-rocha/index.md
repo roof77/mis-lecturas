@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Libro ilustrado
+- Erotismo
 toc: false
 id: 594
 autores:
@@ -35,6 +37,7 @@ Un espectacular recorrido ilustrado por nuestros mundos más oscuros y «deprava
 - **Idioma:** Spanish
 - **ISBN:** 8412693612 / 9788412693614
 - **Publicación de esta edición:** 2023-05-25
+- **Géneros:** [Libro ilustrado](/tags/libro-ilustrado/), [Erotismo](/tags/erotismo/)
 - **Ficha en Goodreads:** [Suburbia. El libro ilustrado del erotismo, lo prohibido y la molicie en España](https://www.goodreads.com/book/show/148791985-suburbia-el-libro-ilustrado-del-erotismo-lo-prohibido-y-la-molicie-en)
 
 ## Mi lectura

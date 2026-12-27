@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Música
 toc: false
 id: 52
 autores:
@@ -39,6 +40,7 @@ Cuando el compositor nazi Norbert Schultze puso música a un poema escrito en la
 - **Idioma:** Spanish
 - **ISBN:** 8496879283 / 9788496879287
 - **Publicación original:** 2008
+- **Géneros:** [Música](/tags/musica/)
 - **Ficha en Goodreads:** [Lili Marleen: Canción de amor y muerte](https://www.goodreads.com/book/show/13198221-lili-marleen)
 
 ## Mi lectura

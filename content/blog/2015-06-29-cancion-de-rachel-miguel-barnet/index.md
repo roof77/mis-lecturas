@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
+- Testimonio
 toc: false
 id: 121
 autores:
@@ -37,6 +39,7 @@ Canción de Rachel cuenta la azarosa existencia de una vedette durante los rutil
 - **Idioma:** Spanish
 - **ISBN:** 8492663510 / 9788492663514
 - **Publicación original:** 1991
+- **Géneros:** [Novela](/tags/novela/), [Testimonio](/tags/testimonio/)
 - **Personajes:** Rachel Honeybourne (Beauty)
 - **Ficha en Goodreads:** [Canción de Rachel](https://www.goodreads.com/book/show/13595302-canci-n-de-rachel)
 

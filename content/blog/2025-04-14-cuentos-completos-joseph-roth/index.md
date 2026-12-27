@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Relatos
 toc: false
 id: 733
 autores:
@@ -35,6 +36,7 @@ En apenas dos décadas, Joseph Roth (1894-1939), uno de los escritores en lengua
 - **Idioma:** Spanish
 - **ISBN:** 8483933551 / 9788483933558
 - **Publicación de esta edición:** 2024-10-02
+- **Géneros:** [Relatos](/tags/relatos/)
 - **Ficha en Goodreads:** [Cuentos completos](https://www.goodreads.com/book/show/216572664-cuentos-completos)
 
 ## Mi lectura

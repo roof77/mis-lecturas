@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
 toc: false
 id: 812
 autores:
@@ -39,6 +40,7 @@ La autora recrea con meticulosidad una atmósfera doméstica opresiva en la que 
 - **Idioma:** Spanish
 - **ISBN:** 8412094352 / 9788412094350
 - **Publicación original:** 2020-02-26
+- **Géneros:** [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Me desperté con dos inviernos a los lados](https://www.goodreads.com/book/show/51892507-me-despert-con-dos-inviernos-a-los-lados)
 
 ## Mi lectura

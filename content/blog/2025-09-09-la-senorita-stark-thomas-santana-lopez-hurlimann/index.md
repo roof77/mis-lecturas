@@ -7,6 +7,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Narrativa
 toc: false
 id: 769
 autores:
@@ -34,6 +35,7 @@ Rare book
 - **Idioma:** Spanish
 - **ISBN:** 8493406813 / 9788493406813
 - **Publicación de esta edición:** 2004-01-01
+- **Géneros:** [Narrativa](/tags/narrativa/)
 - **Ficha en Goodreads:** [La señorita Stark](https://www.goodreads.com/book/show/107636876-la-se-orita-stark)
 
 ## Mi lectura

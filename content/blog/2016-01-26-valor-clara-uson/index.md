@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
 toc: false
 id: 173
 autores:
@@ -37,6 +38,7 @@ Sorprende y emociona la habilidad con que Clara Usón te mantiene en vilo hasta 
 - **Idioma:** Spanish
 - **ISBN:** 8432225185 / 9788432225185
 - **Publicación original:** 2015-10-14
+- **Géneros:** [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Valor](https://www.goodreads.com/book/show/25820374-valor)
 
 ## Mi lectura

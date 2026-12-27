@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Cuentos
 toc: false
 id: 30
 autores:
@@ -38,6 +39,7 @@ Los cuentos de Félix Romeo nos hieren y nos sanan como si fueran a la vez venen
 - **Idioma:** Spanish
 - **ISBN:** 849645777X / 9788496457775
 - **Publicación original:** 2012-10-01
+- **Géneros:** [Cuentos](/tags/cuentos/)
 - **Ficha en Goodreads:** [Todos los besos del mundo](https://www.goodreads.com/book/show/16096920-todos-los-besos-del-mundo)
 
 ## Mi lectura

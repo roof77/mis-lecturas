@@ -1,5 +1,5 @@
 ---
-title: '#412 · Autobiograf�a de un mierda'
+title: '#412 · Autobiografía de un mierda'
 summary: Todas las experiencias que llevaron al protagonista, un amante de la cultura underground, a convertirse en un ser
   antisocial que tiene un escueto mensaje para…
 date: '2019-11-23T23:59:59'
@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Autoficción
 toc: false
 id: 412
 autores:
@@ -35,7 +36,8 @@ Todas las experiencias que llevaron al protagonista, un amante de la cultura und
 - **Idioma:** Spanish
 - **ISBN:** 1074342860 / 9781074342869
 - **Publicación de esta edición:** 2019-07-20
-- **Ficha en Goodreads:** [Autobiograf�a de un mierda](https://www.goodreads.com/book/show/52529097-autobiograf-a-de-un-mierda)
+- **Géneros:** [Autoficción](/tags/autoficcion/)
+- **Ficha en Goodreads:** [Autobiografía de un mierda](https://www.goodreads.com/book/show/52529097-autobiograf-a-de-un-mierda)
 
 ## Mi lectura
 

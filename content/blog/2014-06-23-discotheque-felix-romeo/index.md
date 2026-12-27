@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
 toc: false
 id: 43
 autores:
@@ -35,6 +36,7 @@ Discothèque es una comedia negra y coral. La parodia de géneros, el culebrón
 - **Idioma:** Spanish
 - **ISBN:** 8433924753 / 9788433924759
 - **Publicación original:** 2001
+- **Géneros:** [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Discothèque](https://www.goodreads.com/book/show/6845059-discoth-que)
 
 ## Mi lectura

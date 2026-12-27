@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
 toc: false
 id: 392
 autores:
@@ -37,6 +38,7 @@ Con una prosa sencilla y directa que unas veces recuerda a las autoras de la Alt
 - **Idioma:** Spanish
 - **ISBN:** 8417417141 / 9788417417147
 - **Publicación original:** 2019-05-09
+- **Géneros:** [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Había una fiesta](https://www.goodreads.com/book/show/44663371-hab-a-una-fiesta)
 
 ## Mi lectura

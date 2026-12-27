@@ -7,7 +7,10 @@ authors:
 - roof77
 tags:
 - Lecturas
-- Libros
+- Comics
+- Manga
+- Comedia
+- Terror
 toc: false
 id: 600
 autores:
@@ -36,6 +39,7 @@ Una versión totalmente alocada de este personaje universal, en la cual Don Drá
 - **Idioma:** Spanish
 - **ISBN:** 8411403602 / 9788411407052
 - **Publicación de esta edición:** 2023-01-25
+- **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/), [Comedia](/tags/comedia/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [Don Drácula](https://www.goodreads.com/book/show/63038735-don-dr-cula)
 
 ## Mi lectura

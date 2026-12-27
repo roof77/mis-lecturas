@@ -10,6 +10,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Crianza
+- Antimanual
 toc: false
 id: 404
 autores:
@@ -43,6 +45,7 @@ Buenos días, buenas tardes y buenas noches, somos Los Prieto Flores y hemos cri
 - **Idioma:** Spanish
 - **ISBN:** 8417001999 / 9788417001995
 - **Publicación original:** 2019-05-16
+- **Géneros:** [Crianza](/tags/crianza/), [Antimanual](/tags/antimanual/)
 - **Ficha en Goodreads:** [¡No solo somos padres!: Un antimanual para ser padres y no perder la cabeza](https://www.goodreads.com/book/show/46114664-no-solo-somos-padres)
 
 ## Mi lectura

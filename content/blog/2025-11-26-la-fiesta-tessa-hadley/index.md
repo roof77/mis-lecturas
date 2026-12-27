@@ -11,6 +11,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela breve
 toc: false
 id: 785
 autores:
@@ -55,6 +56,7 @@ The Evening Standard
 - **Idioma:** Spanish
 - **ISBN:** 8410249642 / 9788410249646
 - **Publicación de esta edición:** 2025-09-29
+- **Géneros:** [Novela breve](/tags/novela-breve/)
 - **Ficha en Goodreads:** [La fiesta](https://www.goodreads.com/book/show/240706980-la-fiesta)
 
 ## Mi lectura

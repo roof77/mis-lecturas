@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Memorias
 toc: false
 id: 374
 autores:
@@ -35,6 +36,7 @@ En La vida cotidiana del dibujante under­ground, centrado en sus andanzas en la
 - **Idioma:** Catalan; Valencian
 - **ISBN:** 8433939548 / 9788433939548
 - **Publicación original:** 2018-06-01
+- **Géneros:** [Memorias](/tags/memorias/)
 - **Ficha en Goodreads:** [Sevilla y la Casita de las Pirañas](https://www.goodreads.com/book/show/41882221-sevilla-y-la-casita-de-las-pira-as)
 
 ## Mi lectura

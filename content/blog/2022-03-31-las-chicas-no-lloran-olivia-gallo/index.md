@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Cuentos
 toc: false
 id: 527
 autores:
@@ -37,6 +38,7 @@ Como una joven sabia, insobornable y piadosa, aguda y delicada, Olivia Gallo cue
 - **Idioma:** Spanish
 - **ISBN:** 8412478711 / 9788412478716
 - **Publicación de esta edición:** 2022-03-07
+- **Géneros:** [Cuentos](/tags/cuentos/)
 - **Ficha en Goodreads:** [Las chicas no lloran](https://www.goodreads.com/book/show/60581589-las-chicas-no-lloran)
 
 ## Mi lectura

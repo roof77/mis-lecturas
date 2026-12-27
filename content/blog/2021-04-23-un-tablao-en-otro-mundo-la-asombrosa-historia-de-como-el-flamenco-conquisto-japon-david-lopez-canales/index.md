@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Reportaje
+- Flamenco
 toc: false
 id: 453
 autores:
@@ -35,6 +37,7 @@ En los años 50 del siglo pasado comenzaron a viajar a Japón los flamencos espa
 - **Idioma:** Spanish
 - **ISBN:** 841362195X / 9788413621951
 - **Publicación original:** 2021-02-18
+- **Géneros:** [Reportaje](/tags/reportaje/), [Flamenco](/tags/flamenco/)
 - **Ficha en Goodreads:** [Un tablao en otro mundo: La asombrosa historia de cómo el flamenco conquistó Japón](https://www.goodreads.com/book/show/57108753-un-tablao-en-otro-mundo)
 
 ## Mi lectura

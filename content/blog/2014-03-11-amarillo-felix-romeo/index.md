@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
+- Autobiográfica
 toc: false
 id: 18
 autores:
@@ -35,6 +37,7 @@ El 27 de febrero de 1992 Chusé Izuel se tira por el balcón. Años después, F�
 - **Idioma:** Spanish
 - **ISBN:** 8486702844 / 9788486702847
 - **Publicación de esta edición:** 2008-01-01
+- **Géneros:** [Novela](/tags/novela/), [Autobiográfica](/tags/autobiografica/)
 - **Ficha en Goodreads:** [Amarillo](https://www.goodreads.com/book/show/6845058-amarillo)
 
 ## Mi lectura

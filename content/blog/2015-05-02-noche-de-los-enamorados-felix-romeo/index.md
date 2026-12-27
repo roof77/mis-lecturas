@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Novela
 toc: false
 id: 110
 autores:
@@ -37,6 +38,7 @@ En las anteriores palabras, Romeo hace referencia implícita a un asesinato que 
 - **Idioma:** Spanish
 - **ISBN:** 8439725752 / 9788439725756
 - **Publicación original:** 2012
+- **Géneros:** [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Noche de los enamorados](https://www.goodreads.com/book/show/13493645-noche-de-los-enamorados)
 
 ## Mi lectura

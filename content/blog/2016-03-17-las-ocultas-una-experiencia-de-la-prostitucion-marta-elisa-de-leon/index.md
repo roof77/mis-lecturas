@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Testimonio
+- Ciencias sociales
 toc: false
 id: 183
 autores:
@@ -35,6 +37,7 @@ Marta Elisa de León fue al infierno y volvió. El infierno era la mentira, la a
 - **Idioma:** Spanish
 - **ISBN:** 841542745X / 9788415427452
 - **Publicación original:** 2012
+- **Géneros:** [Testimonio](/tags/testimonio/), [Ciencias sociales](/tags/ciencias-sociales/)
 - **Ficha en Goodreads:** [Las ocultas. Una experiencia de la prostitución](https://www.goodreads.com/book/show/29434242-las-ocultas-una-experiencia-de-la-prostituci-n)
 
 ## Mi lectura

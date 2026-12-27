@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Ensayo
 toc: false
 id: 311
 autores:
@@ -37,6 +38,7 @@ Disfrazada de vieja incógnita en círculos amplios de la sociedad, creída como
 - **Idioma:** Spanish
 - **ISBN:** 8460834808 / 9788460834809
 - **Publicación de esta edición:** 2015-12-02
+- **Géneros:** [Ensayo](/tags/ensayo/)
 - **Ficha en Goodreads:** [¿Nos matan con heroína? Sobre la intoxicación farmacológica como arma de Estado](https://www.goodreads.com/book/show/29482468-nos-matan-con-hero-na-sobre-la-intoxicaci-n-farmacol-gica-como-arma-de)
 
 ## Mi lectura

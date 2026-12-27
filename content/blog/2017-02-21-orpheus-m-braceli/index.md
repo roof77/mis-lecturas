@@ -8,6 +8,9 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Ciencia ficción
+- Space opera
+- Novela social
 toc: false
 id: 237
 autores:
@@ -36,6 +39,7 @@ When his father was appointed to work on Minos, an asteroid in a dying galaxy, O
 - **Formato:** Paperback, 172 páginas
 - **Idioma:** Spanish
 - **Publicación original:** 2012-12-12
+- **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Space opera](/tags/space-opera/), [Novela social](/tags/novela-social/)
 - **Premios ganados:** Domingo Santos Award (2012)
 - **Ficha en Goodreads:** [Orpheus](https://www.goodreads.com/book/show/18370122-orpheus)
 

@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Crónica musical
 toc: false
 id: 28
 autores:
@@ -36,6 +37,7 @@ Retrato vivo, emotivo y directo (la obra fue escrita casi en el mismo momento en
 - **Idioma:** Spanish
 - **ISBN:** 8415414390 / 9788415414391
 - **Publicación original:** 2012-06-16
+- **Géneros:** [Crónica musical](/tags/cronica-musical/)
 - **Ficha en Goodreads:** [Música moderna](https://www.goodreads.com/book/show/21654488-m-sica-moderna)
 
 ## Mi lectura

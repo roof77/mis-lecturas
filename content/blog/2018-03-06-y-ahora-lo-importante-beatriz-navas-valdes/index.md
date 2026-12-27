@@ -8,6 +8,7 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Diario
 toc: false
 id: 296
 autores:
@@ -37,6 +38,7 @@ Bienvenidos a los diarios de Beatriz, una madrileña que ha cumplido 14 años en
 - **Idioma:** Spanish
 - **ISBN:** 8415451903 / 9788415451907
 - **Publicación de esta edición:** 2018-02-01
+- **Géneros:** [Diario](/tags/diario/)
 - **Ficha en Goodreads:** [Y ahora, lo importante](https://www.goodreads.com/book/show/38348401-y-ahora-lo-importante)
 
 ## Mi lectura

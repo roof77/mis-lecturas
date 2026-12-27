@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Empresa
+- Liderazgo
 toc: false
 id: 324
 autores:
@@ -35,6 +37,7 @@ Para alcanzar nuestras metas profesionales y personales debemos desear realment
 - **Idioma:** Spanish
 - **ISBN:** 849875254X / 9788498752540
 - **Publicación original:** 2012-11-08
+- **Géneros:** [Empresa](/tags/empresa/), [Liderazgo](/tags/liderazgo/)
 - **Ficha en Goodreads:** [Productividad personal en una semana](https://www.goodreads.com/book/show/20579027-productividad-personal-en-una-semana)
 
 ## Mi lectura

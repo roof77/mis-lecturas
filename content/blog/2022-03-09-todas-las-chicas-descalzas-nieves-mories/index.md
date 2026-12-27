@@ -8,6 +8,8 @@ authors:
 tags:
 - Lecturas
 - Libros
+- Terror
+- Relatos
 toc: false
 id: 521
 autores:
@@ -41,6 +43,7 @@ Todas están descalzas.
 - **Idioma:** Spanish
 - **ISBN:** 8412417437 / 9788412417432
 - **Publicación de esta edición:** 2021-10-28
+- **Géneros:** [Terror](/tags/terror/), [Relatos](/tags/relatos/)
 - **Ficha en Goodreads:** [Todas las chicas descalzas](https://www.goodreads.com/book/show/59519410-todas-las-chicas-descalzas)
 
 ## Mi lectura
