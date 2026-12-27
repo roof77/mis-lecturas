@@ -1,6 +1,9 @@
 ---
 title: '#1020 · El As enemigo: Guerra en el cielo'
-summary: Es el mejor en lo que hace... ¡Pero es el enemigo!
+summary: 'Libro en rústica con 96 páginas más cubiertas, en color. Número único de esta publicación.
+
+
+  Traduce la serie limitada estadounidense de 2 números Enemy Ace…'
 date: '2026-12-08T23:59:59'
 authors:
 - roof77
@@ -30,7 +33,11 @@ nota: Recomendable
 
 ## Sinopsis
 
-Es el mejor en lo que hace... ¡Pero es el enemigo!
+Libro en rústica con 96 páginas más cubiertas, en color. Número único de esta publicación.
+
+Traduce la serie limitada estadounidense de 2 números Enemy Ace: War in Heaven, publicada por DC Comics entre mayo y junio de 2001.
+
+Esta misma obra sería reeditada por Planeta-DeAgostini en 2009.
 
 ## Ficha del libro
 

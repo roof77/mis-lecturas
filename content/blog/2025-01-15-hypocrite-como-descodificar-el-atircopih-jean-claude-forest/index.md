@@ -1,6 +1,13 @@
 ---
 title: '#695 · Hypocrite: Cómo descodificar el Atircopih'
-summary: Una de las obras más POP del creador de Barbarella.
+summary: 'Un clásico del cómic pop, Hypocrite es bella, descarada y todo menos su
+
+  nombre.
+
+
+  Publicado originalmente en las páginas de France Soir y Pilote,
+
+  esta serie es…'
 date: '2025-01-15T23:59:59'
 authors:
 - roof77
@@ -24,7 +31,15 @@ nota: Bien
 
 ## Sinopsis
 
-Una de las obras más POP del creador de Barbarella.
+Un clásico del cómic pop, Hypocrite es bella, descarada y todo menos su
+nombre.
+
+Publicado originalmente en las páginas de France Soir y Pilote,
+esta serie es un delirio de color que nos remite a tiempos más felices,
+con todo el talento del creador de Barbarella.
+
+Un título que hace honor al nombre de la colección que lo alberga:
+Delicatessen en toda regla.
 
 ## Ficha del libro
 

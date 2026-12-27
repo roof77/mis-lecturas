@@ -1,6 +1,7 @@
 ---
 title: '#788 · Civil War: Integral'
-summary: Rare book
+summary: '¡La obra maestra que inspiró Capitán América: Civil War en un espectacular volumen integral! El Universo Marvel
+  está cambiando. Es tiempo de elegir: ¿De qué…'
 date: '2025-12-17T23:59:58'
 authors:
 - roof77
@@ -28,7 +29,7 @@ nota: Recomendable
 
 ## Sinopsis
 
-Rare book
+¡La obra maestra que inspiró Capitán América: Civil War en un espectacular volumen integral! El Universo Marvel está cambiando. Es tiempo de elegir: ¿De qué lado estás? Un conflicto que se ha estado labrando durante años estalla al fin, rompiendo en dos a la comunidad superheroica, y enfrentando a amigo contra amigo, hermano contra hermano. Spiderman, Los Vengadores, La Patrulla-X, Los Cuatro Fantásticos... todos se verán afectados. Todos deberán elegir su lugar en la guerra. Nadie está a salvo en la saga que cambió para siempre las reglas del juego.
 
 ## Ficha del libro
 

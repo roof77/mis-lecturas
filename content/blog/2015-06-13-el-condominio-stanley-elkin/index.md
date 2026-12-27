@@ -1,6 +1,7 @@
 ---
 title: '#116 · El condominio'
-summary: CONDOMINIO
+summary: Marshall Preminger, de treinta y siete años, soltero y con una carrera de profesor marcada por varios fracasos, recibe
+  una noticia que podría arreglar su…
 date: '2015-06-13T23:59:59'
 authors:
 - roof77
@@ -26,7 +27,7 @@ nota: '3'
 
 ## Sinopsis
 
-CONDOMINIO
+Marshall Preminger, de treinta y siete años, soltero y con una carrera de profesor marcada por varios fracasos, recibe una noticia que podría arreglar su desastrosa situación económica. La súbita muerte de su padre le deja un patrimonio, hasta ese momento desconocido, cuya pieza principal es un apartamento de lujo en un nuevo complejo residencial de Chicago. Al tomar posesión de la herencia Marshall se topa de frente con una comunidad de vecinos que ha transformado el complejo en una microestructura con sus propias reglas, autárquica e independiente. El condominio se revelará una trágica metáfora de la vida frente a la cual Marshall se encontrará totalmente indefenso.
 
 ## Ficha del libro
 
