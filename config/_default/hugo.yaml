@@ -16,6 +16,9 @@ cascade:
   - target:
       path: /blog/**
       kind: page
+    # No listar los libros en el menu del movil: se repetia la lista completa en cada pagina
+    sidebar:
+      hidden: true
     pager: true
     editable: true
     show_date: true

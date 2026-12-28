@@ -1,0 +1,48 @@
+{{- /*
+  Pagina de Estadisticas. Reproduce la plantilla single.html del tema, sin las
+  partes que esta pagina no usa, y antepone la subcarpeta del sitio
+  (/mis-lecturas/) a los href y src que empiezan por "/". Hace falta una
+  plantilla propia porque generar_estadisticas.py escribe esos enlaces en HTML,
+  y Hugo solo permite corregir uno a uno los enlaces escritos en Markdown.
+*/ -}}
+{{ define "main" }}
+<div class="mx-auto flex max-w-screen-xl">
+  {{ partial "components/sidebar.html" (dict "context" . "no_sidebar" true) }}
+  {{ partial "components/toc.html" . }}
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+    <main class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+
+      <h1 class="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title" data-pagefind-body>
+        {{- .Title -}}
+      </h1>
+
+      <div class="mt-4 mb-16">
+        <div class="text-gray-500 dark:text-gray-300 text-sm flex items-center flex-wrap gap-y-2">
+          <span class="mx-1">·</span>
+          <span class="mx-1">
+            {{ .ReadingTime }} {{ i18n "minute_read" }}
+          </span>
+        </div>
+        <div class="mt-3">
+          {{ partial "page_links_div.html" . }}
+        </div>
+      </div>
+
+      <div class="prose prose-slate lg:prose-xl dark:prose-invert" data-pagefind-body>
+        {{ with .Section }}
+          <span data-pagefind-filter="type" style="display:none;">{{ . }}</span>
+        {{ end }}
+        {{ .Content | replaceRE `((?:href|src)=")/([^/])` (printf "${1}%s${2}" (relURL "")) | safeHTML }}
+      </div>
+
+      {{ partial "components/last-edited.html" . }}
+
+      <div class="container mx-auto prose prose-slate lg:prose-xl dark:prose-invert mt-5">
+        {{ .Scratch.Set "invert_pager" true }}
+        {{ partial "page_footer" . }}
+      </div>
+
+    </main>
+  </article>
+</div>
+{{ end }}

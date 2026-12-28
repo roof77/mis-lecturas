@@ -1,0 +1,3 @@
+{{- /* Reduce un nombre a letras y numeros en minusculas, para poder compararlo
+       aunque Markdown haya cambiado comillas, guiones o puntos. */ -}}
+{{- return (. | htmlUnescape | lower | replaceRE `[^\p{L}\p{N}]+` "-") -}}

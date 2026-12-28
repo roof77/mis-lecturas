@@ -1,0 +1,33 @@
+{{- /*
+  Enlaces escritos en Markdown. Sustituye al render-link.html del tema.
+
+  Los enlaces internos del blog empiezan por "/" y no tienen en cuenta que el
+  sitio se publica bajo una subcarpeta (/mis-lecturas/). Aqui se corrigen al
+  compilar, sin modificar los ficheros de content/:
+
+  - /autores/... y /tags/...: se enlaza a la pagina real del termino, buscandola
+    por su nombre entre los terminos de la propia ficha. Asi funcionan tambien
+    los nombres cuya direccion no coincide con la del generador (J.K. Rowling).
+  - Cualquier otro enlace que empiece por "/": se le antepone la subcarpeta.
+*/ -}}
+{{- $destino := .Destination -}}
+{{- if and (hasPrefix $destino "/") (not (hasPrefix $destino "//")) -}}
+  {{- $destino = relURL (strings.TrimPrefix "/" $destino) -}}
+  {{- $partes := split (strings.Trim .Destination "/") "/" -}}
+  {{- $seccion := index $partes 0 -}}
+  {{- if and (eq (len $partes) 2) (in (slice "autores" "tags") $seccion) -}}
+    {{- $clave := partial "enlaces/clave-termino.html" .PlainText -}}
+    {{- $encontrado := false -}}
+    {{- range .PageInner.GetTerms $seccion -}}
+      {{- if and (not $encontrado) (eq (partial "enlaces/clave-termino.html" .LinkTitle) $clave) -}}
+        {{- $destino = .RelPermalink -}}
+        {{- $encontrado = true -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if not $encontrado -}}
+      {{- warnf "Enlace sin pagina de destino: %q (%s) en %s" .PlainText .Destination .PageInner.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $destino | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if hasPrefix $destino "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* sin salto de linea final */ -}}
