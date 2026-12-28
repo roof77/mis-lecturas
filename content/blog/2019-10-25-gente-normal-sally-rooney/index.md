@@ -44,6 +44,7 @@ Después de Conversaciones entre amigos, Sally Rooney vuelve a deslumbrarnos con
 - **Editorial:** Literatura Random House
 - **Formato:** Kindle Edition, 222 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8439736452 / 9788439736455
 - **Publicación original:** 2018-08-28
 - **Géneros:** [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/), [Irlanda](/tags/irlanda/), [Coming of age](/tags/coming-of-age/), [Adultos](/tags/adultos/), [Novela](/tags/novela/)
 - **Personajes:** Connell Waldron, Marianne Sheridan, Rachel Moran, Lorraine Waldron, Helen Brophy

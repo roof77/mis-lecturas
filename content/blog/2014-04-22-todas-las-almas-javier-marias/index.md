@@ -43,6 +43,7 @@ nota: Muy bien
 - **Editorial:** Alfaguara
 - **Formato:** Kindle Edition, 280 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8420490717 / 9788420490717
 - **Publicación original:** 1989
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [España](/tags/espana/), [Ficción literaria](/tags/ficcion-literaria/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Contemporaneo](/tags/contemporaneo/), [Clásicos modernos](/tags/clasicos-modernos/), [Clásico](/tags/clasico/), [Universidad](/tags/universidad/)
 - **Personajes:** Clare Bayes

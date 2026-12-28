@@ -36,6 +36,7 @@ Publicada originalmente por entregas de una página en un periódico de Montreal
 - **Editorial:** Inrevés SLL
 - **Formato:** Paperback, 48 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8493261505 / 9788493261504
 - **Publicación original:** 2000
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Canada](/tags/canada/), [Autobiografía](/tags/autobiografia/)
 - **Ficha en Goodreads:** [El caso de madame Paul](https://www.goodreads.com/book/show/57470153-el-caso-de-madame-paul)

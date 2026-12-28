@@ -39,6 +39,7 @@ La Pelirroja cuenta la fascinante historia de una joven, hija de un enterrador, 
 - **Editorial:** Editorial Periférica
 - **Formato:** Paperback, 153 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8493474622 / 9788493474621
 - **Publicación original:** 1878
 - **Géneros:** [Ficción](/tags/ficcion/), [Literatura portuguesa](/tags/literatura-portuguesa/), [Portugal](/tags/portugal/), [Romance](/tags/romance/)
 - **Ficha en Goodreads:** [La pelirroja](https://www.goodreads.com/book/show/30162057-la-pelirroja)

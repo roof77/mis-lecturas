@@ -42,6 +42,7 @@ Nathanael West (1904-1940) fue el último representante de la emblemática “Ge
 - **Editorial:** Alianza Editorial
 - **Formato:** Paperback, 153 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8420612014 / 9788420612010
 - **Publicación original:** 1933
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/), [Literatura](/tags/literatura/), [Siglo XX](/tags/siglo-xx/), [Novela breve](/tags/novela-breve/), [Ficción literaria](/tags/ficcion-literaria/), [Noir](/tags/noir/)
 - **Ficha en Goodreads:** [Miss Lonelyhearts](https://www.goodreads.com/book/show/18686686-miss-lonelyhearts)

@@ -47,6 +47,7 @@ A chimerical blend of magic, power, hope, and freedom that stretches across time
 - **Editorial:** Harper
 - **Formato:** ebook, 400 páginas
 - **Idioma:** English
+- **ISBN:** 0062292080 / 9780062292087
 - **Publicación original:** 2016-02-16
 - **Géneros:** [Terror](/tags/terror/), [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Ciencia ficción](/tags/ciencia-ficcion/), [Histórico](/tags/historico/), [Lovecraftiano](/tags/lovecraftiano/), [Club de lectura](/tags/club-de-lectura/), [Sobrenatural](/tags/sobrenatural/)
 - **Personajes:** Atticus Turner, George Berry, Montrose Turner, Letitia Dandridge

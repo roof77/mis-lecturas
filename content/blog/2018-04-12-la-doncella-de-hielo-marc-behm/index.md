@@ -37,6 +37,7 @@ Con gran originalidad y maestría narrativa, se combinan en esta obra dos géner
 - **Editorial:** Círculo de Lectores
 - **Formato:** Hardcover, 223 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8422627639 / 9788422627630
 - **Publicación original:** 1982
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Literatura alemana](/tags/literatura-alemana/), [Terror](/tags/terror/)
 - **Ficha en Goodreads:** [La doncella de hielo](https://www.goodreads.com/book/show/1331010.La_doncella_de_hielo)

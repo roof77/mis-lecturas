@@ -41,6 +41,7 @@ El padre de Alison, la protagonista (y autora del libro), es profesor de inglés
 - **Editorial:** Reservoir Books / Mondadori
 - **Formato:** Hardcover, 238 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8439721048 / 9788439721048
 - **Publicación original:** 2006-06-08
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Memorias](/tags/memorias/), [No Ficción](/tags/no-ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Biografía](/tags/biografia/), [Club de lectura](/tags/club-de-lectura/)
 - **Lugares:** Pennsylvania (United States)

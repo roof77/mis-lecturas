@@ -48,6 +48,7 @@ A todos, sin excepción, nos obsesiona algo. Mientras la sociedad considera defe
 - **Editorial:** Blackie Books
 - **Formato:** Cartoné, 312 páginas
 - **Idioma:** Spanish
+- **ISBN:** 841917291X / 9788419172914
 - **Publicación original:** 2022-09-27
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Psicología](/tags/psicologia/), [Salud mentál](/tags/salud-mental/), [Ciencia](/tags/ciencia/), [Salud](/tags/salud/), [Referencia](/tags/referencia/), [Medicina](/tags/medicina/)
 - **Ficha en Goodreads:** [Atlas de las Fobias y las Manías](https://www.goodreads.com/book/show/95317939-atlas-de-las-fobias-y-las-man-as)

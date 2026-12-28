@@ -46,6 +46,7 @@ La divertida traducción corre a cargo de Inma S. Andreu, quien ha trabajado has
 - **Editorial:** Fandogamia
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
+- **ISBN:** 8418419598 / 9788418419591
 - **Publicación original:** 2020-02-11
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Ficción](/tags/ficcion/), [Humor](/tags/humor/), [LGTBIQ+](/tags/lgtbiq/), [Coming of age](/tags/coming-of-age/), [Queer](/tags/queer/)
 - **Personajes:** Susan Ptolemy, Karen Shaw, Daisy Wooton, Esther de Groot, Ed Gemmell, Graham McGraw, Dean Thompson, Nina Archer

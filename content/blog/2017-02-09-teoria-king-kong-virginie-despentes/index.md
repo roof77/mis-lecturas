@@ -51,7 +51,7 @@ La diva destroy punk de las letras francesas, escritora de novelas en las que la
 - **Editorial:** Melusina
 - **Formato:** Paperback, 126 páginas
 - **Idioma:** Spanish
-- **ISBN:** 8496614271 / 9788496614765
+- **ISBN:** 849661476X / 9788496614765
 - **Publicación original:** 2006-10-04
 - **Géneros:** [Feminismo](/tags/feminismo/), [No Ficción](/tags/no-ficcion/), [Ensayo](/tags/ensayo/), [Francia](/tags/francia/), [Mujeres](/tags/mujeres/), [Política](/tags/politica/), [Filosofía](/tags/filosofia/), [Queer](/tags/queer/), [Género](/tags/genero/), [Literatura francesa](/tags/literatura-francesa/)
 - **Premios ganados:** Lambda Literary Award (2011)

@@ -44,6 +44,7 @@ Así arranca esta preciosa novela de Hirokazu Kore-eda sobre una familia que, co
 - **Editorial:** Nocturna
 - **Formato:** Paperback, 232 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8416858950 / 9788416858958
 - **Publicación original:** 2018-05-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Drama](/tags/drama/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Ásia](/tags/asia/)
 - **Personajes:** Osamu Shibata, Nobuyo Shibata, Shota Shibata, Yuri

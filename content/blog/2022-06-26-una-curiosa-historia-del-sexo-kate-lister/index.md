@@ -45,6 +45,7 @@ Basado en el popular proyecto de investigación Whores of Yore (Putas de Antaño
 - **Editorial:** Capitán Swing
 - **Formato:** Rústica con solapas, 400 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8412458001 / 9788412458008
 - **Publicación original:** 2020-02-06
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Feminismo](/tags/feminismo/), [Sexualidad](/tags/sexualidad/), [Ciencia](/tags/ciencia/), [Sociología](/tags/sociologia/), [Histórico](/tags/historico/), [Humor](/tags/humor/), [Adultos](/tags/adultos/)
 - **Ficha en Goodreads:** [Una Curiosa Historia del Sexo](https://www.goodreads.com/book/show/61151436-una-curiosa-historia-del-sexo)

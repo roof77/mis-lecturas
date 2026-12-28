@@ -36,6 +36,7 @@ Eh, pero que nada cambie también tiene su parte buena: ¡Peter Bagge sigue sien
 - **Editorial:** La Cúpula
 - **Formato:** Paperback, 132 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8478339809 / 9788478339808
 - **Publicación original:** 2012-05-01
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Odio Integral Vol. 6](https://www.goodreads.com/book/show/56895328-odio-integral-vol-6)

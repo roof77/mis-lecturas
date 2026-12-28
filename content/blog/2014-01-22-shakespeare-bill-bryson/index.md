@@ -44,6 +44,7 @@ nota: 3,75
 - **Editorial:** RBA Libros
 - **Formato:** Kindle Edition, 187 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8490067341 / 9788490067345
 - **Publicación original:** 2007
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Historia](/tags/historia/), [Shakespeare](/tags/shakespeare/), [Histórico](/tags/historico/), [Memorias](/tags/memorias/), [Humor](/tags/humor/), [Literatura](/tags/literatura/), [Literatura británica](/tags/literatura-britanica/)
 - **Personajes:** William Shakespeare

@@ -42,7 +42,7 @@ A través de líneas finas y desgastadas, de representaciones degradadas y desco
 - **Editorial:** Alpha Decay
 - **Formato:** Paperback, 96 páginas
 - **Idioma:** Spanish
-- **ISBN:** 8412295542 / 9788412295542
+- **ISBN:** 8412295544 / 9788412295542
 - **Publicación original:** 2020-08-25
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Gótico](/tags/gotico/), [Adultos](/tags/adultos/), [Ficción histórica](/tags/ficcion-historica/)
 - **Ficha en Goodreads:** [Visión](https://www.goodreads.com/book/show/59110540-visi-n)

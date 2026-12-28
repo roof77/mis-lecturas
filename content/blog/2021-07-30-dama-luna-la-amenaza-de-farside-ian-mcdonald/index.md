@@ -53,6 +53,7 @@ Ambientada en el universo de la trilogía Luna, la novela funciona como obra ind
 - **Editorial:** Ed. Apache Libros
 - **Formato:** Paperback, 186 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8412203178 / 9788412203172
 - **Publicación original:** 2019-11-12
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Novela breve](/tags/novela-breve/), [Ficción](/tags/ficcion/), [Jovenes adultos](/tags/jovenes-adultos/), [Relatos](/tags/relatos/), [Espacio](/tags/espacio/), [Distopía](/tags/distopia/), [Space opera](/tags/space-opera/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Dama Luna. La amenaza de Farside](https://www.goodreads.com/book/show/54361178-dama-luna-la-amenaza-de-farside)

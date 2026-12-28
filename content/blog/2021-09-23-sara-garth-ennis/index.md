@@ -43,7 +43,7 @@ nota: '3'
 - **Editorial:** Panini Comics
 - **Formato:** Cartoné, 152 páginas
 - **Idioma:** Spanish
-- **ISBN:** 8413346823 / 9788413346823
+- **ISBN:** 8413346827 / 9788413346823
 - **Publicación original:** 2018-10-01
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Guerra](/tags/guerra/), [Rusia](/tags/rusia/), [Segunda guerra mundial](/tags/segunda-guerra-mundial/)
 - **Ficha en Goodreads:** [Sara](https://www.goodreads.com/book/show/56554824-sara)

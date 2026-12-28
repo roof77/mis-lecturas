@@ -45,6 +45,7 @@ nota: Recomendable
 - **Editorial:** BOOM! - BOOM! Box
 - **Formato:** Kindle Edition, 26 páginas
 - **Idioma:** English
+- **ISBN:** 1613986904 / 9781613986905
 - **Publicación original:** 2014-09-03
 - **Géneros:** [Comics](/tags/comics/), [Novela gráfica](/tags/novela-grafica/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Aventuras](/tags/aventuras/), [Ficción](/tags/ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/)
 - **Ficha en Goodreads:** [Lumberjanes: Friendship to the Craft](https://www.goodreads.com/book/show/25233409-lumberjanes)

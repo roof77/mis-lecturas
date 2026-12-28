@@ -46,6 +46,7 @@ En Del color de la leche, Nell Leyshon ha recreado con una belleza trágica un m
 - **Editorial:** Sexto Piso
 - **Formato:** Paperback, 174 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8415601344 / 9788415601340
 - **Publicación original:** 2012-05-31
 - **Géneros:** [Ficción histórica](/tags/ficcion-historica/), [Ficción](/tags/ficcion/), [Histórico](/tags/historico/), [Club de lectura](/tags/club-de-lectura/), [Drama](/tags/drama/), [Novela](/tags/novela/), [Literatura británica](/tags/literatura-britanica/), [Ficción literaria](/tags/ficcion-literaria/), [Adultos](/tags/adultos/)
 - **Premios ganados:** Jerwood Fiction Uncovered Prize (2013)

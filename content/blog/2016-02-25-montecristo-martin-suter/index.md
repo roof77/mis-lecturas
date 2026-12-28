@@ -41,6 +41,7 @@ Jonas es un suizo de poco más de cuarenta años que trabaja como videorreporter
 - **Editorial:** Libros del Asteroide
 - **Formato:** Kindle Edition, 320 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8416213569 / 9788416213566
 - **Publicación original:** 2015
 - **Géneros:** [Ficción](/tags/ficcion/), [Thriller](/tags/thriller/), [Literatura alemana](/tags/literatura-alemana/), [Crimen](/tags/crimen/), [Contemporaneo](/tags/contemporaneo/), [Misterio](/tags/misterio/), [Clásico](/tags/clasico/), [Novela](/tags/novela/)
 - **Ficha en Goodreads:** [Montecristo](https://www.goodreads.com/book/show/26807496-montecristo)

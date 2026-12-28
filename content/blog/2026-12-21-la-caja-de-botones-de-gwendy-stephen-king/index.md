@@ -48,6 +48,7 @@ Pero un día, al llegar a lo alto, mientras recupera el aliento con la cara roja
 - **Editorial:** SUMA
 - **Formato:** Kindle Edition, 130 páginas
 - **Idioma:** Spanish; Castilian
+- **ISBN:** 849129242X / 9788491292425
 - **Publicación original:** 2017-05-16
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [Fantasía](/tags/fantasia/), [Misterio](/tags/misterio/), [Novela breve](/tags/novela-breve/), [Thriller](/tags/thriller/), [Relatos](/tags/relatos/), [Paranormal](/tags/paranormal/), [Adultos](/tags/adultos/)
 - **Personajes:** Gwendy Peterson

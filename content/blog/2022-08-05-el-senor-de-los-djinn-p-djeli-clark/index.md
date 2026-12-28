@@ -54,7 +54,7 @@ Este volumen contiene Muerte de un djinn en El Cairo, el primer relato ambientad
 - **Editorial:** Duermevela
 - **Formato:** Paperback, 523 páginas
 - **Idioma:** Spanish
-- **ISBN:** 9788412572 / 9788412572506
+- **ISBN:** 8412572505 / 9788412572506
 - **Publicación original:** 2021-05-11
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ficción histórica](/tags/ficcion-historica/), [Steampunk](/tags/steampunk/), [Misterio](/tags/misterio/), [Queer](/tags/queer/), [Histórico](/tags/historico/), [LGTBIQ+](/tags/lgtbiq/), [Ciencia ficción](/tags/ciencia-ficcion/)
 - **Lugares:** Cairo (Egypt), Egypt, Middle East, North Africa

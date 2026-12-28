@@ -38,6 +38,7 @@ Agotados tras quince horas de vuelo, dos jóvenes guatemaltecos esperan sus male
 - **Editorial:** Libros del Asteroide
 - **Formato:** Kindle Edition, 58 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8415625847 / 9788415625841
 - **Publicación original:** 2014
 - **Géneros:** [Ficción](/tags/ficcion/), [Novela](/tags/novela/), [Relatos](/tags/relatos/), [Literatura](/tags/literatura/), [Latino américa](/tags/latino-america/)
 - **Nominaciones:** BTBA Best Translated Book Award (2015)

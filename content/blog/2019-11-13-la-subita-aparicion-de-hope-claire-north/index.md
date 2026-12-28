@@ -44,6 +44,7 @@ nota: 3,5
 - **Editorial:** Colmena Ediciones
 - **Formato:** Paperback, 614 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8417036946 / 9788417036942
 - **Publicación original:** 2016-05-17
 - **Géneros:** [Fantasía](/tags/fantasia/), [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Contemporaneo](/tags/contemporaneo/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Misterio](/tags/misterio/), [Realismo mágico](/tags/realismo-magico/), [Ficción especulativa](/tags/ficcion-especulativa/)
 - **Personajes:** Hope Arden

@@ -47,6 +47,7 @@ But as small acts of mischief escalate into a vicious battle, Lord Blackheart re
 - **Editorial:** Harper Collins
 - **Formato:** ebook, 272 páginas
 - **Idioma:** English
+- **ISBN:** 006227824X / 9780062278241
 - **Publicación original:** 2015-05-12
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Fantasía](/tags/fantasia/), [Jovenes adultos](/tags/jovenes-adultos/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Humor](/tags/humor/), [Aventuras](/tags/aventuras/)
 - **Personajes:** Ballister Blackheart, Nimona, Ambrosius Goldenloin, Meredith Blitzmeyer

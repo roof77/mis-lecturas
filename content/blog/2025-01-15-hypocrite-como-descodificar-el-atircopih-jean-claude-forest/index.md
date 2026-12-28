@@ -48,7 +48,7 @@ Delicatessen en toda regla.
 - **Editorial:** Ediciones Glénat España
 - **Formato:** Paperback, 64 páginas
 - **Idioma:** Spanish
-- **ISBN:** 8483571279 / 9788483571279
+- **ISBN:** 8483571277 / 9788483571279
 - **Publicación original:** 1973
 - **Géneros:** [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Hypocrite: Cómo descodificar el Atircopih](https://www.goodreads.com/book/show/21899410-hypocrite)

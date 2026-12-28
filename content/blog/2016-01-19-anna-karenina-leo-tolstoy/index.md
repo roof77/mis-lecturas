@@ -44,7 +44,7 @@ La sola mención del nombre de Anna Karénina sugiere inmediatamente dos grandes
 - **Editorial:** Alba Editorial
 - **Formato:** Hardcover, 1002 páginas
 - **Idioma:** Spanish
-- **ISBN:** 84284925 / 9788484284925
+- **ISBN:** 8484284921 / 9788484284925
 - **Publicación original:** 1878
 - **Géneros:** [Clásico](/tags/clasico/), [Ficción](/tags/ficcion/), [Romance](/tags/romance/), [Rusia](/tags/rusia/), [Ficción histórica](/tags/ficcion-historica/), [Literatura rusa](/tags/literatura-rusa/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Histórico](/tags/historico/)
 - **Personajes:** Princess Ekaterina "Kitty" Aleksandrovna Shcherbatskaya, Anna Arkadyevna Karenina, Count Aleksei Kirillovich Vronsky, Konstantin "Kostya" Dmitrievitch Levin, Prince Stepan "Stiva" Arkadyevitch Oblonsky

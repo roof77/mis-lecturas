@@ -48,6 +48,7 @@ He aquí, en sus propias palabras, y con furtivos extractos de sus diarios, la h
 - **Editorial:** Libros del Kultrum
 - **Formato:** Paperback, 608 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8418404167 / 9788418404160
 - **Publicación original:** 2003
 - **Géneros:** [No Ficción](/tags/no-ficcion/), [Biografía](/tags/biografia/), [Humor](/tags/humor/), [Comedia](/tags/comedia/), [Autobiografía](/tags/autobiografia/), [Historia](/tags/historia/), [Películas](/tags/peliculas/), [Memorias](/tags/memorias/), [TV](/tags/tv/)
 - **Personajes:** Terry Jones, John Cleese, Graham Chapman, Michael Palin, Terry Gilliam, Eric Idle

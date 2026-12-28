@@ -39,6 +39,7 @@ Los demás personajes, por decenas, tejen una urdimbre, o población humana, en 
 - **Editorial:** Pepitas de Calabaza
 - **Formato:** Paperback, 141 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8415862350 / 9788415862352
 - **Publicación original:** 2015-04-01
 - **Géneros:** [Distopía](/tags/distopia/)
 - **Ficha en Goodreads:** [Tiempo después](https://www.goodreads.com/book/show/25438440-tiempo-despu-s)

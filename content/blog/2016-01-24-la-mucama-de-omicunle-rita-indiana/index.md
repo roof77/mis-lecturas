@@ -45,6 +45,7 @@ Ya lo decíamos al principio: apabullante.
 - **Editorial:** Periférica
 - **Formato:** Paperback, 181 páginas
 - **Idioma:** Spanish
+- **ISBN:** 841629108X / 9788416291083
 - **Publicación original:** 2015-04-01
 - **Géneros:** [Ficción](/tags/ficcion/), [Ciencia ficción](/tags/ciencia-ficcion/), [Queer](/tags/queer/), [LGTBIQ+](/tags/lgtbiq/), [Fantasía](/tags/fantasia/), [Viaje en el tiempo](/tags/viaje-en-el-tiempo/), [Distopía](/tags/distopia/), [Cambio climático](/tags/cambio-climatico/), [Novela breve](/tags/novela-breve/)
 - **Nominaciones:** BTBA Best Translated Book Award (2020)

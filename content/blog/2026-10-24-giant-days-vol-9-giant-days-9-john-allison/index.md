@@ -48,6 +48,7 @@ John Allison (Bad Machinery, Scary Go Round) y las artistas Max Sarin, Liz Flemi
 - **Editorial:** Fandogamia Editorial
 - **Formato:** Paperback, 112 páginas
 - **Idioma:** Spanish; Castilian
+- **ISBN:** 8418419180 / 9788418419188
 - **Publicación original:** 2019-02-19
 - **Géneros:** [Novela gráfica](/tags/novela-grafica/), [Comics](/tags/comics/), [Jovenes adultos](/tags/jovenes-adultos/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Coming of age](/tags/coming-of-age/)
 - **Lugares:** Sheffield, Yorkshire, England

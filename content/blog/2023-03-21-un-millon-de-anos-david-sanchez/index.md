@@ -47,6 +47,7 @@ Paco Alcázar
 - **Editorial:** Astiberri
 - **Formato:** Hardcover, 120 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8416880115 / 9788416880119
 - **Publicación original:** 2017-03-17
 - **Géneros:** [Comics](/tags/comics/), [Fantasía](/tags/fantasia/)
 - **Ficha en Goodreads:** [Un millón de años](https://www.goodreads.com/book/show/34644421-un-mill-n-de-a-os)

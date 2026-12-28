@@ -44,7 +44,7 @@ Se llama Meryem, pero nadie escribe bien su nombre. Tiene veinticinco años y ac
 - **Editorial:** Blackie Books
 - **Formato:** Hardcover, 320 páginas
 - **Idioma:** Spanish
-- **ISBN:** 8418187773 / 9788418187773
+- **ISBN:** 8418187778 / 9788418187773
 - **Publicación original:** 2022-03-23
 - **Géneros:** [Ficción](/tags/ficcion/), [Contemporaneo](/tags/contemporaneo/), [Humor](/tags/humor/), [España](/tags/espana/), [Literatura hispana](/tags/literatura-hispana/), [Ficción literaria](/tags/ficcion-literaria/), [Coming of age](/tags/coming-of-age/), [Novela](/tags/novela/), [Mujeres](/tags/mujeres/)
 - **Ficha en Goodreads:** [Supersaurio](https://www.goodreads.com/book/show/60373913-supersaurio)

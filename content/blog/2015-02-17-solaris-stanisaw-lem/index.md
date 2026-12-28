@@ -44,6 +44,7 @@ Impedimenta se complace en presentar, por primera vez en traducción directa del
 - **Editorial:** Impedimenta
 - **Formato:** Paperback, 292 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8415130090 / 9788415130093
 - **Publicación original:** 1961
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Literatura polaca](/tags/literatura-polaca/), [Filosofía](/tags/filosofia/), [Fantasía](/tags/fantasia/), [Novela](/tags/novela/), [Polonia](/tags/polonia/)
 - **Personajes:** Kris Kelvin, Sartorius, Gibarian, Snaut (Snow), Harey (Rheya)

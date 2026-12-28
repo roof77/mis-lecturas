@@ -46,6 +46,7 @@ Ganadora del Premio August, el galardón literario más importante de Suecia, y 
 - **Editorial:** Gatopardo Ediciones
 - **Formato:** Paperback, 160 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8412577337 / 9788412577334
 - **Publicación original:** 2022-01-07
 - **Géneros:** [Ficción](/tags/ficcion/), [Ficción literaria](/tags/ficcion-literaria/), [Contemporaneo](/tags/contemporaneo/), [Queer](/tags/queer/), [Suecia](/tags/suecia/), [LGTBIQ+](/tags/lgtbiq/), [Literatura sueca](/tags/literatura-sueca/), [Club de lectura](/tags/club-de-lectura/), [Novela](/tags/novela/)
 - **Lugares:** Sweden

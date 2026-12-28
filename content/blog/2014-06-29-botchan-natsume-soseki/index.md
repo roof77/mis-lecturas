@@ -46,6 +46,7 @@ Botchan es un indiscutible clásico de la moderna literatura japonesa y, desde h
 - **Editorial:** Impedimenta
 - **Formato:** Paperback, 240 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8493592773 / 9788493592776
 - **Publicación original:** 1906
 - **Géneros:** [Japón](/tags/japon/), [Ficción](/tags/ficcion/), [Literatura japanesa](/tags/literatura-japanesa/), [Clásico](/tags/clasico/), [Ásia](/tags/asia/), [Literatura](/tags/literatura/), [Novela](/tags/novela/), [Literatura asiática](/tags/literatura-asiatica/), [Humor](/tags/humor/), [Siglo XX](/tags/siglo-xx/)
 - **Lugares:** Japan

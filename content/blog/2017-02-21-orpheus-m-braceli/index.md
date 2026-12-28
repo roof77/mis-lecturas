@@ -38,6 +38,7 @@ When his father was appointed to work on Minos, an asteroid in a dying galaxy, O
 - **Editorial:** Kelonia
 - **Formato:** Paperback, 172 páginas
 - **Idioma:** Spanish
+- **ISBN:** 849399457X / 9788493994570
 - **Publicación original:** 2012-12-12
 - **Géneros:** [Ciencia ficción](/tags/ciencia-ficcion/), [Space opera](/tags/space-opera/), [Novela social](/tags/novela-social/)
 - **Premios ganados:** Domingo Santos Award (2012)

@@ -43,6 +43,7 @@ En A la caza del amor, su novela de mayor éxito, Nancy Mitford utiliza elemento
 - **Editorial:** Libros del Asteroide
 - **Formato:** Kindle Edition, 228 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8492663650 / 9788492663651
 - **Publicación original:** 1945
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Romance](/tags/romance/), [Ficción histórica](/tags/ficcion-historica/), [Literatura británica](/tags/literatura-britanica/), [Humor](/tags/humor/), [Siglo XX](/tags/siglo-xx/), [Histórico](/tags/historico/), [Club de lectura](/tags/club-de-lectura/)
 - **Personajes:** Linda Radlett, Matthew Radlett, Fanny Wincham, Aunt Emily, David Warbeck, Lord Merlin, Sadie Radlett, Jassy, Matt, Robin and Vicki Radlett, Louisa Radlett, The Bolter

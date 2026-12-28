@@ -38,6 +38,7 @@ Flores rojas es una celebración de los encantos y las contradicciones del Japó
 - **Editorial:** Gallo Nero
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8419168009 / 9788419168009
 - **Publicación de esta edición:** 2022-04-01
 - **Géneros:** [Manga](/tags/manga/), [Comics](/tags/comics/)
 - **Ficha en Goodreads:** [Flores rojas](https://www.goodreads.com/book/show/60766670-flores-rojas)

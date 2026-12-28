@@ -45,7 +45,7 @@ El libro más personal de Pedro Almodóvar: un autorretrato articulado en doce r
 - **Editorial:** Reservoir Books
 - **Formato:** Kindle Edition, 208 páginas
 - **Idioma:** Spanish
-- **ISBN:** 8466375279 / 9788419437389
+- **ISBN:** 8419437387 / 9788419437389
 - **Publicación original:** 2023-04-13
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Literatura hispana](/tags/literatura-hispana/), [Queer](/tags/queer/), [Películas](/tags/peliculas/), [LGTBIQ+](/tags/lgtbiq/), [España](/tags/espana/), [Gay](/tags/gay/), [Memorias](/tags/memorias/), [Biografía](/tags/biografia/)
 - **Ficha en Goodreads:** [El último sueño](https://www.goodreads.com/book/show/75390103-el-ltimo-sue-o)

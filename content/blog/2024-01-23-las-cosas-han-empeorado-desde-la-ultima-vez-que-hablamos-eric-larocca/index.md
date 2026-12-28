@@ -58,6 +58,7 @@ Tres oscuras y perturbadoras historias de terror de una nueva y sorprendente voz
 - **Editorial:** Dilatando Mentes
 - **Formato:** Board book, 268 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8412558065 / 9788412558067
 - **Publicación original:** 2021-06-01
 - **Géneros:** [Terror](/tags/terror/), [Ficción](/tags/ficcion/), [LGTBIQ+](/tags/lgtbiq/), [Queer](/tags/queer/), [Novela breve](/tags/novela-breve/), [Thriller](/tags/thriller/), [Adultos](/tags/adultos/), [Relatos](/tags/relatos/), [Lesbianismo](/tags/lesbianismo/), [Contemporaneo](/tags/contemporaneo/)
 - **Nominaciones:** Bram Stoker Award (2021)

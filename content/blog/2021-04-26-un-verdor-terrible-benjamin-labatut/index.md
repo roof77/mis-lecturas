@@ -48,6 +48,7 @@ La literatura explora la ciencia, la ciencia se convierte en literatura. Benjam�
 - **Editorial:** Editorial Anagrama
 - **Formato:** Paperback, 213 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8433998978 / 9788433998972
 - **Publicación original:** 2020
 - **Géneros:** [Ciencia](/tags/ciencia/), [No Ficción](/tags/no-ficcion/), [Historia](/tags/historia/), [Filosofía](/tags/filosofia/), [Relatos](/tags/relatos/), [Ensayo](/tags/ensayo/), [Física](/tags/fisica/), [Ficción literaria](/tags/ficcion-literaria/), [Club de lectura](/tags/club-de-lectura/)
 - **Premios ganados:** National Book Award Finalist (2021), Premio Municipal de Literatura de Santiago (2021)

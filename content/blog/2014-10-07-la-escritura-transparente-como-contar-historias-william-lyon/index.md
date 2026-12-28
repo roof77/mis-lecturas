@@ -40,6 +40,7 @@ Este libro es un práctico y sencillo manual de escritura. Está pensado para pe
 - **Editorial:** Libros del K.O.
 - **Formato:** Paperback, 125 páginas
 - **Idioma:** Spanish
+- **ISBN:** 841600126X / 9788416001262
 - **Publicación original:** 2014-09-12
 - **Géneros:** [Periodismo](/tags/periodismo/), [Escritura](/tags/escritura/)
 - **Ficha en Goodreads:** [La escritura transparente: Cómo contar historias](https://www.goodreads.com/book/show/23251313-la-escritura-transparente)

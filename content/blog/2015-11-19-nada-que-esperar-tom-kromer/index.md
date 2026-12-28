@@ -39,6 +39,7 @@ Publicada en 1935 e inédita hasta ahora en castellano, Nada que esperar es la �
 - **Editorial:** Sajalín Editores
 - **Formato:** Paperback, 214 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8494236792 / 9788494236792
 - **Publicación original:** 1935
 - **Géneros:** [Ficción](/tags/ficcion/), [Clásico](/tags/clasico/), [Noir](/tags/noir/), [EEUU](/tags/eeuu/), [Novela](/tags/novela/)
 - **Lugares:** The United States of America

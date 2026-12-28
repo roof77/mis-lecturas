@@ -46,6 +46,7 @@ En esta audaz expedición por los límites, Sayaka Murata, una de las mentes má
 - **Editorial:** Duomo
 - **Formato:** Paperback, 256 páginas
 - **Idioma:** Spanish
+- **ISBN:** 8419521914 / 9788419521910
 - **Publicación original:** 2019-10-30
 - **Géneros:** [Relatos](/tags/relatos/), [Ficción](/tags/ficcion/), [Terror](/tags/terror/), [Japón](/tags/japon/), [Literatura japanesa](/tags/literatura-japanesa/), [Contemporaneo](/tags/contemporaneo/), [Ficción literaria](/tags/ficcion-literaria/), [Literatura asiática](/tags/literatura-asiatica/), [Ásia](/tags/asia/)
 - **Lugares:** Japan
